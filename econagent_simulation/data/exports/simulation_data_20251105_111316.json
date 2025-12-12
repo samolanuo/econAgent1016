@@ -1,0 +1,4104 @@
+{
+  "metadata": {
+    "num_agents": 30,
+    "num_timesteps": 12,
+    "start_time": "2020-01",
+    "end_time": "2020-12",
+    "export_time": "2025-11-05T11:13:16.921936",
+    "avg_unemployment_rate": 7.5,
+    "avg_inflation_rate": 0.58,
+    "avg_gdp_growth_rate": -0.44,
+    "avg_cpi": 104.14,
+    "avg_cpi_growth_rate": 0.58
+  },
+  "agents": [
+    {
+      "id": "0",
+      "name": "Alice",
+      "age": 47,
+      "city": "Los Angeles",
+      "job": "Artist",
+      "skill": 8.32,
+      "timeseries": [
+        {
+          "timestep": 0,
+          "wealth": 8200.81,
+          "income": 3614.22,
+          "consumption": 2226.66,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.19,
+          "skill": 8.13
+        },
+        {
+          "timestep": 1,
+          "wealth": 8658.34,
+          "income": 2046.17,
+          "consumption": 1626.91,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.15,
+          "skill": 8.34
+        },
+        {
+          "timestep": 2,
+          "wealth": 9020.67,
+          "income": 2321.07,
+          "consumption": 1970.31,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.17,
+          "skill": 8.41
+        },
+        {
+          "timestep": 3,
+          "wealth": 10269.48,
+          "income": 2875.17,
+          "consumption": 1913.15,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.15,
+          "skill": 8.27
+        },
+        {
+          "timestep": 4,
+          "wealth": 12003.65,
+          "income": 3646.25,
+          "consumption": 1936.72,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.12,
+          "skill": 8.43
+        },
+        {
+          "timestep": 5,
+          "wealth": 13029.05,
+          "income": 3349.09,
+          "consumption": 2393.97,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.15,
+          "skill": 8.2
+        },
+        {
+          "timestep": 6,
+          "wealth": 15102.72,
+          "income": 3806.91,
+          "consumption": 1660.11,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.09,
+          "skill": 8.23
+        },
+        {
+          "timestep": 7,
+          "wealth": 15902.19,
+          "income": 2318.6,
+          "consumption": 1677.49,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.09,
+          "skill": 8.25
+        },
+        {
+          "timestep": 8,
+          "wealth": 16436.9,
+          "income": 3152.43,
+          "consumption": 2500.0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.13,
+          "skill": 8.4
+        },
+        {
+          "timestep": 9,
+          "wealth": 18236.78,
+          "income": 3365.08,
+          "consumption": 1593.57,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.07,
+          "skill": 8.33
+        },
+        {
+          "timestep": 10,
+          "wealth": 19519.79,
+          "income": 3340.56,
+          "consumption": 2133.93,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.09,
+          "skill": 8.4
+        },
+        {
+          "timestep": 11,
+          "wealth": 17722.6,
+          "income": 0,
+          "consumption": 1888.38,
+          "employed": false,
+          "work_action": 0,
+          "consumption_action": 0.11,
+          "skill": 8.38
+        }
+      ]
+    },
+    {
+      "id": "1",
+      "name": "Bob",
+      "age": 54,
+      "city": "Philadelphia",
+      "job": "Teacher",
+      "skill": 9.65,
+      "timeseries": [
+        {
+          "timestep": 0,
+          "wealth": 10441.26,
+          "income": 2663.72,
+          "consumption": 2205.19,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.17,
+          "skill": 9.74
+        },
+        {
+          "timestep": 1,
+          "wealth": 10305.26,
+          "income": 2059.25,
+          "consumption": 2148.21,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.17,
+          "skill": 9.73
+        },
+        {
+          "timestep": 2,
+          "wealth": 12292.19,
+          "income": 3757.02,
+          "consumption": 1610.44,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.1,
+          "skill": 9.8
+        },
+        {
+          "timestep": 3,
+          "wealth": 12915.07,
+          "income": 2556.33,
+          "consumption": 1792.68,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.12,
+          "skill": 9.56
+        },
+        {
+          "timestep": 4,
+          "wealth": 13479.05,
+          "income": 2417.34,
+          "consumption": 2129.49,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.13,
+          "skill": 9.71
+        },
+        {
+          "timestep": 5,
+          "wealth": 14071.59,
+          "income": 2147.38,
+          "consumption": 1500.17,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.09,
+          "skill": 9.57
+        },
+        {
+          "timestep": 6,
+          "wealth": 14741.22,
+          "income": 3092.5,
+          "consumption": 2274.05,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.13,
+          "skill": 9.62
+        },
+        {
+          "timestep": 7,
+          "wealth": 16023.59,
+          "income": 3129.01,
+          "consumption": 2052.21,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.11,
+          "skill": 9.77
+        },
+        {
+          "timestep": 8,
+          "wealth": 17315.34,
+          "income": 3752.95,
+          "consumption": 2362.98,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.11,
+          "skill": 9.76
+        },
+        {
+          "timestep": 9,
+          "wealth": 17834.4,
+          "income": 2760.72,
+          "consumption": 2434.68,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.12,
+          "skill": 9.85
+        },
+        {
+          "timestep": 10,
+          "wealth": 19341.72,
+          "income": 3571.74,
+          "consumption": 2333.74,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.1,
+          "skill": 9.48
+        },
+        {
+          "timestep": 11,
+          "wealth": 20630.72,
+          "income": 3585.16,
+          "consumption": 2373.33,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.1,
+          "skill": 9.7
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Charlie",
+      "age": 51,
+      "city": "New York",
+      "job": "Doctor",
+      "skill": 11.72,
+      "timeseries": [
+        {
+          "timestep": 0,
+          "wealth": 7301.33,
+          "income": 2498.11,
+          "consumption": 1704.12,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.17,
+          "skill": 11.7
+        },
+        {
+          "timestep": 1,
+          "wealth": 7726.1,
+          "income": 2277.08,
+          "consumption": 2120.65,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.21,
+          "skill": 11.57
+        },
+        {
+          "timestep": 2,
+          "wealth": 9433.59,
+          "income": 3816.68,
+          "consumption": 2036.18,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.15,
+          "skill": 11.73
+        },
+        {
+          "timestep": 3,
+          "wealth": 9512.37,
+          "income": 2363.77,
+          "consumption": 2312.05,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.19,
+          "skill": 11.72
+        },
+        {
+          "timestep": 4,
+          "wealth": 10287.55,
+          "income": 2854.14,
+          "consumption": 2168.13,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.16,
+          "skill": 11.83
+        },
+        {
+          "timestep": 5,
+          "wealth": 10875.12,
+          "income": 2357.62,
+          "consumption": 1692.52,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.13,
+          "skill": 11.8
+        },
+        {
+          "timestep": 6,
+          "wealth": 11850.8,
+          "income": 3089.76,
+          "consumption": 2386.76,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.16,
+          "skill": 11.81
+        },
+        {
+          "timestep": 7,
+          "wealth": 12576.44,
+          "income": 3202.27,
+          "consumption": 2463.98,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.16,
+          "skill": 11.85
+        },
+        {
+          "timestep": 8,
+          "wealth": 13534.32,
+          "income": 3360.37,
+          "consumption": 2307.51,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.14,
+          "skill": 11.74
+        },
+        {
+          "timestep": 9,
+          "wealth": 15274.9,
+          "income": 3379.37,
+          "consumption": 1588.47,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.09,
+          "skill": 11.81
+        },
+        {
+          "timestep": 10,
+          "wealth": 16088.4,
+          "income": 2590.68,
+          "consumption": 1624.58,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.09,
+          "skill": 11.75
+        },
+        {
+          "timestep": 11,
+          "wealth": 16430.27,
+          "income": 2214.76,
+          "consumption": 1808.07,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.1,
+          "skill": 11.88
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "name": "David",
+      "age": 53,
+      "city": "Philadelphia",
+      "job": "Doctor",
+      "skill": 10.89,
+      "timeseries": [
+        {
+          "timestep": 0,
+          "wealth": 10663.42,
+          "income": 3499.21,
+          "consumption": 1505.57,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.11,
+          "skill": 10.72
+        },
+        {
+          "timestep": 1,
+          "wealth": 11111.0,
+          "income": 2474.64,
+          "consumption": 1992.32,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.15,
+          "skill": 11.04
+        },
+        {
+          "timestep": 2,
+          "wealth": 12468.02,
+          "income": 3574.83,
+          "consumption": 2149.86,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.13,
+          "skill": 10.89
+        },
+        {
+          "timestep": 3,
+          "wealth": 13746.7,
+          "income": 3795.9,
+          "consumption": 2348.39,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.13,
+          "skill": 10.87
+        },
+        {
+          "timestep": 4,
+          "wealth": 15805.66,
+          "income": 3520.48,
+          "consumption": 1690.85,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.09,
+          "skill": 11.0
+        },
+        {
+          "timestep": 5,
+          "wealth": 16805.1,
+          "income": 3515.24,
+          "consumption": 2483.81,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.12,
+          "skill": 10.71
+        },
+        {
+          "timestep": 6,
+          "wealth": 17841.23,
+          "income": 3400.75,
+          "consumption": 2222.26,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.1,
+          "skill": 10.81
+        },
+        {
+          "timestep": 7,
+          "wealth": 17990.67,
+          "income": 2097.88,
+          "consumption": 2039.7,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.1,
+          "skill": 10.84
+        },
+        {
+          "timestep": 8,
+          "wealth": 19935.99,
+          "income": 3620.02,
+          "consumption": 1968.83,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.08,
+          "skill": 10.82
+        },
+        {
+          "timestep": 9,
+          "wealth": 20502.27,
+          "income": 2777.91,
+          "consumption": 2339.75,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.1,
+          "skill": 10.88
+        },
+        {
+          "timestep": 10,
+          "wealth": 21607.84,
+          "income": 2768.09,
+          "consumption": 1580.26,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.06,
+          "skill": 10.72
+        },
+        {
+          "timestep": 11,
+          "wealth": 23034.92,
+          "income": 3918.67,
+          "consumption": 2336.34,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.09,
+          "skill": 10.72
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Emma",
+      "age": 59,
+      "city": "Philadelphia",
+      "job": "Doctor",
+      "skill": 12.83,
+      "timeseries": [
+        {
+          "timestep": 0,
+          "wealth": 6204.45,
+          "income": 2575.17,
+          "consumption": 2120.35,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.24,
+          "skill": 12.73
+        },
+        {
+          "timestep": 1,
+          "wealth": 8507.73,
+          "income": 3809.46,
+          "consumption": 1640.84,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.13,
+          "skill": 13.01
+        },
+        {
+          "timestep": 2,
+          "wealth": 9993.14,
+          "income": 3374.8,
+          "consumption": 2171.11,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.16,
+          "skill": 12.81
+        },
+        {
+          "timestep": 3,
+          "wealth": 9754.36,
+          "income": 2037.11,
+          "consumption": 2091.99,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.18,
+          "skill": 12.77
+        },
+        {
+          "timestep": 4,
+          "wealth": 11752.58,
+          "income": 3883.39,
+          "consumption": 1731.4,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.11,
+          "skill": 12.64
+        },
+        {
+          "timestep": 5,
+          "wealth": 13000.24,
+          "income": 3879.75,
+          "consumption": 2483.57,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.15,
+          "skill": 12.73
+        },
+        {
+          "timestep": 6,
+          "wealth": 14450.39,
+          "income": 3994.52,
+          "consumption": 2405.15,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.13,
+          "skill": 12.82
+        },
+        {
+          "timestep": 7,
+          "wealth": 14692.42,
+          "income": 2244.13,
+          "consumption": 2254.03,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.13,
+          "skill": 12.74
+        },
+        {
+          "timestep": 8,
+          "wealth": 16526.22,
+          "income": 3801.57,
+          "consumption": 1916.47,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.09,
+          "skill": 12.73
+        },
+        {
+          "timestep": 9,
+          "wealth": 17377.45,
+          "income": 2733.66,
+          "consumption": 1904.44,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.09,
+          "skill": 12.8
+        },
+        {
+          "timestep": 10,
+          "wealth": 18477.41,
+          "income": 2896.03,
+          "consumption": 1956.78,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.09,
+          "skill": 12.81
+        },
+        {
+          "timestep": 11,
+          "wealth": 19562.96,
+          "income": 3369.53,
+          "consumption": 2277.09,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.1,
+          "skill": 12.93
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Frank",
+      "age": 33,
+      "city": "New York",
+      "job": "Lawyer",
+      "skill": 13.15,
+      "timeseries": [
+        {
+          "timestep": 0,
+          "wealth": 8887.29,
+          "income": 3477.19,
+          "consumption": 1593.88,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.13,
+          "skill": 13.06
+        },
+        {
+          "timestep": 1,
+          "wealth": 10882.51,
+          "income": 3735.76,
+          "consumption": 1904.01,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.13,
+          "skill": 12.96
+        },
+        {
+          "timestep": 2,
+          "wealth": 12334.03,
+          "income": 2887.59,
+          "consumption": 1666.01,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.11,
+          "skill": 12.99
+        },
+        {
+          "timestep": 3,
+          "wealth": 12858.66,
+          "income": 2425.94,
+          "consumption": 1933.38,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.13,
+          "skill": 13.13
+        },
+        {
+          "timestep": 4,
+          "wealth": 13932.53,
+          "income": 3056.54,
+          "consumption": 1943.19,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.11,
+          "skill": 13.05
+        },
+        {
+          "timestep": 5,
+          "wealth": 13490.94,
+          "income": 2048.09,
+          "consumption": 2404.51,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.15,
+          "skill": 13.19
+        },
+        {
+          "timestep": 6,
+          "wealth": 14994.94,
+          "income": 3422.56,
+          "consumption": 2179.28,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.12,
+          "skill": 13.09
+        },
+        {
+          "timestep": 7,
+          "wealth": 16432.41,
+          "income": 3050.77,
+          "consumption": 1832.24,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.09,
+          "skill": 13.14
+        },
+        {
+          "timestep": 8,
+          "wealth": 14681.85,
+          "income": 0,
+          "consumption": 1743.89,
+          "employed": false,
+          "work_action": 0,
+          "consumption_action": 0.12,
+          "skill": 13.25
+        },
+        {
+          "timestep": 9,
+          "wealth": 16386.41,
+          "income": 3863.95,
+          "consumption": 2296.97,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.11,
+          "skill": 13.32
+        },
+        {
+          "timestep": 10,
+          "wealth": 16589.87,
+          "income": 2224.82,
+          "consumption": 1904.5,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.1,
+          "skill": 13.3
+        },
+        {
+          "timestep": 11,
+          "wealth": 17231.4,
+          "income": 2269.76,
+          "consumption": 1820.53,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.09,
+          "skill": 13.1
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "name": "Grace",
+      "age": 41,
+      "city": "New York",
+      "job": "Accountant",
+      "skill": 11.84,
+      "timeseries": [
+        {
+          "timestep": 0,
+          "wealth": 4197.21,
+          "income": 2309.34,
+          "consumption": 1895.55,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.29,
+          "skill": 11.83
+        },
+        {
+          "timestep": 1,
+          "wealth": 4343.64,
+          "income": 2028.18,
+          "consumption": 1897.82,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.3,
+          "skill": 11.91
+        },
+        {
+          "timestep": 2,
+          "wealth": 5842.78,
+          "income": 2792.73,
+          "consumption": 1519.26,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.18,
+          "skill": 11.97
+        },
+        {
+          "timestep": 3,
+          "wealth": 7292.24,
+          "income": 3687.39,
+          "consumption": 2089.22,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.19,
+          "skill": 11.89
+        },
+        {
+          "timestep": 4,
+          "wealth": 7997.94,
+          "income": 2968.48,
+          "consumption": 2235.0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.2,
+          "skill": 11.81
+        },
+        {
+          "timestep": 5,
+          "wealth": 9279.04,
+          "income": 3764.58,
+          "consumption": 2368.88,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.18,
+          "skill": 11.98
+        },
+        {
+          "timestep": 6,
+          "wealth": 9717.42,
+          "income": 2899.31,
+          "consumption": 2420.0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.19,
+          "skill": 11.99
+        },
+        {
+          "timestep": 7,
+          "wealth": 10823.19,
+          "income": 2920.7,
+          "consumption": 1717.75,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.12,
+          "skill": 11.91
+        },
+        {
+          "timestep": 8,
+          "wealth": 11547.71,
+          "income": 2652.19,
+          "consumption": 2053.76,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.14,
+          "skill": 11.94
+        },
+        {
+          "timestep": 9,
+          "wealth": 12676.92,
+          "income": 3054.41,
+          "consumption": 1768.89,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.11,
+          "skill": 11.93
+        },
+        {
+          "timestep": 10,
+          "wealth": 13600.18,
+          "income": 2669.07,
+          "consumption": 1794.34,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.11,
+          "skill": 11.83
+        },
+        {
+          "timestep": 11,
+          "wealth": 14075.23,
+          "income": 2410.6,
+          "consumption": 2139.02,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.13,
+          "skill": 11.84
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "name": "Henry",
+      "age": 37,
+      "city": "Houston",
+      "job": "Accountant",
+      "skill": 12.8,
+      "timeseries": [
+        {
+          "timestep": 0,
+          "wealth": 4153.95,
+          "income": 2068.48,
+          "consumption": 1929.4,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.31,
+          "skill": 12.77
+        },
+        {
+          "timestep": 1,
+          "wealth": 5493.58,
+          "income": 3750.4,
+          "consumption": 2494.67,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.27,
+          "skill": 12.7
+        },
+        {
+          "timestep": 2,
+          "wealth": 5334.92,
+          "income": 2189.2,
+          "consumption": 2468.6,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.33,
+          "skill": 12.72
+        },
+        {
+          "timestep": 3,
+          "wealth": 5837.87,
+          "income": 2955.64,
+          "consumption": 2385.32,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.27,
+          "skill": 12.85
+        },
+        {
+          "timestep": 4,
+          "wealth": 6603.21,
+          "income": 3182.65,
+          "consumption": 2433.98,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.25,
+          "skill": 12.77
+        },
+        {
+          "timestep": 5,
+          "wealth": 8128.36,
+          "income": 3413.54,
+          "consumption": 1756.17,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.15,
+          "skill": 12.93
+        },
+        {
+          "timestep": 6,
+          "wealth": 8777.78,
+          "income": 2053.21,
+          "consumption": 1603.21,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.15,
+          "skill": 12.66
+        },
+        {
+          "timestep": 7,
+          "wealth": 10183.77,
+          "income": 3025.1,
+          "consumption": 1588.87,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.12,
+          "skill": 12.62
+        },
+        {
+          "timestep": 8,
+          "wealth": 12104.93,
+          "income": 3968.14,
+          "consumption": 2243.71,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.14,
+          "skill": 12.77
+        },
+        {
+          "timestep": 9,
+          "wealth": 12868.49,
+          "income": 2077.06,
+          "consumption": 1590.8,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.11,
+          "skill": 12.78
+        },
+        {
+          "timestep": 10,
+          "wealth": 13204.69,
+          "income": 2959.87,
+          "consumption": 2461.87,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.15,
+          "skill": 12.83
+        },
+        {
+          "timestep": 11,
+          "wealth": 14631.34,
+          "income": 3984.5,
+          "consumption": 2410.46,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.13,
+          "skill": 13.0
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "name": "Ivy",
+      "age": 28,
+      "city": "Los Angeles",
+      "job": "Lawyer",
+      "skill": 11.65,
+      "timeseries": [
+        {
+          "timestep": 0,
+          "wealth": 7346.12,
+          "income": 3241.91,
+          "consumption": 2436.49,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.23,
+          "skill": 11.64
+        },
+        {
+          "timestep": 1,
+          "wealth": 9006.54,
+          "income": 3095.89,
+          "consumption": 1522.17,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.13,
+          "skill": 11.8
+        },
+        {
+          "timestep": 2,
+          "wealth": 10338.3,
+          "income": 2770.55,
+          "consumption": 1644.75,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.13,
+          "skill": 11.6
+        },
+        {
+          "timestep": 3,
+          "wealth": 11191.3,
+          "income": 2430.43,
+          "consumption": 1682.98,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.12,
+          "skill": 11.54
+        },
+        {
+          "timestep": 4,
+          "wealth": 11576.69,
+          "income": 2425.38,
+          "consumption": 2131.5,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.15,
+          "skill": 11.49
+        },
+        {
+          "timestep": 5,
+          "wealth": 11557.7,
+          "income": 2060.64,
+          "consumption": 1942.26,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.14,
+          "skill": 11.7
+        },
+        {
+          "timestep": 6,
+          "wealth": 12240.03,
+          "income": 2464.49,
+          "consumption": 1693.98,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.12,
+          "skill": 11.45
+        },
+        {
+          "timestep": 7,
+          "wealth": 13145.95,
+          "income": 2920.53,
+          "consumption": 1833.08,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.11,
+          "skill": 11.55
+        },
+        {
+          "timestep": 8,
+          "wealth": 13892.83,
+          "income": 2890.05,
+          "consumption": 2436.29,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.15,
+          "skill": 11.51
+        },
+        {
+          "timestep": 9,
+          "wealth": 15587.81,
+          "income": 3256.82,
+          "consumption": 1758.99,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.09,
+          "skill": 11.66
+        },
+        {
+          "timestep": 10,
+          "wealth": 16664.14,
+          "income": 3359.51,
+          "consumption": 2352.58,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.12,
+          "skill": 11.53
+        },
+        {
+          "timestep": 11,
+          "wealth": 17480.19,
+          "income": 2791.35,
+          "consumption": 2052.58,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.1,
+          "skill": 11.74
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "name": "Jack",
+      "age": 45,
+      "city": "New York",
+      "job": "Engineer",
+      "skill": 11.53,
+      "timeseries": [
+        {
+          "timestep": 0,
+          "wealth": 8661.27,
+          "income": 3556.63,
+          "consumption": 2126.73,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.17,
+          "skill": 11.5
+        },
+        {
+          "timestep": 1,
+          "wealth": 9190.2,
+          "income": 3053.86,
+          "consumption": 2437.52,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.2,
+          "skill": 11.58
+        },
+        {
+          "timestep": 2,
+          "wealth": 9827.6,
+          "income": 2626.95,
+          "consumption": 2121.14,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.17,
+          "skill": 11.37
+        },
+        {
+          "timestep": 3,
+          "wealth": 10578.41,
+          "income": 2702.62,
+          "consumption": 1832.65,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.14,
+          "skill": 11.47
+        },
+        {
+          "timestep": 4,
+          "wealth": 11133.17,
+          "income": 2351.08,
+          "consumption": 1871.88,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.14,
+          "skill": 11.35
+        },
+        {
+          "timestep": 5,
+          "wealth": 11895.39,
+          "income": 2731.13,
+          "consumption": 1922.99,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.13,
+          "skill": 11.51
+        },
+        {
+          "timestep": 6,
+          "wealth": 13386.42,
+          "income": 3790.73,
+          "consumption": 2186.73,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.13,
+          "skill": 11.63
+        },
+        {
+          "timestep": 7,
+          "wealth": 13346.09,
+          "income": 2369.12,
+          "consumption": 2490.48,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.16,
+          "skill": 11.46
+        },
+        {
+          "timestep": 8,
+          "wealth": 15316.56,
+          "income": 3394.32,
+          "consumption": 1591.99,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.09,
+          "skill": 11.46
+        },
+        {
+          "timestep": 9,
+          "wealth": 16359.71,
+          "income": 3197.98,
+          "consumption": 2450.17,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.13,
+          "skill": 11.72
+        },
+        {
+          "timestep": 10,
+          "wealth": 18117.39,
+          "income": 3999.14,
+          "consumption": 2407.61,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.11,
+          "skill": 11.56
+        },
+        {
+          "timestep": 11,
+          "wealth": 17802.78,
+          "income": 2134.88,
+          "consumption": 2470.69,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.12,
+          "skill": 11.38
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "name": "Kate",
+      "age": 26,
+      "city": "Phoenix",
+      "job": "Doctor",
+      "skill": 11.3,
+      "timeseries": [
+        {
+          "timestep": 0,
+          "wealth": 8334.57,
+          "income": 3046.86,
+          "consumption": 1996.0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.18,
+          "skill": 11.45
+        },
+        {
+          "timestep": 1,
+          "wealth": 10018.16,
+          "income": 3485.96,
+          "consumption": 1705.49,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.13,
+          "skill": 11.16
+        },
+        {
+          "timestep": 2,
+          "wealth": 11348.84,
+          "income": 2922.18,
+          "consumption": 1841.92,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.13,
+          "skill": 11.19
+        },
+        {
+          "timestep": 3,
+          "wealth": 12051.4,
+          "income": 2882.19,
+          "consumption": 2094.55,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.14,
+          "skill": 11.34
+        },
+        {
+          "timestep": 4,
+          "wealth": 10106.95,
+          "income": 0,
+          "consumption": 2156.83,
+          "employed": false,
+          "work_action": 0,
+          "consumption_action": 0.21,
+          "skill": 11.28
+        },
+        {
+          "timestep": 5,
+          "wealth": 10733.04,
+          "income": 2227.68,
+          "consumption": 1548.23,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.12,
+          "skill": 11.18
+        },
+        {
+          "timestep": 6,
+          "wealth": 12477.56,
+          "income": 3520.65,
+          "consumption": 1986.07,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.12,
+          "skill": 11.16
+        },
+        {
+          "timestep": 7,
+          "wealth": 13058.77,
+          "income": 2849.23,
+          "consumption": 2144.31,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.13,
+          "skill": 11.32
+        },
+        {
+          "timestep": 8,
+          "wealth": 13912.26,
+          "income": 3042.3,
+          "consumption": 2097.08,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.12,
+          "skill": 11.11
+        },
+        {
+          "timestep": 9,
+          "wealth": 13706.25,
+          "income": 2332.39,
+          "consumption": 2360.62,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.15,
+          "skill": 11.43
+        },
+        {
+          "timestep": 10,
+          "wealth": 13987.82,
+          "income": 2212.03,
+          "consumption": 2210.47,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.14,
+          "skill": 11.2
+        },
+        {
+          "timestep": 11,
+          "wealth": 14816.86,
+          "income": 2937.37,
+          "consumption": 2242.45,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.13,
+          "skill": 11.33
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "name": "Leo",
+      "age": 39,
+      "city": "Chicago",
+      "job": "Doctor",
+      "skill": 9.02,
+      "timeseries": [
+        {
+          "timestep": 0,
+          "wealth": 5663.49,
+          "income": 3328.53,
+          "consumption": 2308.87,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.26,
+          "skill": 9.09
+        },
+        {
+          "timestep": 1,
+          "wealth": 7184.57,
+          "income": 3719.75,
+          "consumption": 2202.61,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.2,
+          "skill": 8.97
+        },
+        {
+          "timestep": 2,
+          "wealth": 5488.56,
+          "income": 0,
+          "consumption": 1751.61,
+          "employed": false,
+          "work_action": 0,
+          "consumption_action": 0.32,
+          "skill": 9.18
+        },
+        {
+          "timestep": 3,
+          "wealth": 6520.68,
+          "income": 3483.17,
+          "consumption": 2306.63,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.23,
+          "skill": 9.07
+        },
+        {
+          "timestep": 4,
+          "wealth": 8231.73,
+          "income": 3209.84,
+          "consumption": 1765.62,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.15,
+          "skill": 8.86
+        },
+        {
+          "timestep": 5,
+          "wealth": 9596.92,
+          "income": 3247.08,
+          "consumption": 2033.59,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.16,
+          "skill": 8.89
+        },
+        {
+          "timestep": 6,
+          "wealth": 8177.37,
+          "income": 0,
+          "consumption": 1524.49,
+          "employed": false,
+          "work_action": 0,
+          "consumption_action": 0.19,
+          "skill": 8.94
+        },
+        {
+          "timestep": 7,
+          "wealth": 9434.1,
+          "income": 2620.22,
+          "consumption": 1562.42,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.13,
+          "skill": 8.92
+        },
+        {
+          "timestep": 8,
+          "wealth": 9156.78,
+          "income": 2137.58,
+          "consumption": 2496.33,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.22,
+          "skill": 9.2
+        },
+        {
+          "timestep": 9,
+          "wealth": 10015.61,
+          "income": 2622.07,
+          "consumption": 1660.25,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.13,
+          "skill": 9.0
+        },
+        {
+          "timestep": 10,
+          "wealth": 11795.57,
+          "income": 3807.07,
+          "consumption": 2239.1,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.14,
+          "skill": 9.18
+        },
+        {
+          "timestep": 11,
+          "wealth": 13489.57,
+          "income": 3424.82,
+          "consumption": 1723.12,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.1,
+          "skill": 8.97
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "name": "Mary",
+      "age": 56,
+      "city": "Chicago",
+      "job": "Lawyer",
+      "skill": 11.17,
+      "timeseries": [
+        {
+          "timestep": 0,
+          "wealth": 12078.81,
+          "income": 3847.16,
+          "consumption": 1553.76,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.1,
+          "skill": 11.13
+        },
+        {
+          "timestep": 1,
+          "wealth": 13931.51,
+          "income": 3585.2,
+          "consumption": 1544.62,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.09,
+          "skill": 11.24
+        },
+        {
+          "timestep": 2,
+          "wealth": 15991.21,
+          "income": 3906.05,
+          "consumption": 1968.26,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.1,
+          "skill": 11.12
+        },
+        {
+          "timestep": 3,
+          "wealth": 15949.9,
+          "income": 2046.05,
+          "consumption": 2367.88,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.13,
+          "skill": 11.07
+        },
+        {
+          "timestep": 4,
+          "wealth": 16326.56,
+          "income": 2526.79,
+          "consumption": 2077.05,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.11,
+          "skill": 11.15
+        },
+        {
+          "timestep": 5,
+          "wealth": 17583.81,
+          "income": 3149.96,
+          "consumption": 2181.23,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.11,
+          "skill": 11.17
+        },
+        {
+          "timestep": 6,
+          "wealth": 17925.84,
+          "income": 2238.62,
+          "consumption": 1863.55,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.09,
+          "skill": 11.36
+        },
+        {
+          "timestep": 7,
+          "wealth": 18856.28,
+          "income": 2898.39,
+          "consumption": 1769.94,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.08,
+          "skill": 11.18
+        },
+        {
+          "timestep": 8,
+          "wealth": 19102.67,
+          "income": 2540.29,
+          "consumption": 2168.39,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.1,
+          "skill": 11.32
+        },
+        {
+          "timestep": 9,
+          "wealth": 19730.88,
+          "income": 2530.15,
+          "consumption": 2064.54,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.09,
+          "skill": 11.31
+        },
+        {
+          "timestep": 10,
+          "wealth": 20672.15,
+          "income": 3014.53,
+          "consumption": 1896.21,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.08,
+          "skill": 11.05
+        },
+        {
+          "timestep": 11,
+          "wealth": 21557.58,
+          "income": 2662.17,
+          "consumption": 1850.1,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.08,
+          "skill": 11.08
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "name": "Nathan",
+      "age": 54,
+      "city": "Phoenix",
+      "job": "Accountant",
+      "skill": 11.86,
+      "timeseries": [
+        {
+          "timestep": 0,
+          "wealth": 4117.63,
+          "income": 2116.06,
+          "consumption": 2420.5,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.39,
+          "skill": 11.93
+        },
+        {
+          "timestep": 1,
+          "wealth": 5170.77,
+          "income": 2846.12,
+          "consumption": 1850.85,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.23,
+          "skill": 11.94
+        },
+        {
+          "timestep": 2,
+          "wealth": 5600.95,
+          "income": 2300.54,
+          "consumption": 1792.51,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.23,
+          "skill": 11.92
+        },
+        {
+          "timestep": 3,
+          "wealth": 5619.17,
+          "income": 2411.65,
+          "consumption": 2214.4,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.28,
+          "skill": 12.05
+        },
+        {
+          "timestep": 4,
+          "wealth": 6119.93,
+          "income": 2157.34,
+          "consumption": 1768.68,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.21,
+          "skill": 11.8
+        },
+        {
+          "timestep": 5,
+          "wealth": 6510.01,
+          "income": 2476.23,
+          "consumption": 2203.59,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.25,
+          "skill": 11.97
+        },
+        {
+          "timestep": 6,
+          "wealth": 8440.69,
+          "income": 3764.31,
+          "consumption": 1826.78,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.15,
+          "skill": 11.9
+        },
+        {
+          "timestep": 7,
+          "wealth": 10235.91,
+          "income": 3872.59,
+          "consumption": 2256.41,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.16,
+          "skill": 11.68
+        },
+        {
+          "timestep": 8,
+          "wealth": 11490.06,
+          "income": 3167.22,
+          "consumption": 1853.53,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.13,
+          "skill": 11.99
+        },
+        {
+          "timestep": 9,
+          "wealth": 12267.45,
+          "income": 2842.26,
+          "consumption": 2267.07,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.15,
+          "skill": 11.83
+        },
+        {
+          "timestep": 10,
+          "wealth": 10109.08,
+          "income": 0,
+          "consumption": 2221.07,
+          "employed": false,
+          "work_action": 0,
+          "consumption_action": 0.22,
+          "skill": 12.02
+        },
+        {
+          "timestep": 11,
+          "wealth": 11470.28,
+          "income": 3500.95,
+          "consumption": 2012.62,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.13,
+          "skill": 11.81
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "name": "Olivia",
+      "age": 57,
+      "city": "Chicago",
+      "job": "Doctor",
+      "skill": 9.34,
+      "timeseries": [
+        {
+          "timestep": 0,
+          "wealth": 10962.31,
+          "income": 3905.16,
+          "consumption": 2380.32,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.16,
+          "skill": 9.25
+        },
+        {
+          "timestep": 1,
+          "wealth": 11929.72,
+          "income": 2554.97,
+          "consumption": 1673.3,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.12,
+          "skill": 9.2
+        },
+        {
+          "timestep": 2,
+          "wealth": 9873.44,
+          "income": 0,
+          "consumption": 1856.41,
+          "employed": false,
+          "work_action": 0,
+          "consumption_action": 0.19,
+          "skill": 9.51
+        },
+        {
+          "timestep": 3,
+          "wealth": 10667.9,
+          "income": 2966.95,
+          "consumption": 2202.33,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.16,
+          "skill": 9.38
+        },
+        {
+          "timestep": 4,
+          "wealth": 10960.62,
+          "income": 2015.03,
+          "consumption": 1830.7,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.14,
+          "skill": 9.45
+        },
+        {
+          "timestep": 5,
+          "wealth": 8738.11,
+          "income": 0,
+          "consumption": 2471.83,
+          "employed": false,
+          "work_action": 0,
+          "consumption_action": 0.28,
+          "skill": 9.51
+        },
+        {
+          "timestep": 6,
+          "wealth": 10201.76,
+          "income": 3865.74,
+          "consumption": 2381.8,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.17,
+          "skill": 9.54
+        },
+        {
+          "timestep": 7,
+          "wealth": 11831.86,
+          "income": 3621.29,
+          "consumption": 1990.98,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.13,
+          "skill": 9.49
+        },
+        {
+          "timestep": 8,
+          "wealth": 9290.73,
+          "income": 0,
+          "consumption": 2408.44,
+          "employed": false,
+          "work_action": 0,
+          "consumption_action": 0.26,
+          "skill": 9.38
+        },
+        {
+          "timestep": 9,
+          "wealth": 10943.24,
+          "income": 3915.95,
+          "consumption": 2133.03,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.14,
+          "skill": 9.26
+        },
+        {
+          "timestep": 10,
+          "wealth": 13263.66,
+          "income": 3861.1,
+          "consumption": 1662.12,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.1,
+          "skill": 9.37
+        },
+        {
+          "timestep": 11,
+          "wealth": 14701.54,
+          "income": 3328.53,
+          "consumption": 1905.1,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.11,
+          "skill": 9.29
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "name": "Peter",
+      "age": 35,
+      "city": "New York",
+      "job": "Engineer",
+      "skill": 9.37,
+      "timeseries": [
+        {
+          "timestep": 0,
+          "wealth": 7526.26,
+          "income": 0,
+          "consumption": 1837.65,
+          "employed": false,
+          "work_action": 0,
+          "consumption_action": 0.24,
+          "skill": 9.41
+        },
+        {
+          "timestep": 1,
+          "wealth": 7361.7,
+          "income": 2007.29,
+          "consumption": 2179.77,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.23,
+          "skill": 9.5
+        },
+        {
+          "timestep": 2,
+          "wealth": 8512.97,
+          "income": 2364.68,
+          "consumption": 1504.73,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.14,
+          "skill": 9.5
+        },
+        {
+          "timestep": 3,
+          "wealth": 8352.65,
+          "income": 2309.56,
+          "consumption": 2471.63,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.23,
+          "skill": 9.46
+        },
+        {
+          "timestep": 4,
+          "wealth": 10311.63,
+          "income": 3627.6,
+          "consumption": 1565.97,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.11,
+          "skill": 9.35
+        },
+        {
+          "timestep": 5,
+          "wealth": 11765.9,
+          "income": 3459.65,
+          "consumption": 1936.85,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.13,
+          "skill": 9.52
+        },
+        {
+          "timestep": 6,
+          "wealth": 13375.12,
+          "income": 3222.06,
+          "consumption": 1698.73,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.1,
+          "skill": 9.57
+        },
+        {
+          "timestep": 7,
+          "wealth": 14873.52,
+          "income": 3776.54,
+          "consumption": 2128.49,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.11,
+          "skill": 9.56
+        },
+        {
+          "timestep": 8,
+          "wealth": 15247.13,
+          "income": 2173.07,
+          "consumption": 1985.91,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.11,
+          "skill": 9.3
+        },
+        {
+          "timestep": 9,
+          "wealth": 13201.17,
+          "income": 0,
+          "consumption": 1929.9,
+          "employed": false,
+          "work_action": 0,
+          "consumption_action": 0.15,
+          "skill": 9.29
+        },
+        {
+          "timestep": 10,
+          "wealth": 14044.11,
+          "income": 3104.88,
+          "consumption": 2265.9,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.13,
+          "skill": 9.42
+        },
+        {
+          "timestep": 11,
+          "wealth": 15827.74,
+          "income": 3779.63,
+          "consumption": 2185.23,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.11,
+          "skill": 9.49
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "name": "Quinn",
+      "age": 42,
+      "city": "Chicago",
+      "job": "Engineer",
+      "skill": 13.77,
+      "timeseries": [
+        {
+          "timestep": 0,
+          "wealth": 10030.8,
+          "income": 2638.95,
+          "consumption": 1683.04,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.13,
+          "skill": 13.86
+        },
+        {
+          "timestep": 1,
+          "wealth": 8140.66,
+          "income": 0,
+          "consumption": 1785.07,
+          "employed": false,
+          "work_action": 0,
+          "consumption_action": 0.22,
+          "skill": 13.81
+        },
+        {
+          "timestep": 2,
+          "wealth": 8923.95,
+          "income": 3167.36,
+          "consumption": 2471.46,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.2,
+          "skill": 13.75
+        },
+        {
+          "timestep": 3,
+          "wealth": 9830.44,
+          "income": 2591.65,
+          "consumption": 1935.63,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.16,
+          "skill": 13.65
+        },
+        {
+          "timestep": 4,
+          "wealth": 10542.06,
+          "income": 2841.62,
+          "consumption": 1992.54,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.15,
+          "skill": 13.8
+        },
+        {
+          "timestep": 5,
+          "wealth": 11682.33,
+          "income": 3009.43,
+          "consumption": 2031.48,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.14,
+          "skill": 13.65
+        },
+        {
+          "timestep": 6,
+          "wealth": 13483.59,
+          "income": 3418.94,
+          "consumption": 1502.74,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.09,
+          "skill": 13.58
+        },
+        {
+          "timestep": 7,
+          "wealth": 15522.39,
+          "income": 3643.67,
+          "consumption": 1608.39,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.08,
+          "skill": 13.59
+        },
+        {
+          "timestep": 8,
+          "wealth": 16378.93,
+          "income": 3292.29,
+          "consumption": 2479.7,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.13,
+          "skill": 13.83
+        },
+        {
+          "timestep": 9,
+          "wealth": 17125.26,
+          "income": 2713.82,
+          "consumption": 2075.88,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.1,
+          "skill": 13.8
+        },
+        {
+          "timestep": 10,
+          "wealth": 18610.45,
+          "income": 3569.36,
+          "consumption": 1939.67,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.09,
+          "skill": 13.94
+        },
+        {
+          "timestep": 11,
+          "wealth": 19377.56,
+          "income": 2590.25,
+          "consumption": 1882.65,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.09,
+          "skill": 13.66
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "name": "Rachel",
+      "age": 42,
+      "city": "New York",
+      "job": "Accountant",
+      "skill": 14.64,
+      "timeseries": [
+        {
+          "timestep": 0,
+          "wealth": 4747.15,
+          "income": 2439.24,
+          "consumption": 1587.8,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.22,
+          "skill": 14.47
+        },
+        {
+          "timestep": 1,
+          "wealth": 6706.64,
+          "income": 3517.66,
+          "consumption": 1647.97,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.16,
+          "skill": 14.63
+        },
+        {
+          "timestep": 2,
+          "wealth": 7092.39,
+          "income": 2044.49,
+          "consumption": 1681.07,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.18,
+          "skill": 14.71
+        },
+        {
+          "timestep": 3,
+          "wealth": 8829.62,
+          "income": 3558.93,
+          "consumption": 2014.53,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.16,
+          "skill": 14.62
+        },
+        {
+          "timestep": 4,
+          "wealth": 10107.22,
+          "income": 2937.52,
+          "consumption": 1575.02,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.12,
+          "skill": 14.48
+        },
+        {
+          "timestep": 5,
+          "wealth": 11474.51,
+          "income": 3256.5,
+          "consumption": 1937.17,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.13,
+          "skill": 14.45
+        },
+        {
+          "timestep": 6,
+          "wealth": 13745.22,
+          "income": 3971.47,
+          "consumption": 1667.75,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.09,
+          "skill": 14.51
+        },
+        {
+          "timestep": 7,
+          "wealth": 15489.31,
+          "income": 3963.71,
+          "consumption": 2230.2,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.11,
+          "skill": 14.53
+        },
+        {
+          "timestep": 8,
+          "wealth": 16625.96,
+          "income": 2859.03,
+          "consumption": 1859.84,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.1,
+          "skill": 14.59
+        },
+        {
+          "timestep": 9,
+          "wealth": 18113.18,
+          "income": 3464.53,
+          "consumption": 1974.18,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.09,
+          "skill": 14.61
+        },
+        {
+          "timestep": 10,
+          "wealth": 15700.65,
+          "income": 0,
+          "consumption": 2472.38,
+          "employed": false,
+          "work_action": 0,
+          "consumption_action": 0.16,
+          "skill": 14.72
+        },
+        {
+          "timestep": 11,
+          "wealth": 13632.75,
+          "income": 0,
+          "consumption": 1997.33,
+          "employed": false,
+          "work_action": 0,
+          "consumption_action": 0.15,
+          "skill": 14.77
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "name": "Sam",
+      "age": 34,
+      "city": "Chicago",
+      "job": "Lawyer",
+      "skill": 9.4,
+      "timeseries": [
+        {
+          "timestep": 0,
+          "wealth": 4169.01,
+          "income": 2429.21,
+          "consumption": 1773.93,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.27,
+          "skill": 9.32
+        },
+        {
+          "timestep": 1,
+          "wealth": 4843.94,
+          "income": 2901.76,
+          "consumption": 2439.03,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.31,
+          "skill": 9.3
+        },
+        {
+          "timestep": 2,
+          "wealth": 5303.51,
+          "income": 2334.58,
+          "consumption": 2047.08,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.27,
+          "skill": 9.22
+        },
+        {
+          "timestep": 3,
+          "wealth": 6653.4,
+          "income": 3273.87,
+          "consumption": 2169.05,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.22,
+          "skill": 9.39
+        },
+        {
+          "timestep": 4,
+          "wealth": 7767.45,
+          "income": 2780.42,
+          "consumption": 1552.7,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.15,
+          "skill": 9.45
+        },
+        {
+          "timestep": 5,
+          "wealth": 9227.79,
+          "income": 3711.81,
+          "consumption": 2122.11,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.16,
+          "skill": 9.38
+        },
+        {
+          "timestep": 6,
+          "wealth": 9886.84,
+          "income": 2831.07,
+          "consumption": 2423.68,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.19,
+          "skill": 9.51
+        },
+        {
+          "timestep": 7,
+          "wealth": 11553.69,
+          "income": 3143.26,
+          "consumption": 1545.67,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.11,
+          "skill": 9.22
+        },
+        {
+          "timestep": 8,
+          "wealth": 12926.04,
+          "income": 3077.11,
+          "consumption": 1645.45,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.1,
+          "skill": 9.41
+        },
+        {
+          "timestep": 9,
+          "wealth": 14836.18,
+          "income": 3377.08,
+          "consumption": 1696.18,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.09,
+          "skill": 9.47
+        },
+        {
+          "timestep": 10,
+          "wealth": 15034.5,
+          "income": 2266.59,
+          "consumption": 1901.08,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.11,
+          "skill": 9.46
+        },
+        {
+          "timestep": 11,
+          "wealth": 15957.74,
+          "income": 2534.35,
+          "consumption": 1579.11,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.09,
+          "skill": 9.54
+        }
+      ]
+    },
+    {
+      "id": "19",
+      "name": "Tina",
+      "age": 54,
+      "city": "New York",
+      "job": "Doctor",
+      "skill": 13.71,
+      "timeseries": [
+        {
+          "timestep": 0,
+          "wealth": 8395.7,
+          "income": 3116.08,
+          "consumption": 2066.62,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.18,
+          "skill": 13.55
+        },
+        {
+          "timestep": 1,
+          "wealth": 9266.86,
+          "income": 2188.28,
+          "consumption": 1557.94,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.14,
+          "skill": 13.83
+        },
+        {
+          "timestep": 2,
+          "wealth": 9004.67,
+          "income": 2074.03,
+          "consumption": 2410.07,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.22,
+          "skill": 13.65
+        },
+        {
+          "timestep": 3,
+          "wealth": 9933.42,
+          "income": 2895.1,
+          "consumption": 1888.64,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.15,
+          "skill": 13.74
+        },
+        {
+          "timestep": 4,
+          "wealth": 10813.53,
+          "income": 2531.46,
+          "consumption": 1663.37,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.12,
+          "skill": 13.55
+        },
+        {
+          "timestep": 5,
+          "wealth": 11749.44,
+          "income": 3141.58,
+          "consumption": 2172.78,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.15,
+          "skill": 13.89
+        },
+        {
+          "timestep": 6,
+          "wealth": 13281.16,
+          "income": 2861.96,
+          "consumption": 1608.55,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.1,
+          "skill": 13.64
+        },
+        {
+          "timestep": 7,
+          "wealth": 15032.99,
+          "income": 3480.65,
+          "consumption": 1739.91,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.09,
+          "skill": 13.79
+        },
+        {
+          "timestep": 8,
+          "wealth": 15936.99,
+          "income": 2722.01,
+          "consumption": 1768.86,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.09,
+          "skill": 13.73
+        },
+        {
+          "timestep": 9,
+          "wealth": 17282.46,
+          "income": 3087.39,
+          "consumption": 1733.73,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.09,
+          "skill": 13.62
+        },
+        {
+          "timestep": 10,
+          "wealth": 15193.16,
+          "income": 0,
+          "consumption": 1950.25,
+          "employed": false,
+          "work_action": 0,
+          "consumption_action": 0.13,
+          "skill": 13.78
+        },
+        {
+          "timestep": 11,
+          "wealth": 17624.85,
+          "income": 3997.89,
+          "consumption": 1749.62,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.08,
+          "skill": 13.51
+        }
+      ]
+    },
+    {
+      "id": "20",
+      "name": "Uma",
+      "age": 33,
+      "city": "Chicago",
+      "job": "Artist",
+      "skill": 14.65,
+      "timeseries": [
+        {
+          "timestep": 0,
+          "wealth": 9450.79,
+          "income": 3433.4,
+          "consumption": 2101.93,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.16,
+          "skill": 14.68
+        },
+        {
+          "timestep": 1,
+          "wealth": 10520.74,
+          "income": 2845.53,
+          "consumption": 1890.19,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.14,
+          "skill": 14.55
+        },
+        {
+          "timestep": 2,
+          "wealth": 11348.13,
+          "income": 2678.9,
+          "consumption": 2079.17,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.15,
+          "skill": 14.64
+        },
+        {
+          "timestep": 3,
+          "wealth": 12474.6,
+          "income": 3205.69,
+          "consumption": 2339.79,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.15,
+          "skill": 14.7
+        },
+        {
+          "timestep": 4,
+          "wealth": 12246.88,
+          "income": 2003.32,
+          "consumption": 2157.68,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.15,
+          "skill": 14.53
+        },
+        {
+          "timestep": 5,
+          "wealth": 10139.4,
+          "income": 0,
+          "consumption": 2106.35,
+          "employed": false,
+          "work_action": 0,
+          "consumption_action": 0.21,
+          "skill": 14.75
+        },
+        {
+          "timestep": 6,
+          "wealth": 8257.2,
+          "income": 0,
+          "consumption": 1818.62,
+          "employed": false,
+          "work_action": 0,
+          "consumption_action": 0.22,
+          "skill": 14.74
+        },
+        {
+          "timestep": 7,
+          "wealth": 8866.33,
+          "income": 2473.73,
+          "consumption": 2102.02,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.19,
+          "skill": 14.81
+        },
+        {
+          "timestep": 8,
+          "wealth": 10235.91,
+          "income": 2760.44,
+          "consumption": 1675.03,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.13,
+          "skill": 14.46
+        },
+        {
+          "timestep": 9,
+          "wealth": 11243.73,
+          "income": 2696.0,
+          "consumption": 1744.19,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.13,
+          "skill": 14.74
+        },
+        {
+          "timestep": 10,
+          "wealth": 11432.09,
+          "income": 2021.73,
+          "consumption": 1773.81,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.13,
+          "skill": 14.83
+        },
+        {
+          "timestep": 11,
+          "wealth": 11786.77,
+          "income": 2345.9,
+          "consumption": 1983.0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.14,
+          "skill": 14.64
+        }
+      ]
+    },
+    {
+      "id": "21",
+      "name": "Victor",
+      "age": 36,
+      "city": "Houston",
+      "job": "Doctor",
+      "skill": 14.64,
+      "timeseries": [
+        {
+          "timestep": 0,
+          "wealth": 7502.66,
+          "income": 2390.32,
+          "consumption": 1727.58,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.17,
+          "skill": 14.65
+        },
+        {
+          "timestep": 1,
+          "wealth": 8863.37,
+          "income": 2996.01,
+          "consumption": 1867.98,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.16,
+          "skill": 14.79
+        },
+        {
+          "timestep": 2,
+          "wealth": 9557.95,
+          "income": 2799.2,
+          "consumption": 2079.31,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.17,
+          "skill": 14.49
+        },
+        {
+          "timestep": 3,
+          "wealth": 10336.08,
+          "income": 2345.57,
+          "consumption": 1732.32,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.14,
+          "skill": 14.64
+        },
+        {
+          "timestep": 4,
+          "wealth": 11375.02,
+          "income": 3484.18,
+          "consumption": 2340.71,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.16,
+          "skill": 14.8
+        },
+        {
+          "timestep": 5,
+          "wealth": 11986.57,
+          "income": 2623.19,
+          "consumption": 2138.81,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.15,
+          "skill": 14.64
+        },
+        {
+          "timestep": 6,
+          "wealth": 12830.95,
+          "income": 2392.86,
+          "consumption": 1600.85,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.11,
+          "skill": 14.72
+        },
+        {
+          "timestep": 7,
+          "wealth": 14015.76,
+          "income": 2751.79,
+          "consumption": 1555.81,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.09,
+          "skill": 14.52
+        },
+        {
+          "timestep": 8,
+          "wealth": 15280.88,
+          "income": 3250.76,
+          "consumption": 2237.65,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.12,
+          "skill": 14.72
+        },
+        {
+          "timestep": 9,
+          "wealth": 12926.24,
+          "income": 0,
+          "consumption": 2276.4,
+          "employed": false,
+          "work_action": 0,
+          "consumption_action": 0.18,
+          "skill": 14.63
+        },
+        {
+          "timestep": 10,
+          "wealth": 14609.96,
+          "income": 3556.04,
+          "consumption": 1811.15,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.1,
+          "skill": 14.79
+        },
+        {
+          "timestep": 11,
+          "wealth": 16483.79,
+          "income": 3636.67,
+          "consumption": 2021.76,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.1,
+          "skill": 14.55
+        }
+      ]
+    },
+    {
+      "id": "22",
+      "name": "Wendy",
+      "age": 49,
+      "city": "Chicago",
+      "job": "Doctor",
+      "skill": 9.84,
+      "timeseries": [
+        {
+          "timestep": 0,
+          "wealth": 7009.55,
+          "income": 3865.54,
+          "consumption": 2332.61,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.21,
+          "skill": 9.75
+        },
+        {
+          "timestep": 1,
+          "wealth": 7441.23,
+          "income": 2340.7,
+          "consumption": 1830.48,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.19,
+          "skill": 9.83
+        },
+        {
+          "timestep": 2,
+          "wealth": 5346.22,
+          "income": 0,
+          "consumption": 2192.38,
+          "employed": false,
+          "work_action": 0,
+          "consumption_action": 0.41,
+          "skill": 9.76
+        },
+        {
+          "timestep": 3,
+          "wealth": 5389.65,
+          "income": 2416.92,
+          "consumption": 2281.04,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.29,
+          "skill": 9.66
+        },
+        {
+          "timestep": 4,
+          "wealth": 5447.51,
+          "income": 2530.32,
+          "consumption": 2284.82,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.29,
+          "skill": 9.68
+        },
+        {
+          "timestep": 5,
+          "wealth": 6259.12,
+          "income": 2339.21,
+          "consumption": 1556.79,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.18,
+          "skill": 9.73
+        },
+        {
+          "timestep": 6,
+          "wealth": 6625.07,
+          "income": 2649.2,
+          "consumption": 2388.79,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.26,
+          "skill": 9.69
+        },
+        {
+          "timestep": 7,
+          "wealth": 8031.29,
+          "income": 3894.98,
+          "consumption": 2478.29,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.21,
+          "skill": 9.82
+        },
+        {
+          "timestep": 8,
+          "wealth": 8780.81,
+          "income": 3211.5,
+          "consumption": 2402.99,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.2,
+          "skill": 9.9
+        },
+        {
+          "timestep": 9,
+          "wealth": 9596.5,
+          "income": 2711.28,
+          "consumption": 2064.06,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.17,
+          "skill": 9.68
+        },
+        {
+          "timestep": 10,
+          "wealth": 11371.94,
+          "income": 3747.11,
+          "consumption": 1995.07,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.13,
+          "skill": 9.82
+        },
+        {
+          "timestep": 11,
+          "wealth": 12205.96,
+          "income": 2231.28,
+          "consumption": 1691.52,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.12,
+          "skill": 9.97
+        }
+      ]
+    },
+    {
+      "id": "23",
+      "name": "Xander",
+      "age": 58,
+      "city": "Chicago",
+      "job": "Lawyer",
+      "skill": 9.88,
+      "timeseries": [
+        {
+          "timestep": 0,
+          "wealth": 8871.46,
+          "income": 2171.19,
+          "consumption": 2076.67,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.19,
+          "skill": 9.7
+        },
+        {
+          "timestep": 1,
+          "wealth": 10088.06,
+          "income": 2644.24,
+          "consumption": 1557.71,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.12,
+          "skill": 10.01
+        },
+        {
+          "timestep": 2,
+          "wealth": 8186.63,
+          "income": 0,
+          "consumption": 1847.53,
+          "employed": false,
+          "work_action": 0,
+          "consumption_action": 0.23,
+          "skill": 9.69
+        },
+        {
+          "timestep": 3,
+          "wealth": 8729.77,
+          "income": 2404.07,
+          "consumption": 1979.3,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.18,
+          "skill": 9.74
+        },
+        {
+          "timestep": 4,
+          "wealth": 8900.66,
+          "income": 2375.83,
+          "consumption": 2423.11,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.21,
+          "skill": 10.01
+        },
+        {
+          "timestep": 5,
+          "wealth": 9701.02,
+          "income": 3238.28,
+          "consumption": 2469.14,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.19,
+          "skill": 9.87
+        },
+        {
+          "timestep": 6,
+          "wealth": 10627.97,
+          "income": 2253.17,
+          "consumption": 1562.99,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.12,
+          "skill": 9.99
+        },
+        {
+          "timestep": 7,
+          "wealth": 11160.09,
+          "income": 2258.57,
+          "consumption": 1800.68,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.13,
+          "skill": 9.77
+        },
+        {
+          "timestep": 8,
+          "wealth": 12667.76,
+          "income": 3839.78,
+          "consumption": 2211.51,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.13,
+          "skill": 10.08
+        },
+        {
+          "timestep": 9,
+          "wealth": 13260.82,
+          "income": 3245.89,
+          "consumption": 2475.5,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.15,
+          "skill": 9.68
+        },
+        {
+          "timestep": 10,
+          "wealth": 13143.67,
+          "income": 2002.81,
+          "consumption": 2344.1,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.15,
+          "skill": 9.88
+        },
+        {
+          "timestep": 11,
+          "wealth": 11159.57,
+          "income": 0,
+          "consumption": 2183.5,
+          "employed": false,
+          "work_action": 0,
+          "consumption_action": 0.2,
+          "skill": 9.75
+        }
+      ]
+    },
+    {
+      "id": "24",
+      "name": "Yara",
+      "age": 28,
+      "city": "Houston",
+      "job": "Doctor",
+      "skill": 13.12,
+      "timeseries": [
+        {
+          "timestep": 0,
+          "wealth": 1502.0,
+          "income": 0,
+          "consumption": 1636.14,
+          "employed": false,
+          "work_action": 0,
+          "consumption_action": 1.09,
+          "skill": 13.03
+        },
+        {
+          "timestep": 1,
+          "wealth": 2408.44,
+          "income": 3304.23,
+          "consumption": 2330.07,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.41,
+          "skill": 13.29
+        },
+        {
+          "timestep": 2,
+          "wealth": 4565.42,
+          "income": 3768.99,
+          "consumption": 1782.46,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.21,
+          "skill": 13.19
+        },
+        {
+          "timestep": 3,
+          "wealth": 4781.39,
+          "income": 2520.02,
+          "consumption": 2479.55,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.34,
+          "skill": 13.27
+        },
+        {
+          "timestep": 4,
+          "wealth": 7306.6,
+          "income": 3986.66,
+          "consumption": 1594.17,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.14,
+          "skill": 13.12
+        },
+        {
+          "timestep": 5,
+          "wealth": 8530.03,
+          "income": 2607.56,
+          "consumption": 1662.62,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.15,
+          "skill": 13.1
+        },
+        {
+          "timestep": 6,
+          "wealth": 9089.09,
+          "income": 2311.93,
+          "consumption": 1999.42,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.18,
+          "skill": 13.3
+        },
+        {
+          "timestep": 7,
+          "wealth": 9250.67,
+          "income": 2104.8,
+          "consumption": 2205.19,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.19,
+          "skill": 13.16
+        },
+        {
+          "timestep": 8,
+          "wealth": 10772.17,
+          "income": 3701.06,
+          "consumption": 2123.1,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.15,
+          "skill": 12.93
+        },
+        {
+          "timestep": 9,
+          "wealth": 11143.85,
+          "income": 2590.16,
+          "consumption": 2188.44,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.16,
+          "skill": 13.28
+        },
+        {
+          "timestep": 10,
+          "wealth": 9669.03,
+          "income": 0,
+          "consumption": 1674.98,
+          "employed": false,
+          "work_action": 0,
+          "consumption_action": 0.17,
+          "skill": 13.0
+        },
+        {
+          "timestep": 11,
+          "wealth": 10578.88,
+          "income": 3477.93,
+          "consumption": 2429.1,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.17,
+          "skill": 12.95
+        }
+      ]
+    },
+    {
+      "id": "25",
+      "name": "Zack",
+      "age": 40,
+      "city": "Los Angeles",
+      "job": "Doctor",
+      "skill": 13.22,
+      "timeseries": [
+        {
+          "timestep": 0,
+          "wealth": 8974.95,
+          "income": 2480.59,
+          "consumption": 2467.82,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.22,
+          "skill": 13.24
+        },
+        {
+          "timestep": 1,
+          "wealth": 10996.02,
+          "income": 3648.9,
+          "consumption": 1898.57,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.13,
+          "skill": 13.26
+        },
+        {
+          "timestep": 2,
+          "wealth": 11495.44,
+          "income": 2515.03,
+          "consumption": 2003.9,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.14,
+          "skill": 13.13
+        },
+        {
+          "timestep": 3,
+          "wealth": 12003.64,
+          "income": 2036.2,
+          "consumption": 1580.74,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.11,
+          "skill": 13.38
+        },
+        {
+          "timestep": 4,
+          "wealth": 12288.36,
+          "income": 2412.02,
+          "consumption": 2383.22,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.16,
+          "skill": 13.38
+        },
+        {
+          "timestep": 5,
+          "wealth": 13230.56,
+          "income": 2756.77,
+          "consumption": 1900.14,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.12,
+          "skill": 13.1
+        },
+        {
+          "timestep": 6,
+          "wealth": 12766.33,
+          "income": 2093.59,
+          "consumption": 2398.35,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.16,
+          "skill": 13.18
+        },
+        {
+          "timestep": 7,
+          "wealth": 12772.54,
+          "income": 2319.88,
+          "consumption": 2224.64,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.15,
+          "skill": 13.4
+        },
+        {
+          "timestep": 8,
+          "wealth": 12732.69,
+          "income": 2051.85,
+          "consumption": 1954.09,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.13,
+          "skill": 13.35
+        },
+        {
+          "timestep": 9,
+          "wealth": 14027.03,
+          "income": 2799.73,
+          "consumption": 1544.59,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.09,
+          "skill": 13.15
+        },
+        {
+          "timestep": 10,
+          "wealth": 12545.13,
+          "income": 0,
+          "consumption": 1658.97,
+          "employed": false,
+          "work_action": 0,
+          "consumption_action": 0.13,
+          "skill": 13.23
+        },
+        {
+          "timestep": 11,
+          "wealth": 10187.25,
+          "income": 0,
+          "consumption": 2478.95,
+          "employed": false,
+          "work_action": 0,
+          "consumption_action": 0.24,
+          "skill": 13.24
+        }
+      ]
+    },
+    {
+      "id": "26",
+      "name": "Amy",
+      "age": 51,
+      "city": "Phoenix",
+      "job": "Artist",
+      "skill": 8.96,
+      "timeseries": [
+        {
+          "timestep": 0,
+          "wealth": 8421.03,
+          "income": 3955.94,
+          "consumption": 1898.8,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.15,
+          "skill": 9.12
+        },
+        {
+          "timestep": 1,
+          "wealth": 9283.35,
+          "income": 3059.01,
+          "consumption": 2110.31,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.17,
+          "skill": 9.15
+        },
+        {
+          "timestep": 2,
+          "wealth": 9849.19,
+          "income": 2713.27,
+          "consumption": 2176.99,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.17,
+          "skill": 8.85
+        },
+        {
+          "timestep": 3,
+          "wealth": 11824.32,
+          "income": 3507.96,
+          "consumption": 1750.6,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.11,
+          "skill": 9.15
+        },
+        {
+          "timestep": 4,
+          "wealth": 12615.11,
+          "income": 3383.64,
+          "consumption": 2467.34,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.15,
+          "skill": 8.93
+        },
+        {
+          "timestep": 5,
+          "wealth": 13807.96,
+          "income": 3123.82,
+          "consumption": 1836.25,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.11,
+          "skill": 8.88
+        },
+        {
+          "timestep": 6,
+          "wealth": 16038.73,
+          "income": 3982.92,
+          "consumption": 1558.98,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.08,
+          "skill": 8.89
+        },
+        {
+          "timestep": 7,
+          "wealth": 17545.65,
+          "income": 3814.35,
+          "consumption": 2196.8,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.1,
+          "skill": 8.82
+        },
+        {
+          "timestep": 8,
+          "wealth": 18538.42,
+          "income": 2992.62,
+          "consumption": 2188.46,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.1,
+          "skill": 9.09
+        },
+        {
+          "timestep": 9,
+          "wealth": 18404.05,
+          "income": 2322.8,
+          "consumption": 2408.42,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.12,
+          "skill": 8.98
+        },
+        {
+          "timestep": 10,
+          "wealth": 18835.82,
+          "income": 2606.42,
+          "consumption": 2208.4,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.1,
+          "skill": 9.15
+        },
+        {
+          "timestep": 11,
+          "wealth": 18569.95,
+          "income": 2205.59,
+          "consumption": 2275.58,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.11,
+          "skill": 8.86
+        }
+      ]
+    },
+    {
+      "id": "27",
+      "name": "Ben",
+      "age": 37,
+      "city": "Phoenix",
+      "job": "Artist",
+      "skill": 10.32,
+      "timeseries": [
+        {
+          "timestep": 0,
+          "wealth": 7438.1,
+          "income": 3122.38,
+          "consumption": 1600.65,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.15,
+          "skill": 10.17
+        },
+        {
+          "timestep": 1,
+          "wealth": 6941.99,
+          "income": 2047.53,
+          "consumption": 2399.61,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.27,
+          "skill": 10.37
+        },
+        {
+          "timestep": 2,
+          "wealth": 7590.57,
+          "income": 2887.12,
+          "consumption": 2374.63,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.23,
+          "skill": 10.47
+        },
+        {
+          "timestep": 3,
+          "wealth": 8913.28,
+          "income": 2965.56,
+          "consumption": 1714.76,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.14,
+          "skill": 10.3
+        },
+        {
+          "timestep": 4,
+          "wealth": 9690.71,
+          "income": 2639.04,
+          "consumption": 1799.99,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.15,
+          "skill": 10.2
+        },
+        {
+          "timestep": 5,
+          "wealth": 10295.09,
+          "income": 2235.3,
+          "consumption": 1862.55,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.15,
+          "skill": 10.15
+        },
+        {
+          "timestep": 6,
+          "wealth": 11664.15,
+          "income": 3315.81,
+          "consumption": 1775.69,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.12,
+          "skill": 10.38
+        },
+        {
+          "timestep": 7,
+          "wealth": 11970.53,
+          "income": 2474.55,
+          "consumption": 2220.06,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.15,
+          "skill": 10.45
+        },
+        {
+          "timestep": 8,
+          "wealth": 12984.07,
+          "income": 3179.79,
+          "consumption": 2353.77,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.15,
+          "skill": 10.14
+        },
+        {
+          "timestep": 9,
+          "wealth": 12888.95,
+          "income": 2259.09,
+          "consumption": 2298.68,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.15,
+          "skill": 10.18
+        },
+        {
+          "timestep": 10,
+          "wealth": 10520.23,
+          "income": 0,
+          "consumption": 2423.02,
+          "employed": false,
+          "work_action": 0,
+          "consumption_action": 0.23,
+          "skill": 10.51
+        },
+        {
+          "timestep": 11,
+          "wealth": 12292.76,
+          "income": 3457.02,
+          "consumption": 1932.75,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.12,
+          "skill": 10.29
+        }
+      ]
+    },
+    {
+      "id": "28",
+      "name": "Cathy",
+      "age": 31,
+      "city": "Philadelphia",
+      "job": "Teacher",
+      "skill": 8.36,
+      "timeseries": [
+        {
+          "timestep": 0,
+          "wealth": 8453.34,
+          "income": 3464.83,
+          "consumption": 2275.85,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.19,
+          "skill": 8.32
+        },
+        {
+          "timestep": 1,
+          "wealth": 9380.92,
+          "income": 3373.96,
+          "consumption": 2274.3,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.18,
+          "skill": 8.4
+        },
+        {
+          "timestep": 2,
+          "wealth": 10356.54,
+          "income": 2608.05,
+          "consumption": 1524.01,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.12,
+          "skill": 8.38
+        },
+        {
+          "timestep": 3,
+          "wealth": 8499.54,
+          "income": 0,
+          "consumption": 1727.99,
+          "employed": false,
+          "work_action": 0,
+          "consumption_action": 0.2,
+          "skill": 8.23
+        },
+        {
+          "timestep": 4,
+          "wealth": 8503.74,
+          "income": 2322.48,
+          "consumption": 2364.88,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.22,
+          "skill": 8.21
+        },
+        {
+          "timestep": 5,
+          "wealth": 10132.43,
+          "income": 3756.55,
+          "consumption": 2406.75,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.17,
+          "skill": 8.45
+        },
+        {
+          "timestep": 6,
+          "wealth": 9930.1,
+          "income": 2240.31,
+          "consumption": 2307.33,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.19,
+          "skill": 8.25
+        },
+        {
+          "timestep": 7,
+          "wealth": 10702.89,
+          "income": 2928.71,
+          "consumption": 2164.39,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.16,
+          "skill": 8.26
+        },
+        {
+          "timestep": 8,
+          "wealth": 12265.64,
+          "income": 3903.12,
+          "consumption": 2425.15,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.15,
+          "skill": 8.29
+        },
+        {
+          "timestep": 9,
+          "wealth": 13030.66,
+          "income": 2732.69,
+          "consumption": 1783.38,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.11,
+          "skill": 8.16
+        },
+        {
+          "timestep": 10,
+          "wealth": 14613.84,
+          "income": 3856.55,
+          "consumption": 2292.9,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.12,
+          "skill": 8.34
+        },
+        {
+          "timestep": 11,
+          "wealth": 15266.38,
+          "income": 2243.73,
+          "consumption": 1847.32,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.11,
+          "skill": 8.25
+        }
+      ]
+    },
+    {
+      "id": "29",
+      "name": "Dan",
+      "age": 55,
+      "city": "Houston",
+      "job": "Engineer",
+      "skill": 10.35,
+      "timeseries": [
+        {
+          "timestep": 0,
+          "wealth": 7927.15,
+          "income": 2508.65,
+          "consumption": 1803.0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.17,
+          "skill": 10.25
+        },
+        {
+          "timestep": 1,
+          "wealth": 9535.04,
+          "income": 3816.01,
+          "consumption": 2209.8,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.17,
+          "skill": 10.21
+        },
+        {
+          "timestep": 2,
+          "wealth": 9934.32,
+          "income": 2316.11,
+          "consumption": 1970.68,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.16,
+          "skill": 10.54
+        },
+        {
+          "timestep": 3,
+          "wealth": 9602.37,
+          "income": 2172.16,
+          "consumption": 2427.79,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.21,
+          "skill": 10.25
+        },
+        {
+          "timestep": 4,
+          "wealth": 10647.46,
+          "income": 3435.69,
+          "consumption": 2445.38,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.17,
+          "skill": 10.34
+        },
+        {
+          "timestep": 5,
+          "wealth": 12257.01,
+          "income": 3653.97,
+          "consumption": 1903.93,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.12,
+          "skill": 10.49
+        },
+        {
+          "timestep": 6,
+          "wealth": 14267.35,
+          "income": 3744.12,
+          "consumption": 1555.22,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.09,
+          "skill": 10.31
+        },
+        {
+          "timestep": 7,
+          "wealth": 14883.66,
+          "income": 3014.54,
+          "consumption": 2343.53,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.13,
+          "skill": 10.28
+        },
+        {
+          "timestep": 8,
+          "wealth": 15492.36,
+          "income": 2834.96,
+          "consumption": 2499.85,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.14,
+          "skill": 10.49
+        },
+        {
+          "timestep": 9,
+          "wealth": 17013.82,
+          "income": 2874.42,
+          "consumption": 1511.95,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.08,
+          "skill": 10.16
+        },
+        {
+          "timestep": 10,
+          "wealth": 18461.49,
+          "income": 3102.44,
+          "consumption": 1747.4,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.08,
+          "skill": 10.49
+        },
+        {
+          "timestep": 11,
+          "wealth": 19167.74,
+          "income": 2333.08,
+          "consumption": 1833.2,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.09,
+          "skill": 10.36
+        }
+      ]
+    }
+  ],
+  "environment": {
+    "timeseries": [
+      {
+        "timestep": 0,
+        "price": 0.9884,
+        "interest_rate": 0.0598,
+        "avg_wage": 2792.14,
+        "tax_revenue": 12564.61
+      },
+      {
+        "timestep": 1,
+        "price": 1.0258,
+        "interest_rate": 0.0528,
+        "avg_wage": 2840.46,
+        "tax_revenue": 12782.07
+      },
+      {
+        "timestep": 2,
+        "price": 1.0394,
+        "interest_rate": 0.0486,
+        "avg_wage": 2450.4,
+        "tax_revenue": 11026.8
+      },
+      {
+        "timestep": 3,
+        "price": 1.0308,
+        "interest_rate": 0.0438,
+        "avg_wage": 2660.79,
+        "tax_revenue": 11973.54
+      },
+      {
+        "timestep": 4,
+        "price": 1.0302,
+        "interest_rate": 0.0541,
+        "avg_wage": 2783.55,
+        "tax_revenue": 12525.98
+      },
+      {
+        "timestep": 5,
+        "price": 1.0224,
+        "interest_rate": 0.0533,
+        "avg_wage": 2776.05,
+        "tax_revenue": 12492.24
+      },
+      {
+        "timestep": 6,
+        "price": 1.0105,
+        "interest_rate": 0.0404,
+        "avg_wage": 2889.78,
+        "tax_revenue": 13004.02
+      },
+      {
+        "timestep": 7,
+        "price": 1.0172,
+        "interest_rate": 0.0446,
+        "avg_wage": 2972.79,
+        "tax_revenue": 13377.53
+      },
+      {
+        "timestep": 8,
+        "price": 1.0138,
+        "interest_rate": 0.0549,
+        "avg_wage": 2910.96,
+        "tax_revenue": 13099.32
+      },
+      {
+        "timestep": 9,
+        "price": 1.0374,
+        "interest_rate": 0.0502,
+        "avg_wage": 2719.49,
+        "tax_revenue": 12237.7
+      },
+      {
+        "timestep": 10,
+        "price": 1.078,
+        "interest_rate": 0.0572,
+        "avg_wage": 2436.94,
+        "tax_revenue": 10966.23
+      },
+      {
+        "timestep": 11,
+        "price": 1.0575,
+        "interest_rate": 0.0484,
+        "avg_wage": 2578.88,
+        "tax_revenue": 11604.96
+      }
+    ]
+  },
+  "metrics": {
+    "monthly": [
+      {
+        "timestep": 0,
+        "unemployment_rate": 6.666666666666667,
+        "inflation_rate": 0.0,
+        "gdp_growth_rate": 0.0,
+        "cpi": 100.0,
+        "cpi_growth_rate": 0.0
+      },
+      {
+        "timestep": 1,
+        "unemployment_rate": 3.3333333333333335,
+        "inflation_rate": 3.7838931606637094,
+        "gdp_growth_rate": 1.730730132860063,
+        "cpi": 103.7838931606637,
+        "cpi_growth_rate": 3.7838931606636947
+      },
+      {
+        "timestep": 2,
+        "unemployment_rate": 13.333333333333334,
+        "inflation_rate": 1.3257945018522184,
+        "gdp_growth_rate": -13.732282799264897,
+        "cpi": 105.15985430999596,
+        "cpi_growth_rate": 1.3257945018522277
+      },
+      {
+        "timestep": 3,
+        "unemployment_rate": 3.3333333333333335,
+        "inflation_rate": -0.8274004233211625,
+        "gdp_growth_rate": 8.585768309935803,
+        "cpi": 104.28976123027114,
+        "cpi_growth_rate": -0.8274004233211628
+      },
+      {
+        "timestep": 4,
+        "unemployment_rate": 3.3333333333333335,
+        "inflation_rate": -0.05820721769498777,
+        "gdp_growth_rate": 4.6138753252955125,
+        "cpi": 104.22905706191825,
+        "cpi_growth_rate": -0.05820721769498581
+      },
+      {
+        "timestep": 5,
+        "unemployment_rate": 6.666666666666667,
+        "inflation_rate": -0.757134536983113,
+        "gdp_growth_rate": -0.2693202555536431,
+        "cpi": 103.43990287333065,
+        "cpi_growth_rate": -0.7571345369830966
+      },
+      {
+        "timestep": 6,
+        "unemployment_rate": 6.666666666666667,
+        "inflation_rate": -1.1639280125195641,
+        "gdp_growth_rate": 4.0967497874380605,
+        "cpi": 102.23593686766492,
+        "cpi_growth_rate": -1.1639280125195728
+      },
+      {
+        "timestep": 7,
+        "unemployment_rate": 0.0,
+        "inflation_rate": 0.6630380999505345,
+        "gdp_growth_rate": 2.872292457551942,
+        "cpi": 102.91380008093891,
+        "cpi_growth_rate": 0.6630380999505353
+      },
+      {
+        "timestep": 8,
+        "unemployment_rate": 6.666666666666667,
+        "inflation_rate": -0.3342508847817607,
+        "gdp_growth_rate": -2.079688229534703,
+        "cpi": 102.56980979360584,
+        "cpi_growth_rate": -0.3342508847817609
+      },
+      {
+        "timestep": 9,
+        "unemployment_rate": 6.666666666666667,
+        "inflation_rate": 2.327875320576057,
+        "gdp_growth_rate": -6.577622370255322,
+        "cpi": 104.95750708215299,
+        "cpi_growth_rate": 2.327875320576048
+      },
+      {
+        "timestep": 10,
+        "unemployment_rate": 20.0,
+        "inflation_rate": 3.9136302294196996,
+        "gdp_growth_rate": -10.38980857430797,
+        "cpi": 109.06515580736544,
+        "cpi_growth_rate": 3.9136302294196947
+      },
+      {
+        "timestep": 11,
+        "unemployment_rate": 13.333333333333334,
+        "inflation_rate": -1.9016697588126124,
+        "gdp_growth_rate": 5.824520022864726,
+        "cpi": 106.99109672197493,
+        "cpi_growth_rate": -1.901669758812603
+      }
+    ]
+  }
+}

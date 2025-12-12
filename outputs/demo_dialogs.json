@@ -1,0 +1,247 @@
+{
+  "0": {
+    "profile": {
+      "name": "Alice",
+      "age": 25,
+      "city": "Beijing",
+      "job": "Engineer"
+    },
+    "history": [
+      {
+        "timestep": 1,
+        "observation": {
+          "timestep": 1,
+          "price": 1.05,
+          "unemployment_rate": 0.05,
+          "interest_rate": 0.03
+        },
+        "action": {
+          "labor": 132.0,
+          "consumption_rate": 0.5
+        }
+      },
+      {
+        "timestep": 2,
+        "observation": {
+          "timestep": 2,
+          "price": 1.1,
+          "unemployment_rate": 0.05,
+          "interest_rate": 0.03
+        },
+        "action": {
+          "labor": 132.0,
+          "consumption_rate": 0.5124696968909741
+        }
+      },
+      {
+        "timestep": 3,
+        "observation": {
+          "timestep": 3,
+          "price": 1.15,
+          "unemployment_rate": 0.05,
+          "interest_rate": 0.03
+        },
+        "action": {
+          "labor": 132.0,
+          "consumption_rate": 0.5090793550859949
+        }
+      }
+    ]
+  },
+  "1": {
+    "profile": {
+      "name": "Bob",
+      "age": 30,
+      "city": "Shanghai",
+      "job": "Teacher"
+    },
+    "history": [
+      {
+        "timestep": 1,
+        "observation": {
+          "timestep": 1,
+          "price": 1.05,
+          "unemployment_rate": 0.05,
+          "interest_rate": 0.03
+        },
+        "action": {
+          "labor": 132.0,
+          "consumption_rate": 0.3
+        }
+      },
+      {
+        "timestep": 2,
+        "observation": {
+          "timestep": 2,
+          "price": 1.1,
+          "unemployment_rate": 0.05,
+          "interest_rate": 0.03
+        },
+        "action": {
+          "labor": 132.0,
+          "consumption_rate": 0.5242121210898377
+        }
+      },
+      {
+        "timestep": 3,
+        "observation": {
+          "timestep": 3,
+          "price": 1.15,
+          "unemployment_rate": 0.05,
+          "interest_rate": 0.03
+        },
+        "action": {
+          "labor": 132.0,
+          "consumption_rate": 0.5145198337220984
+        }
+      }
+    ]
+  },
+  "2": {
+    "profile": {
+      "name": "Charlie",
+      "age": 35,
+      "city": "Guangzhou",
+      "job": "Worker"
+    },
+    "history": [
+      {
+        "timestep": 1,
+        "observation": {
+          "timestep": 1,
+          "price": 1.05,
+          "unemployment_rate": 0.05,
+          "interest_rate": 0.03
+        },
+        "action": {
+          "labor": 132.0,
+          "consumption_rate": 0.5
+        }
+      },
+      {
+        "timestep": 2,
+        "observation": {
+          "timestep": 2,
+          "price": 1.1,
+          "unemployment_rate": 0.05,
+          "interest_rate": 0.03
+        },
+        "action": {
+          "labor": 132.0,
+          "consumption_rate": 0.5086818181160468
+        }
+      },
+      {
+        "timestep": 3,
+        "observation": {
+          "timestep": 3,
+          "price": 1.15,
+          "unemployment_rate": 0.05,
+          "interest_rate": 0.03
+        },
+        "action": {
+          "labor": 132.0,
+          "consumption_rate": 0.507265535069496
+        }
+      }
+    ]
+  },
+  "3": {
+    "profile": {
+      "name": "Diana",
+      "age": 28,
+      "city": "Shenzhen",
+      "job": "Manager"
+    },
+    "history": [
+      {
+        "timestep": 1,
+        "observation": {
+          "timestep": 1,
+          "price": 1.05,
+          "unemployment_rate": 0.05,
+          "interest_rate": 0.03
+        },
+        "action": {
+          "labor": 132.0,
+          "consumption_rate": 0.3
+        }
+      },
+      {
+        "timestep": 2,
+        "observation": {
+          "timestep": 2,
+          "price": 1.1,
+          "unemployment_rate": 0.05,
+          "interest_rate": 0.03
+        },
+        "action": {
+          "labor": 132.0,
+          "consumption_rate": 0.5295151513909295
+        }
+      },
+      {
+        "timestep": 3,
+        "observation": {
+          "timestep": 3,
+          "price": 1.15,
+          "unemployment_rate": 0.05,
+          "interest_rate": 0.03
+        },
+        "action": {
+          "labor": 132.0,
+          "consumption_rate": 0.5168864315212089
+        }
+      }
+    ]
+  },
+  "4": {
+    "profile": {
+      "name": "Eve",
+      "age": 32,
+      "city": "Chengdu",
+      "job": "Clerk"
+    },
+    "history": [
+      {
+        "timestep": 1,
+        "observation": {
+          "timestep": 1,
+          "price": 1.05,
+          "unemployment_rate": 0.05,
+          "interest_rate": 0.03
+        },
+        "action": {
+          "labor": 132.0,
+          "consumption_rate": 0.5
+        }
+      },
+      {
+        "timestep": 2,
+        "observation": {
+          "timestep": 2,
+          "price": 1.1,
+          "unemployment_rate": 0.05,
+          "interest_rate": 0.03
+        },
+        "action": {
+          "labor": 132.0,
+          "consumption_rate": 0.514363636227617
+        }
+      },
+      {
+        "timestep": 3,
+        "observation": {
+          "timestep": 3,
+          "price": 1.15,
+          "unemployment_rate": 0.05,
+          "interest_rate": 0.03
+        },
+        "action": {
+          "labor": 132.0,
+          "consumption_rate": 0.5099755040397201
+        }
+      }
+    ]
+  }
+}

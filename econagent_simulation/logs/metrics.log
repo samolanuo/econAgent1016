@@ -1,0 +1,42 @@
+[2025-11-05 11:13:16] [econagent_simulation.data.metrics] [INFO] Starting calculation of all macroeconomic metrics
+[2025-11-05 11:13:16] [econagent_simulation.data.metrics] [INFO] Timestep 0: Unemployment=6.67%, Inflation=0.00%, GDP Growth=0.00%, CPI=100.00, CPI Growth=0.00%
+[2025-11-05 11:13:16] [econagent_simulation.data.metrics] [INFO] Timestep 1: Unemployment=3.33%, Inflation=3.78%, GDP Growth=1.73%, CPI=103.78, CPI Growth=3.78%
+[2025-11-05 11:13:16] [econagent_simulation.data.metrics] [INFO] Timestep 2: Unemployment=13.33%, Inflation=1.33%, GDP Growth=-13.73%, CPI=105.16, CPI Growth=1.33%
+[2025-11-05 11:13:16] [econagent_simulation.data.metrics] [INFO] Timestep 3: Unemployment=3.33%, Inflation=-0.83%, GDP Growth=8.59%, CPI=104.29, CPI Growth=-0.83%
+[2025-11-05 11:13:16] [econagent_simulation.data.metrics] [INFO] Timestep 4: Unemployment=3.33%, Inflation=-0.06%, GDP Growth=4.61%, CPI=104.23, CPI Growth=-0.06%
+[2025-11-05 11:13:16] [econagent_simulation.data.metrics] [INFO] Timestep 5: Unemployment=6.67%, Inflation=-0.76%, GDP Growth=-0.27%, CPI=103.44, CPI Growth=-0.76%
+[2025-11-05 11:13:16] [econagent_simulation.data.metrics] [INFO] Timestep 6: Unemployment=6.67%, Inflation=-1.16%, GDP Growth=4.10%, CPI=102.24, CPI Growth=-1.16%
+[2025-11-05 11:13:16] [econagent_simulation.data.metrics] [INFO] Timestep 7: Unemployment=0.00%, Inflation=0.66%, GDP Growth=2.87%, CPI=102.91, CPI Growth=0.66%
+[2025-11-05 11:13:16] [econagent_simulation.data.metrics] [INFO] Timestep 8: Unemployment=6.67%, Inflation=-0.33%, GDP Growth=-2.08%, CPI=102.57, CPI Growth=-0.33%
+[2025-11-05 11:13:16] [econagent_simulation.data.metrics] [INFO] Timestep 9: Unemployment=6.67%, Inflation=2.33%, GDP Growth=-6.58%, CPI=104.96, CPI Growth=2.33%
+[2025-11-05 11:13:16] [econagent_simulation.data.metrics] [INFO] Timestep 10: Unemployment=20.00%, Inflation=3.91%, GDP Growth=-10.39%, CPI=109.07, CPI Growth=3.91%
+[2025-11-05 11:13:16] [econagent_simulation.data.metrics] [INFO] Timestep 11: Unemployment=13.33%, Inflation=-1.90%, GDP Growth=5.82%, CPI=106.99, CPI Growth=-1.90%
+[2025-11-05 11:13:16] [econagent_simulation.data.metrics] [INFO] Completed calculation for 12 timesteps
+[2025-11-05 11:40:16] [econagent_simulation.data.metrics] [INFO] Starting calculation of all macroeconomic metrics
+[2025-11-05 11:40:16] [econagent_simulation.data.metrics] [INFO] Timestep 0: Unemployment=3.33%, Inflation=0.00%, GDP Growth=0.00%, CPI=100.00, CPI Growth=0.00%, Gini=0.1210
+[2025-11-05 11:40:16] [econagent_simulation.data.metrics] [INFO] Timestep 1: Unemployment=6.67%, Inflation=-0.78%, GDP Growth=-5.84%, CPI=99.22, CPI Growth=-0.78%, Gini=0.1229
+[2025-11-05 11:40:16] [econagent_simulation.data.metrics] [INFO] Timestep 2: Unemployment=6.67%, Inflation=0.29%, GDP Growth=3.68%, CPI=99.50, CPI Growth=0.29%, Gini=0.1515
+[2025-11-05 11:40:16] [econagent_simulation.data.metrics] [INFO] Timestep 3: Unemployment=6.67%, Inflation=3.06%, GDP Growth=-2.72%, CPI=102.55, CPI Growth=3.06%, Gini=0.1458
+[2025-11-05 11:40:16] [econagent_simulation.data.metrics] [INFO] Timestep 4: Unemployment=10.00%, Inflation=2.60%, GDP Growth=-3.99%, CPI=105.21, CPI Growth=2.60%, Gini=0.1505
+[2025-11-05 11:40:16] [econagent_simulation.data.metrics] [INFO] Timestep 5: Unemployment=23.33%, Inflation=2.10%, GDP Growth=-20.15%, CPI=107.42, CPI Growth=2.10%, Gini=0.1733
+[2025-11-05 11:40:16] [econagent_simulation.data.metrics] [INFO] Timestep 6: Unemployment=6.67%, Inflation=-1.81%, GDP Growth=32.10%, CPI=105.47, CPI Growth=-1.81%, Gini=0.1604
+[2025-11-05 11:40:16] [econagent_simulation.data.metrics] [INFO] Timestep 7: Unemployment=3.33%, Inflation=2.86%, GDP Growth=-2.90%, CPI=108.49, CPI Growth=2.86%, Gini=0.1533
+[2025-11-05 11:40:16] [econagent_simulation.data.metrics] [INFO] Timestep 8: Unemployment=16.67%, Inflation=0.66%, GDP Growth=-5.93%, CPI=109.20, CPI Growth=0.66%, Gini=0.1580
+[2025-11-05 11:40:16] [econagent_simulation.data.metrics] [INFO] Timestep 9: Unemployment=16.67%, Inflation=3.86%, GDP Growth=-5.83%, CPI=113.42, CPI Growth=3.86%, Gini=0.1477
+[2025-11-05 11:40:16] [econagent_simulation.data.metrics] [INFO] Timestep 10: Unemployment=20.00%, Inflation=-0.22%, GDP Growth=5.91%, CPI=113.16, CPI Growth=-0.22%, Gini=0.1480
+[2025-11-05 11:40:16] [econagent_simulation.data.metrics] [INFO] Timestep 11: Unemployment=23.33%, Inflation=3.10%, GDP Growth=-13.77%, CPI=116.67, CPI Growth=3.10%, Gini=0.1553
+[2025-11-05 11:40:16] [econagent_simulation.data.metrics] [INFO] Completed calculation for 12 timesteps
+[2025-11-05 11:52:24] [econagent_simulation.data.metrics] [INFO] Starting calculation of all macroeconomic metrics
+[2025-11-05 11:52:24] [econagent_simulation.data.metrics] [INFO] Timestep 0: Unemployment=6.67%, Inflation=0.00%, GDP Growth=0.00%, CPI=100.00, CPI Growth=0.00%, Gini=0.1698
+[2025-11-05 11:52:24] [econagent_simulation.data.metrics] [INFO] Timestep 1: Unemployment=16.67%, Inflation=-0.51%, GDP Growth=-10.85%, CPI=99.49, CPI Growth=-0.51%, Gini=0.1772
+[2025-11-05 11:52:24] [econagent_simulation.data.metrics] [INFO] Timestep 2: Unemployment=6.67%, Inflation=3.24%, GDP Growth=16.09%, CPI=102.72, CPI Growth=3.24%, Gini=0.1699
+[2025-11-05 11:52:24] [econagent_simulation.data.metrics] [INFO] Timestep 3: Unemployment=6.67%, Inflation=0.68%, GDP Growth=-12.35%, CPI=103.41, CPI Growth=0.68%, Gini=0.1465
+[2025-11-05 11:52:24] [econagent_simulation.data.metrics] [INFO] Timestep 4: Unemployment=10.00%, Inflation=-1.54%, GDP Growth=10.38%, CPI=101.82, CPI Growth=-1.54%, Gini=0.1435
+[2025-11-05 11:52:24] [econagent_simulation.data.metrics] [INFO] Timestep 5: Unemployment=6.67%, Inflation=-1.63%, GDP Growth=-7.15%, CPI=100.17, CPI Growth=-1.63%, Gini=0.1459
+[2025-11-05 11:52:24] [econagent_simulation.data.metrics] [INFO] Timestep 6: Unemployment=6.67%, Inflation=1.04%, GDP Growth=9.78%, CPI=101.21, CPI Growth=1.04%, Gini=0.1479
+[2025-11-05 11:52:24] [econagent_simulation.data.metrics] [INFO] Timestep 7: Unemployment=16.67%, Inflation=-1.10%, GDP Growth=-11.16%, CPI=100.09, CPI Growth=-1.10%, Gini=0.1696
+[2025-11-05 11:52:24] [econagent_simulation.data.metrics] [INFO] Timestep 8: Unemployment=13.33%, Inflation=1.13%, GDP Growth=0.53%, CPI=101.22, CPI Growth=1.13%, Gini=0.1835
+[2025-11-05 11:52:24] [econagent_simulation.data.metrics] [INFO] Timestep 9: Unemployment=10.00%, Inflation=-0.78%, GDP Growth=8.87%, CPI=100.43, CPI Growth=-0.78%, Gini=0.1773
+[2025-11-05 11:52:24] [econagent_simulation.data.metrics] [INFO] Timestep 10: Unemployment=10.00%, Inflation=-1.45%, GDP Growth=1.37%, CPI=98.97, CPI Growth=-1.45%, Gini=0.1744
+[2025-11-05 11:52:24] [econagent_simulation.data.metrics] [INFO] Timestep 11: Unemployment=3.33%, Inflation=2.85%, GDP Growth=4.87%, CPI=101.79, CPI Growth=2.85%, Gini=0.1672
+[2025-11-05 11:52:24] [econagent_simulation.data.metrics] [INFO] Completed calculation for 12 timesteps

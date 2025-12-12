@@ -1,0 +1,42 @@
+%% EconAgent Core Simulation Flow (ACL24-EconAgent)
+sequenceDiagram
+    participant RS as run_simulation.py
+    participant CFG as ConfigLoader (yaml.safe_load)
+    participant ECON as world.economy.Economy
+    participant AG as agents.econ_agent.EconAgent
+    participant PER as modules.perception
+    participant PLA as modules.planning
+    participant REF as modules.reflection
+    participant MEM as memory.EpisodicMemory / SemanticMemory
+    participant SU as utils.simulation_utils
+
+    %% 阶段 0: 启动与配置加载
+    RS->>CFG: load_config()
+    CFG-->>RS: config dict (simulation parameters)
+
+    %% 阶段 1: 初始化
+    RS->>ECON: env = Economy(config)
+    RS->>AG: agents = [EconAgent(id=i, init_state) for i in range(N)]
+    AG->>MEM: initialize_memory()
+
+    %% 阶段 2: 主循环
+    loop for step in range(time_steps)
+        RS->>ECON: world_state = env.get_state()
+        RS->>AG: for agent in agents: agent.update(world_state)
+        AG->>PER: perceive(world_state)
+        PER-->>AG: sensory_inputs
+        AG->>MEM: retrieve(query=world_state)
+        MEM-->>AG: relevant_experiences
+        AG->>PLA: plan_actions(world_state, relevant_experiences)
+        PLA-->>AG: planned_actions
+        AG->>ECON: env.apply_actions(agent_id, planned_actions)
+        ECON-->>AG: feedback (prices, jobs, taxes)
+        AG->>REF: reflect_and_learn(feedback)
+        REF->>MEM: store_experience(event, outcome)
+        MEM-->>REF: updated_memory
+        RS->>ECON: env.update()  %% 市场出清与指标更新
+        RS->>SU: collect_stats(env, agents)
+        RS->>SU: write_csv(stats)
+    end
+
+    RS-->>RS: print('Simulation finished')

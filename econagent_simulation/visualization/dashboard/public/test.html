@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API测试页面</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+        .status {
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+        }
+        .success {
+            background-color: #d4edda;
+            color: #155724;
+        }
+        .error {
+            background-color: #f8d7da;
+            color: #721c24;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            margin: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h1>EconAgent可视化系统 - API测试</h1>
+
+    <h2>后端API状态</h2>
+    <button onclick="testHealth()">测试健康检查</button>
+    <button onclick="testSimData()">测试模拟数据</button>
+    <button onclick="testPhillips()">测试菲利普斯曲线</button>
+
+    <div id="results"></div>
+
+    <script>
+        const API_BASE = 'http://localhost:5002/api';
+        const resultsDiv = document.getElementById('results');
+
+        function addResult(message, isSuccess) {
+            const div = document.createElement('div');
+            div.className = 'status ' + (isSuccess ? 'success' : 'error');
+            div.textContent = message;
+            resultsDiv.appendChild(div);
+        }
+
+        async function testHealth() {
+            resultsDiv.innerHTML = '';
+            try {
+                const response = await fetch(API_BASE + '/health');
+                const data = await response.json();
+                addResult('✓ 健康检查成功: ' + JSON.stringify(data), true);
+            } catch (error) {
+                addResult('✗ 健康检查失败: ' + error.message, false);
+            }
+        }
+
+        async function testSimData() {
+            resultsDiv.innerHTML = '';
+            try {
+                const response = await fetch(API_BASE + '/simulation-data');
+                const data = await response.json();
+                addResult('✓ 模拟数据加载成功', true);
+                addResult(`  - 智能体数量: ${data.metadata.num_agents}`, true);
+                addResult(`  - 时间步数: ${data.metadata.num_timesteps}`, true);
+                addResult(`  - 平均失业率: ${data.metadata.avg_unemployment_rate}%`, true);
+                addResult(`  - 平均通胀率: ${data.metadata.avg_inflation_rate}%`, true);
+            } catch (error) {
+                addResult('✗ 模拟数据加载失败: ' + error.message, false);
+            }
+        }
+
+        async function testPhillips() {
+            resultsDiv.innerHTML = '';
+            try {
+                const response = await fetch(API_BASE + '/relationship?type=phillips');
+                const data = await response.json();
+                addResult('✓ 菲利普斯曲线数据加载成功', true);
+                addResult(`  - 数据点数量: ${data.data_points.length}`, true);
+                addResult(`  - 相关系数: ${data.regression.correlation.toFixed(4)}`, true);
+            } catch (error) {
+                addResult('✗ 菲利普斯曲线数据加载失败: ' + error.message, false);
+            }
+        }
+
+        // 页面加载时自动测试
+        window.onload = testHealth;
+    </script>
+</body>
+</html>

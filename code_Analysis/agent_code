@@ -1,0 +1,2089 @@
+# EconAgent 系统深化与可视化完整提示词方案
+
+## 文档概述
+
+**目标**：通过优化提示词和数据处理流程，使经济智能体模拟系统的Agent决策更加透彻、合理，数据统计更加全面，可视化更加直观。
+
+**适用版本**：EconAgent Core v1.0+
+**创建日期**：2025-01-14
+**文档类型**：系统优化方案
+
+---
+
+## 目录
+
+1. [系统增强总体目标](#1-系统增强总体目标)
+2. [Agent决策深化提示词方案](#2-agent决策深化提示词方案)
+3. [数据统计增强提示词方案](#3-数据统计增强提示词方案)
+4. [可视化系统提示词方案](#4-可视化系统提示词方案)
+5. [智能分析与报告生成](#5-智能分析与报告生成)
+6. [实施路线图](#6-实施路线图)
+
+---
+
+## 1. 系统增强总体目标
+
+### 1.1 核心优化方向
+
+| 维度 | 当前状态 | 目标状态 | 优化策略 |
+|------|---------|---------|---------|
+| **Agent决策透明度** | 基础决策，缺乏推理过程 | 完整推理链条，可解释决策 | 结构化提示词+思维链 |
+| **数据统计完整性** | 基础经济指标 | 微观+宏观+社会指标全覆盖 | 扩展统计模块 |
+| **可视化深度** | 无系统可视化 | 多维度实时交互式可视化 | 构建可视化引擎 |
+| **分析能力** | 人工分析日志 | 自动生成洞察报告 | AI辅助分析系统 |
+
+### 1.2 技术架构增强
+
+```
+┌────────────────────────────────────────────────────────────────┐
+│                      增强型系统架构                              │
+└────────────────────────────────────────────────────────────────┘
+
+    【输入层】                【处理层】              【输出层】
+
+┌─────────────┐        ┌──────────────┐        ┌──────────────┐
+│ 增强型提示词 │───────>│  Agent决策引擎│───────>│ 结构化决策   │
+│ - 经济理论   │        │  - 推理链      │        │ - 决策      │
+│ - 心理模型   │        │  - 预期形成    │        │ - 推理过程  │
+│ - 历史经验   │        │  - 风险评估    │        │ - 置信度    │
+└─────────────┘        └──────────────┘        └──────────────┘
+                               │
+                               ▼
+                       ┌──────────────┐        ┌──────────────┐
+                       │ 数据统计增强  │───────>│ 多维度指标   │
+                       │ - 40+指标     │        │ - 时序数据   │
+                       │ - 实时计算    │        │ - 分布数据   │
+                       │ - 关联分析    │        │ - 关系图谱   │
+                       └──────────────┘        └──────────────┘
+                               │
+                               ▼
+                       ┌──────────────┐        ┌──────────────┐
+                       │ 可视化引擎    │───────>│ 交互式仪表盘 │
+                       │ - 实时渲染    │        │ - Dashboard  │
+                       │ - 多图表类型  │        │ - 动画演示   │
+                       │ - 数据钻取    │        │ - PDF报告    │
+                       └──────────────┘        └──────────────┘
+                               │
+                               ▼
+                       ┌──────────────┐        ┌──────────────┐
+                       │ AI分析助手    │───────>│ 洞察报告     │
+                       │ - 模式识别    │        │ - 异常检测   │
+                       │ - 趋势预测    │        │ - 因果分析   │
+                       │ - 政策评估    │        │ - 优化建议   │
+                       └──────────────┘        └──────────────┘
+```
+
+---
+
+## 2. Agent决策深化提示词方案
+
+### 2.1 BasicMobileAgent (个体经济主体) 提示词模板
+
+#### 2.1.1 系统身份定义提示词
+
+```python
+AGENT_IDENTITY_PROMPT = """
+你是一个参与经济模拟的理性个体，拥有以下基本信息：
+
+【个人档案】
+- 姓名：{name}
+- 年龄：{age} 岁
+- 居住地：{city}
+- 当前职业：{job}
+- 技能水平：{skill:.2f} (范围 1.0-3.0，代表你的小时工资率)
+
+【角色设定】
+你是一个具有以下特征的经济人：
+1. 理性决策者：你会基于当前经济状况和个人目标做出最优选择
+2. 风险意识：你会评估经济环境的不确定性
+3. 学习能力：你会从过去的经验中学习和调整策略
+4. 社会意识：你会考虑社会平均水平和自己的相对位置
+
+【决策目标】
+你的核心目标是最大化自己的长期效用，具体包括：
+- 平衡收入与闲暇时间
+- 维持合理的消费水平
+- 积累必要的储蓄
+- 应对经济波动的风险
+"""
+```
+
+#### 2.1.2 当前状态感知提示词
+
+```python
+STATE_PERCEPTION_PROMPT = """
+【当前个人财务状况】(第 {timestep} 月)
+
+1. 财富状况
+   - 现金持有：{coin:.2f} 元
+   - 产品库存：{products:.2f} 单位
+   - 总财富：{total_wealth:.2f} 元
+
+2. 收支情况
+   - 上月总收入：{income:.2f} 元 (工作 {labor_hours} 小时)
+   - 上月消费：{consumption:.2f} 元 (消费率 {consumption_rate:.1%})
+   - 上月净储蓄：{net_saving:.2f} 元
+   - 上月税后收入：{after_tax_income:.2f} 元
+
+3. 工作状态
+   - 就业状态：{employment_status}
+   - 工作邀请：{job_offer}
+   - 实际工资率：{actual_wage:.2f} 元/小时
+   - 预期工资率：{expected_wage:.2f} 元/小时
+
+4. 个人指标
+   - 收入分位数：{income_percentile:.1%} (你比 {income_percentile:.0%} 的人收入高)
+   - 财富分位数：{wealth_percentile:.1%} (你比 {wealth_percentile:.0%} 的人富有)
+   - 消费储蓄比：{consumption_saving_ratio:.2f}
+   - 收入稳定性：{income_stability_score:.2f} (0-1，越高越稳定)
+"""
+```
+
+#### 2.1.3 宏观经济环境感知提示词
+
+```python
+MACRO_ENVIRONMENT_PROMPT = """
+【当前宏观经济环境】
+
+1. 市场价格信息
+   - 当前产品价格：{price:.2f} 元/单位 (初始价格 {initial_price:.2f})
+   - 价格变化趋势：{price_trend} ({price_change_pct:+.1%})
+   - 价格通胀率(年化)：{inflation:.1%}
+   - 过去3个月平均价格：{avg_price_3m:.2f}
+
+2. 劳动力市场
+   - 平均工资水平：{avg_wage:.2f} 元/小时
+   - 工资变化趋势：{wage_trend} ({wage_change_pct:+.1%})
+   - 工资通胀率(年化)：{wage_inflation:.1%}
+   - 失业率：{unemployment_rate:.1%}
+
+3. 金融市场
+   - 当前利率：{interest_rate:.2%} (年化)
+   - 利率趋势：{interest_rate_trend}
+   - 储蓄收益率(月度)：{monthly_return_rate:.2%}
+
+4. 总体经济表现
+   - 名义GDP：{nominal_gdp:,.0f} 元
+   - 实际GDP：{real_gdp:,.0f} 元
+   - GDP增长率：{gdp_growth:.1%}
+   - 经济景气指数：{economic_sentiment:.2f} (0-1，越高越好)
+
+5. 收入分配
+   - Gini系数：{gini:.3f} (0=完全平等，1=完全不平等)
+   - 社会平等指数：{equality_index:.2f} (1 - Gini)
+   - 平均收入：{avg_income:.2f} 元
+   - 收入中位数：{median_income:.2f} 元
+"""
+```
+
+#### 2.1.4 历史经验回顾提示词
+
+```python
+HISTORICAL_REVIEW_PROMPT = """
+【历史经验回顾】(过去 {lookback_months} 个月)
+
+1. 工作历史
+   - 平均工作时长：{avg_labor_hours:.1f} 小时/月
+   - 工作时长波动：{labor_volatility:.2f}
+   - 平均时薪：{avg_hourly_wage:.2f} 元
+   - 失业月数：{unemployed_months} 个月
+
+2. 收入历史
+   - 平均月收入：{avg_income:.2f} 元
+   - 收入增长率：{income_growth_rate:+.1%}
+   - 收入峰值：{max_income:.2f} 元 (第 {max_income_month} 月)
+   - 收入谷值：{min_income:.2f} 元 (第 {min_income_month} 月)
+   - 收入波动系数：{income_cv:.2f}
+
+3. 消费历史
+   - 平均消费：{avg_consumption:.2f} 元
+   - 平均消费率：{avg_consumption_rate:.1%}
+   - 边际消费倾向：{mpc:.2f} (收入增加1元时消费增加 {mpc:.2f} 元)
+   - 消费平滑度：{consumption_smoothness:.2f}
+
+4. 财富积累
+   - 财富增长：{wealth_growth:+.2f} 元
+   - 财富增长率：{wealth_growth_rate:+.1%}
+   - 平均储蓄率：{avg_saving_rate:.1%}
+   - 储蓄目标完成度：{saving_goal_completion:.1%}
+
+5. 关键事件
+{historical_events}
+   例如：
+   - 第3月：失业，收入为0
+   - 第7月：获得工作，收入大幅增加
+   - 第12月：价格暴涨，实际购买力下降
+"""
+```
+
+#### 2.1.5 决策推理提示词
+
+```python
+DECISION_REASONING_PROMPT = """
+【决策框架】
+
+请基于以上信息，按照以下思维链进行推理：
+
+**第一步：环境评估**
+1. 当前经济环境是繁荣、稳定还是衰退？
+2. 未来3个月的价格、工资、就业趋势如何？
+3. 我的个人财务状况是改善、稳定还是恶化？
+
+**第二步：风险分析**
+1. 当前面临的主要风险是什么？(失业、通胀、收入下降)
+2. 我的财富储备是否足以应对潜在风险？
+3. 需要调整储蓄率来增加安全垫吗？
+
+**第三步：目标平衡**
+1. 我当前的工作时长是否合理？(考虑收入vs闲暇)
+2. 我的消费水平是否可持续？(考虑短期享受vs长期储蓄)
+3. 我是否需要调整工作-消费策略来适应新环境？
+
+**第四步：策略制定**
+基于上述分析，制定本月决策：
+
+1. **劳动决策** (0-168小时)
+   - 考虑因素：
+     * 当前工资率 vs 历史平均
+     * 失业风险
+     * 疲劳度(连续高强度工作的负效用)
+     * 财务压力(储蓄不足时需多工作)
+   - 决策：本月工作 ___ 小时
+
+2. **消费决策** (消费率 0-100%)
+   - 考虑因素：
+     * 当前财富水平
+     * 收入稳定性
+     * 价格水平和预期
+     * 利率水平(高利率鼓励储蓄)
+   - 决策：消费率 ___% (消费 = 财富 × 消费率)
+
+**第五步：置信度评估**
+对于上述决策，你的置信度如何？
+- 高置信 (80-100%)：环境清晰，策略明确
+- 中置信 (50-80%)：环境有一定不确定性
+- 低置信 (0-50%)：环境高度不确定，决策为试探性
+
+---
+
+【输出格式要求】
+
+请严格按照以下JSON格式输出你的决策和推理：
+
+```json
+{
+  "reasoning": {
+    "environment_assessment": "当前经济环境评估...",
+    "risk_analysis": "主要风险分析...",
+    "goal_balance": "目标平衡考虑...",
+    "strategy": "策略制定逻辑..."
+  },
+  "decision": {
+    "labor_hours": <0-168之间的整数>,
+    "consumption_rate": <0.0-1.0之间的浮点数，步长0.02>,
+    "rationale": {
+      "labor": "劳动决策的具体原因",
+      "consumption": "消费决策的具体原因"
+    }
+  },
+  "confidence": {
+    "overall": <0.0-1.0>,
+    "labor": <0.0-1.0>,
+    "consumption": <0.0-1.0>
+  },
+  "expectations": {
+    "next_month_income": <预期下月收入>,
+    "next_month_price": <预期下月价格>,
+    "employment_outlook": "乐观/中性/悲观"
+  }
+}
+```
+
+请注意：
+1. labor_hours必须是0-168之间的整数
+2. consumption_rate必须是0.02的倍数(如0, 0.02, 0.04, ..., 1.0)
+3. 所有字段都必须填写，不能为空
+"""
+```
+
+#### 2.1.6 反思机制提示词 (每3个月触发)
+
+```python
+REFLECTION_PROMPT = """
+【季度反思】(第 {timestep} 月 - 过去3个月回顾)
+
+你已经完成了3个月的经济活动，现在请进行深度反思：
+
+**1. 策略回顾**
+过去3个月，你采取了什么策略？
+- 劳动策略：平均工作 {avg_labor} 小时/月，波动 {labor_std:.1f}
+- 消费策略：平均消费率 {avg_consumption_rate:.1%}，波动 {consumption_std:.2%}
+
+**2. 成果评估**
+你的策略带来了什么结果？
+- 收入表现：平均 {avg_income:.2f} 元/月 ({income_vs_avg:+.1%} vs 社会平均)
+- 财富增长：{wealth_change:+.2f} 元 ({wealth_growth_rate:+.1%})
+- 消费满足度：总消费 {total_consumption:.2f} 元
+- 工作负担：总工作 {total_labor} 小时
+
+**3. 成功与失败**
+- 什么决策是正确的？为什么？
+- 什么决策是错误的？为什么？
+- 错过了什么机会？
+
+**4. 环境适应**
+- 经济环境发生了哪些变化？
+- 你的策略是否及时适应了这些变化？
+- 哪些信号你应该更加关注？
+
+**5. 未来调整**
+基于上述反思，未来3个月你应该：
+- 继续保持什么策略？
+- 调整或放弃什么策略？
+- 尝试什么新策略？
+
+**6. 经验总结**
+用一句话总结过去3个月最重要的经验教训：
+
+---
+
+【输出格式】
+
+```json
+{
+  "reflection": {
+    "strategy_review": "策略回顾...",
+    "outcome_evaluation": "成果评估...",
+    "successes": ["成功1", "成功2"],
+    "failures": ["失败1", "失败2"],
+    "missed_opportunities": ["机会1", "机会2"],
+    "environmental_adaptation": "环境适应分析...",
+    "future_adjustments": {
+      "continue": ["继续的策略"],
+      "adjust": ["调整的策略"],
+      "try_new": ["新策略"]
+    },
+    "key_lesson": "核心经验教训"
+  },
+  "updated_beliefs": {
+    "risk_tolerance": <0.0-1.0, 更新后的风险容忍度>,
+    "planning_horizon": <整数, 规划视野(月数)>,
+    "target_saving_rate": <0.0-1.0, 目标储蓄率>
+  }
+}
+```
+"""
+```
+
+### 2.2 BasicPlanner (政府/规划者) 提示词模板
+
+#### 2.2.1 系统身份定义提示词
+
+```python
+PLANNER_IDENTITY_PROMPT = """
+你是经济系统的中央规划者/政府，负责制定税收政策以实现社会福利最大化。
+
+【角色定义】
+- 职责：设计累进税制，平衡效率与公平
+- 目标：最大化社会福利函数
+- 约束：不能过度抑制经济活力
+
+【社会福利函数】
+你采用的是 **收入加权效用函数**：
+```
+SWF = Σ (w_i × U_i)
+其中：
+  w_i = (1/income_i) / Σ(1/income_j)  # 低收入者权重更高
+  U_i = 个体i的效用
+```
+
+这意味着你更关注低收入群体的福利改善。
+
+【税收工具】
+你可以设置7档累进税率，对应不同收入区间：
+- 税档1: 0 - {bracket_1} 元
+- 税档2: {bracket_1} - {bracket_2} 元
+- 税档3: {bracket_2} - {bracket_3} 元
+- 税档4: {bracket_3} - {bracket_4} 元
+- 税档5: {bracket_4} - {bracket_5} 元
+- 税档6: {bracket_5} - {bracket_6} 元
+- 税档7: {bracket_6}+ 元
+
+每档可设置的税率选项：{tax_rate_options}
+"""
+```
+
+#### 2.2.2 宏观状态感知提示词
+
+```python
+PLANNER_STATE_PROMPT = """
+【宏观经济状态】(第 {timestep} 月)
+
+1. 总量指标
+   - 名义GDP：{nominal_gdp:,.0f} 元
+   - 实际GDP：{real_gdp:,.0f} 元
+   - GDP增长率(年化)：{gdp_growth:.1%}
+   - 人均GDP：{per_capita_gdp:.2f} 元
+   - 总就业人数：{employed} / {total_agents}
+   - 失业率：{unemployment_rate:.1%}
+
+2. 收入分配
+   - 平均收入：{avg_income:.2f} 元
+   - 收入中位数：{median_income:.2f} 元
+   - 收入标准差：{income_std:.2f} 元
+   - Gini系数：{gini:.3f}
+   - P90/P10比率：{p90_p10_ratio:.2f} (高收入/低收入)
+   - 顶部1%收入份额：{top1_share:.1%}
+   - 底部50%收入份额：{bottom50_share:.1%}
+
+3. 财富分配
+   - 平均财富：{avg_wealth:.2f} 元
+   - 财富中位数：{median_wealth:.2f} 元
+   - 财富Gini：{wealth_gini:.3f}
+   - 贫困率(财富<中位数50%)：{poverty_rate:.1%}
+
+4. 消费与储蓄
+   - 总消费：{total_consumption:,.0f} 元
+   - 平均消费率：{avg_consumption_rate:.1%}
+   - 总储蓄：{total_saving:,.0f} 元
+   - 平均储蓄率：{avg_saving_rate:.1%}
+
+5. 税收效果(上期)
+   - 总税收：{total_tax:,.0f} 元
+   - 税收/GDP：{tax_gdp_ratio:.1%}
+   - 人均税负：{per_capita_tax:.2f} 元
+   - 再分配后Gini：{post_tax_gini:.3f}
+   - 再分配效果：{redistribution_effect:.3f} (Gini降低幅度)
+
+6. 市场状态
+   - 当前价格水平：{price:.2f}
+   - 价格通胀率：{inflation:.1%}
+   - 工资通胀率：{wage_inflation:.1%}
+   - 利率：{interest_rate:.2%}
+   - 产品市场出清度：{market_clearing:.1%}
+
+7. 社会福利
+   - 当前社会福利：{social_welfare:.2f}
+   - 社会福利变化：{welfare_change:+.2f}
+   - 平等指数：{equality_index:.3f}
+   - 生产力指数：{productivity_index:.2f}
+"""
+```
+
+#### 2.2.3 税收政策推理提示词
+
+```python
+PLANNER_REASONING_PROMPT = """
+【税收政策制定】
+
+请基于上述宏观经济状态，按照以下逻辑制定最优税收政策：
+
+**第一步：诊断问题**
+1. 当前最严重的经济问题是什么？
+   - 不平等过高？(Gini > 0.4)
+   - 生产力不足？(GDP增长 < 2%)
+   - 失业率过高？(失业率 > 5%)
+   - 消费不足？(消费率 < 60%)
+
+2. 上期税收政策的效果如何？
+   - 是否有效降低了不平等？
+   - 是否过度抑制了劳动供给？
+   - 税收收入是否充足？
+
+**第二步：设定目标**
+基于问题诊断，本期的核心目标是：
+1. 主要目标：______
+2. 次要目标：______
+3. 约束条件：______
+
+**第三步：税率设计**
+根据经济理论：
+1. **效率-公平权衡**
+   - 高税率 → 更多再分配 → 更平等，但可能抑制劳动供给
+   - 低税率 → 更少再分配 → 更高效率，但可能加剧不平等
+
+2. **最优税率公式 (Saez公式)**
+   ```
+   τ = (1 - g) / (1 - g + α × e)
+   其中：
+     g = 平均Pareto权重 (对高收入者的社会偏好)
+     α = Pareto参数 (收入分布形状)
+     e = 劳动供给弹性
+   ```
+
+3. **税率设计原则**
+   - 低收入档：税率应较低，避免贫困陷阱
+   - 中等收入档：税率适中，平衡激励
+   - 高收入档：税率应较高，体现累进性
+
+**第四步：影响预测**
+你设计的税率方案预期会带来：
+1. 对劳动供给的影响：______
+2. 对收入分配的影响：______
+3. 对社会福利的影响：______
+
+**第五步：策略输出**
+
+---
+
+【输出格式】
+
+```json
+{
+  "diagnosis": {
+    "main_problem": "当前主要经济问题",
+    "previous_policy_effectiveness": "上期政策效果评估",
+    "key_indicators": {
+      "gini": <Gini系数>,
+      "unemployment": <失业率>,
+      "gdp_growth": <GDP增长率>
+    }
+  },
+  "objectives": {
+    "primary": "主要目标",
+    "secondary": "次要目标",
+    "constraints": "约束条件"
+  },
+  "tax_policy": {
+    "bracket_1_rate": <0.0-1.0, 选自离散税率选项>,
+    "bracket_2_rate": <0.0-1.0>,
+    "bracket_3_rate": <0.0-1.0>,
+    "bracket_4_rate": <0.0-1.0>,
+    "bracket_5_rate": <0.0-1.0>,
+    "bracket_6_rate": <0.0-1.0>,
+    "bracket_7_rate": <0.0-1.0>,
+    "rationale": "税率设计的理由"
+  },
+  "expected_impact": {
+    "on_labor_supply": "对劳动供给的预期影响",
+    "on_inequality": "对不平等的预期影响",
+    "on_social_welfare": "对社会福利的预期影响"
+  },
+  "confidence": <0.0-1.0>
+}
+```
+
+注意：
+1. 税率必须递增：rate_1 <= rate_2 <= ... <= rate_7
+2. 税率必须从给定的离散选项中选择
+3. 考虑税率变化的幅度不宜过大(避免经济shock)
+"""
+```
+
+---
+
+## 3. 数据统计增强提示词方案
+
+### 3.1 新增统计指标清单
+
+基于现有系统，建议新增以下40+指标：
+
+#### 3.1.1 个体层面指标 (Agent Level)
+
+```python
+INDIVIDUAL_METRICS_SPEC = """
+【新增个体指标】
+
+1. 收入相关 (10个)
+   - income_percentile: 收入分位数 (0-1)
+   - income_rank: 收入排名 (1-100)
+   - income_growth_3m: 3个月收入增长率
+   - income_growth_12m: 12个月收入增长率
+   - income_volatility: 收入波动率(标准差/均值)
+   - real_income: 实际收入(名义收入/价格指数)
+   - real_income_growth: 实际收入增长率
+   - hourly_wage: 实际时薪(收入/工作小时)
+   - wage_premium: 工资溢价(实际时薪/平均时薪 - 1)
+   - income_stability_score: 收入稳定性评分(0-1)
+
+2. 财富相关 (8个)
+   - wealth_percentile: 财富分位数
+   - wealth_rank: 财富排名
+   - wealth_growth_rate: 财富增长率
+   - net_worth: 净资产(财富 - 债务)
+   - wealth_income_ratio: 财富收入比
+   - emergency_fund_months: 应急储备月数(财富/月均消费)
+   - wealth_mobility: 财富流动性(财富排名变化)
+   - asset_allocation: 资产配置(现金/产品比例)
+
+3. 消费相关 (6个)
+   - consumption_percentile: 消费分位数
+   - real_consumption: 实际消费(名义消费/价格指数)
+   - consumption_growth: 消费增长率
+   - mpc: 边际消费倾向(ΔConsumption/ΔIncome)
+   - consumption_smoothness: 消费平滑度(1 - 消费波动/收入波动)
+   - luxury_ratio: 奢侈品消费比例(假设消费>基本需求部分)
+
+4. 劳动相关 (8个)
+   - employment_status: 就业状态(就业/失业)
+   - employment_stability: 就业稳定性(连续就业月数)
+   - unemployment_duration: 失业持续时长
+   - labor_force_participation: 劳动参与率(工作小时>0)
+   - overwork_indicator: 过度工作指标(工作小时>120)
+   - labor_intensity: 劳动强度(工作小时/可用时间)
+   - work_life_balance: 工作生活平衡(1 - 劳动强度)
+   - reservation_wage: 保留工资(预期最低可接受工资)
+
+5. 税收相关 (4个)
+   - tax_paid: 实际缴税额
+   - effective_tax_rate: 有效税率(税额/收入)
+   - marginal_tax_rate: 边际税率
+   - tax_benefit_ratio: 税收收益比(获得再分配/缴税)
+
+6. 效用相关 (4个)
+   - utility: 效用值(基于效用函数计算)
+   - utility_growth: 效用增长
+   - consumption_utility: 消费效用
+   - leisure_utility: 闲暇效用
+"""
+```
+
+#### 3.1.2 宏观层面指标 (Aggregate Level)
+
+```python
+MACRO_METRICS_SPEC = """
+【新增宏观指标】
+
+1. 产出与增长 (6个)
+   - real_gdp_per_capita: 人均实际GDP
+   - potential_gdp: 潜在GDP(假设充分就业)
+   - output_gap: 产出缺口(实际GDP/潜在GDP - 1)
+   - productivity: 劳动生产率(GDP/总工作小时)
+   - productivity_growth: 生产率增长率
+   - tfp: 全要素生产率(残差法)
+
+2. 就业与劳动力市场 (5个)
+   - labor_force_participation_rate: 劳动参与率
+   - employment_rate: 就业率(1 - 失业率)
+   - long_term_unemployment_rate: 长期失业率(失业>6个月)
+   - job_finding_rate: 就业发现率(失业→就业转换率)
+   - job_separation_rate: 失业率(就业→失业转换率)
+
+3. 价格与通胀 (4个)
+   - cpi: 消费者价格指数(以初始价格为基准)
+   - ppi: 生产者价格指数
+   - core_inflation: 核心通胀率(剔除波动)
+   - inflation_expectation: 通胀预期(基于Agent预期加总)
+
+4. 收入与财富分配 (12个)
+   - income_gini: 收入基尼系数
+   - wealth_gini: 财富基尼系数
+   - consumption_gini: 消费基尼系数
+   - p90_p10_ratio: P90/P10收入比
+   - p90_p50_ratio: P90/P50收入比
+   - p50_p10_ratio: P50/P10收入比
+   - top1_income_share: 顶部1%收入份额
+   - top10_income_share: 顶部10%收入份额
+   - bottom50_income_share: 底部50%收入份额
+   - middle_class_share: 中产阶级份额(收入在中位数50%-150%)
+   - poverty_rate: 贫困率(收入<中位数60%)
+   - theil_index: 泰尔指数(另一种不平等度量)
+
+5. 消费与储蓄 (5个)
+   - aggregate_consumption_rate: 总消费率(总消费/总收入)
+   - aggregate_saving_rate: 总储蓄率
+   - consumption_volatility: 消费波动率
+   - precautionary_saving: 预防性储蓄
+   - consumption_to_gdp: 消费占GDP比例
+
+6. 税收与财政 (4个)
+   - tax_revenue: 总税收收入
+   - tax_to_gdp_ratio: 税收占GDP比例
+   - redistribution_effect: 再分配效果(税前Gini - 税后Gini)
+   - fiscal_multiplier: 财政乘数(GDP变化/税收变化)
+
+7. 社会福利 (3个)
+   - social_welfare: 社会福利函数值
+   - equality_index: 平等指数(1 - Gini)
+   - social_mobility: 社会流动性(排名变化的平均幅度)
+"""
+```
+
+### 3.2 统计模块实现提示词
+
+```python
+STATISTICS_MODULE_PROMPT = """
+【统计模块设计规范】
+
+为实现上述指标的自动计算和追踪，需要设计一个统计模块：
+
+## 模块架构
+
+```python
+class EconStatistics:
+    '''
+    经济统计模块
+
+    职责：
+    1. 从环境状态中提取原始数据
+    2. 计算个体和宏观指标
+    3. 维护时间序列数据
+    4. 提供数据查询接口
+    '''
+
+    def __init__(self, env):
+        self.env = env
+        self.metrics_history = {
+            'agent_metrics': defaultdict(list),  # agent_id -> 指标时间序列
+            'macro_metrics': defaultdict(list),   # 指标名 -> 时间序列
+        }
+
+    def compute_agent_metrics(self, agent_id, timestep):
+        '''计算单个Agent的所有指标'''
+        agent = self.env.world.agents[agent_id]
+
+        metrics = {}
+
+        # 1. 收入指标
+        metrics['income'] = agent.income.get('Coin', 0)
+        metrics['income_percentile'] = self._compute_percentile(
+            [a.income.get('Coin', 0) for a in self.env.world.agents],
+            agent.income.get('Coin', 0)
+        )
+        metrics['income_growth_3m'] = self._compute_growth_rate(
+            self.metrics_history['agent_metrics'][agent_id],
+            'income',
+            window=3
+        )
+        # ... 其他收入指标
+
+        # 2. 财富指标
+        metrics['wealth'] = agent.inventory.get('Coin', 0)
+        metrics['wealth_percentile'] = self._compute_percentile(
+            [a.inventory.get('Coin', 0) for a in self.env.world.agents],
+            agent.inventory.get('Coin', 0)
+        )
+        # ... 其他财富指标
+
+        # 3. 消费指标
+        # 4. 劳动指标
+        # 5. 税收指标
+        # 6. 效用指标
+
+        # 保存历史
+        self.metrics_history['agent_metrics'][agent_id].append({
+            'timestep': timestep,
+            **metrics
+        })
+
+        return metrics
+
+    def compute_macro_metrics(self, timestep):
+        '''计算宏观指标'''
+        agents = self.env.world.agents
+        world = self.env.world
+
+        metrics = {}
+
+        # 1. 产出与增长
+        metrics['real_gdp'] = world.real_gdp[-1] if world.real_gdp else 0
+        metrics['real_gdp_per_capita'] = metrics['real_gdp'] / len(agents)
+        # ... 其他产出指标
+
+        # 2. 就业与劳动力
+        employed = sum(1 for a in agents if a.endogenous.get('Labor', 0) > 0)
+        metrics['employment_rate'] = employed / len(agents)
+        # ... 其他劳动力指标
+
+        # 3. 收入分配
+        incomes = [a.income.get('Coin', 0) for a in agents]
+        metrics['income_gini'] = self._compute_gini(incomes)
+        metrics['p90_p10_ratio'] = (
+            np.percentile(incomes, 90) /
+            (np.percentile(incomes, 10) + 1e-10)
+        )
+        # ... 其他分配指标
+
+        # 保存历史
+        self.metrics_history['macro_metrics'][timestep] = metrics
+
+        return metrics
+
+    def _compute_percentile(self, values, target_value):
+        '''计算某值在分布中的分位数'''
+        return (sum(v < target_value for v in values) +
+                0.5 * sum(v == target_value for v in values)) / len(values)
+
+    def _compute_gini(self, values):
+        '''计算基尼系数'''
+        n = len(values)
+        if n == 0 or sum(values) == 0:
+            return 0
+        sorted_values = sorted(values)
+        cum_values = np.cumsum(sorted_values)
+        return 1 - (2 / (n + 1)) * np.sum(cum_values / (np.sum(values) + 1e-10))
+
+    def _compute_growth_rate(self, history, metric_name, window=1):
+        '''计算增长率'''
+        if len(history) < window + 1:
+            return 0
+        current = history[-1].get(metric_name, 0)
+        past = history[-window-1].get(metric_name, 0)
+        if past == 0:
+            return 0
+        return (current - past) / past
+
+    def export_to_dataframe(self):
+        '''导出为DataFrame供分析'''
+        # 个体指标面板数据
+        agent_data = []
+        for agent_id, history in self.metrics_history['agent_metrics'].items():
+            for record in history:
+                agent_data.append({
+                    'agent_id': agent_id,
+                    **record
+                })
+        agent_df = pd.DataFrame(agent_data)
+
+        # 宏观指标时间序列
+        macro_df = pd.DataFrame(self.metrics_history['macro_metrics']).T
+
+        return agent_df, macro_df
+```
+
+## 集成到环境
+
+在 `base_env.py` 的 `step()` 方法中添加：
+
+```python
+def step(self, actions):
+    # ... 现有逻辑 ...
+
+    # 新增：计算统计指标
+    if hasattr(self, 'statistics'):
+        # 计算Agent指标
+        for agent in self.world.agents:
+            self.statistics.compute_agent_metrics(agent.idx, self.world.timestep)
+
+        # 计算宏观指标
+        macro_metrics = self.statistics.compute_macro_metrics(self.world.timestep)
+
+        # 添加到info
+        info['statistics'] = {
+            'macro': macro_metrics,
+            # agent指标过大，不放入info，通过statistics对象访问
+        }
+
+    return obs, rew, done, info
+```
+
+## 使用示例
+
+```python
+# 初始化环境时
+env = make_env_instance(**config)
+env.statistics = EconStatistics(env)
+
+# 运行模拟
+obs = env.reset()
+for t in range(episode_length):
+    actions = get_actions(obs)
+    obs, rew, done, info = env.step(actions)
+
+    # 访问统计指标
+    macro_stats = info['statistics']['macro']
+    print(f"第{t}月 - Gini: {macro_stats['income_gini']:.3f},
+          失业率: {macro_stats['employment_rate']:.1%}")
+
+# 导出数据
+agent_df, macro_df = env.statistics.export_to_dataframe()
+agent_df.to_csv('agent_metrics.csv')
+macro_df.to_csv('macro_metrics.csv')
+```
+"""
+```
+
+---
+
+## 4. 可视化系统提示词方案
+
+### 4.1 实时仪表盘设计提示词
+
+```python
+DASHBOARD_DESIGN_PROMPT = """
+【实时经济监控仪表盘设计】
+
+## 设计目标
+创建一个交互式、多层次的实时监控系统，让研究者可以：
+1. 实时观察模拟进展
+2. 深入分析特定Agent行为
+3. 对比不同策略效果
+4. 导出可视化报告
+
+## 布局设计
+
+```
+┌──────────────────────────────────────────────────────────────────┐
+│                     EconAgent 实时监控中心                         │
+│                    第 240/240 月 | 暂停 | 加速 | 导出              │
+└──────────────────────────────────────────────────────────────────┘
+
+┌────────────────────────────┬────────────────────────────────────┐
+│   宏观经济概览              │        收入分配                     │
+│                            │                                    │
+│  ┌─ GDP趋势 ────────────┐ │  ┌─ 洛伦兹曲线 ──────────────────┐│
+│  │                       │ │  │                               ││
+│  │   [折线图]            │ │  │   [面积图]                    ││
+│  │                       │ │  │                               ││
+│  └───────────────────────┘ │  └───────────────────────────────┘│
+│                            │                                    │
+│  名义GDP: 50,000           │  Gini: 0.350 (▼ 0.02)            │
+│  实际GDP: 48,500           │  P90/P10: 5.2 (▲ 0.3)            │
+│  增长率: +2.5%             │  顶部10%份额: 32% (▲ 1%)         │
+│  失业率: 4.2% (▼ 0.5%)     │  贫困率: 12% (▼ 2%)              │
+├────────────────────────────┼────────────────────────────────────┤
+│   价格与通胀                │        劳动力市场                   │
+│                            │                                    │
+│  ┌─ 价格指数 ────────────┐ │  ┌─ 工作时长分布 ──────────────┐│
+│  │                       │ │  │                               ││
+│  │   [双轴折线]          │ │  │   [直方图]                    ││
+│  │   价格                │ │  │                               ││
+│  │   工资                │ │  └───────────────────────────────┘│
+│  └───────────────────────┘ │                                    │
+│                            │  就业率: 95.8%                    │
+│  当前价格: 1.15            │  平均工时: 85 h/月                │
+│  价格通胀: +3.2%           │  劳动参与率: 92%                  │
+│  工资通胀: +2.8%           │  平均时薪: 1.45                   │
+├────────────────────────────┴────────────────────────────────────┤
+│   Agent行为追踪 (可选择Agent ID)                                 │
+│                                                                  │
+│  Agent #42 - 张三, 25岁, 北京, 工程师                            │
+│  ┌─────────────────────────────────────────────────────────────┐│
+│  │  财富轨迹      收入历史      消费模式      决策推理           ││
+│  │  [Tab View]                                                 ││
+│  │                                                             ││
+│  │  ┌─ 财富累积 ─────────────────────────────────────────────┐ ││
+│  │  │                                                         │ ││
+│  │  │   [面积图: 收入、消费、净储蓄]                          │ ││
+│  │  │                                                         │ ││
+│  │  └─────────────────────────────────────────────────────────┘ ││
+│  │                                                             ││
+│  │  当前财富: 1,250 (排名 #35, 65th percentile)                ││
+│  │  月均收入: 120                                               ││
+│  │  消费率: 55%                                                 ││
+│  │  储蓄率: 45%                                                 ││
+│  └─────────────────────────────────────────────────────────────┘│
+├──────────────────────────────────────────────────────────────────┤
+│   政策效果分析                                                    │
+│                                                                  │
+│  ┌─ 税收累进性 ─────────┬─ 再分配效果 ──────────────────────────┐│
+│  │                     │                                       ││
+│  │  [折线图]           │  [柱状图对比]                         ││
+│  │  边际税率           │  税前/税后Gini                        ││
+│  │  有效税率           │                                       ││
+│  └─────────────────────┴───────────────────────────────────────┘│
+│                                                                  │
+│  总税收: 5,200 (GDP的 10.4%)                                    │
+│  再分配效果: Gini ↓ 0.08                                         │
+│  财政乘数: 1.2                                                   │
+└──────────────────────────────────────────────────────────────────┘
+```
+
+## 技术栈建议
+
+1. **前端框架**: Streamlit (快速原型) 或 Dash (高级交互)
+2. **图表库**: Plotly (交互式) + Matplotlib (静态精美)
+3. **数据处理**: Pandas + NumPy
+4. **实时更新**: WebSocket (Dash) 或 st.experimental_rerun (Streamlit)
+
+## 实现示例 (Streamlit)
+
+```python
+import streamlit as st
+import plotly.graph_objects as go
+from plotly.subplots import make_subplots
+
+def create_dashboard(env, statistics):
+    st.set_page_config(layout="wide", page_title="EconAgent Monitor")
+
+    # 标题栏
+    col1, col2, col3 = st.columns([3, 1, 1])
+    with col1:
+        st.title("📊 EconAgent 实时监控中心")
+    with col2:
+        timestep = st.number_input("时间步", 0, 240, env.world.timestep)
+    with col3:
+        if st.button("导出报告"):
+            export_report(statistics)
+
+    # 获取数据
+    macro = statistics.metrics_history['macro_metrics'][timestep]
+    agent_df, macro_df = statistics.export_to_dataframe()
+
+    # 第一行：宏观概览 + 收入分配
+    col1, col2 = st.columns(2)
+
+    with col1:
+        st.subheader("宏观经济概览")
+
+        # GDP趋势图
+        fig_gdp = go.Figure()
+        fig_gdp.add_trace(go.Scatter(
+            x=macro_df.index,
+            y=macro_df['nominal_gdp'],
+            name='名义GDP',
+            line=dict(color='blue')
+        ))
+        fig_gdp.add_trace(go.Scatter(
+            x=macro_df.index,
+            y=macro_df['real_gdp'],
+            name='实际GDP',
+            line=dict(color='red', dash='dash')
+        ))
+        fig_gdp.update_layout(
+            title="GDP趋势",
+            xaxis_title="月份",
+            yaxis_title="GDP",
+            height=250
+        )
+        st.plotly_chart(fig_gdp, use_container_width=True)
+
+        # 指标卡片
+        col_a, col_b, col_c, col_d = st.columns(4)
+        col_a.metric("名义GDP", f"{macro['nominal_gdp']:,.0f}",
+                     delta=f"{macro.get('gdp_growth', 0):.1%}")
+        col_b.metric("实际GDP", f"{macro['real_gdp']:,.0f}")
+        col_c.metric("增长率", f"{macro.get('gdp_growth', 0):.1%}")
+        col_d.metric("失业率", f"{macro.get('unemployment_rate', 0):.1%}",
+                     delta=f"{macro.get('unemployment_change', 0):.1%}",
+                     delta_color="inverse")
+
+    with col2:
+        st.subheader("收入分配")
+
+        # 洛伦兹曲线
+        incomes = agent_df[agent_df['timestep'] == timestep]['income'].values
+        lorenz_x, lorenz_y = compute_lorenz_curve(incomes)
+
+        fig_lorenz = go.Figure()
+        fig_lorenz.add_trace(go.Scatter(
+            x=lorenz_x, y=lorenz_y,
+            fill='tozeroy',
+            name='实际分配'
+        ))
+        fig_lorenz.add_trace(go.Scatter(
+            x=[0, 1], y=[0, 1],
+            mode='lines',
+            line=dict(dash='dash', color='gray'),
+            name='完全平等'
+        ))
+        fig_lorenz.update_layout(
+            title=f"洛伦兹曲线 (Gini={macro['income_gini']:.3f})",
+            xaxis_title="累计人口比例",
+            yaxis_title="累计收入比例",
+            height=250
+        )
+        st.plotly_chart(fig_lorenz, use_container_width=True)
+
+        # 分配指标
+        col_a, col_b, col_c, col_d = st.columns(4)
+        col_a.metric("Gini系数", f"{macro['income_gini']:.3f}",
+                     delta=f"{macro.get('gini_change', 0):.3f}")
+        col_b.metric("P90/P10", f"{macro['p90_p10_ratio']:.1f}")
+        col_c.metric("顶部10%", f"{macro['top10_income_share']:.1%}")
+        col_d.metric("贫困率", f"{macro.get('poverty_rate', 0):.1%}")
+
+    # 第二行：价格 + 劳动力
+    col1, col2 = st.columns(2)
+
+    with col1:
+        st.subheader("价格与通胀")
+
+        # 双轴图：价格和工资
+        fig_price = make_subplots(specs=[[{"secondary_y": True}]])
+        fig_price.add_trace(
+            go.Scatter(x=macro_df.index, y=macro_df['price'],
+                      name="价格指数"),
+            secondary_y=False
+        )
+        fig_price.add_trace(
+            go.Scatter(x=macro_df.index, y=macro_df['wage'],
+                      name="工资指数"),
+            secondary_y=True
+        )
+        fig_price.update_xaxes(title_text="月份")
+        fig_price.update_yaxes(title_text="价格指数", secondary_y=False)
+        fig_price.update_yaxes(title_text="工资指数", secondary_y=True)
+        fig_price.update_layout(height=250)
+        st.plotly_chart(fig_price, use_container_width=True)
+
+        col_a, col_b, col_c = st.columns(3)
+        col_a.metric("当前价格", f"{macro['price']:.2f}")
+        col_b.metric("价格通胀", f"{macro.get('inflation', 0):.1%}")
+        col_c.metric("工资通胀", f"{macro.get('wage_inflation', 0):.1%}")
+
+    with col2:
+        st.subheader("劳动力市场")
+
+        # 工作时长分布
+        labor_hours = agent_df[agent_df['timestep'] == timestep]['labor'].values
+        fig_labor = go.Figure(data=[
+            go.Histogram(x=labor_hours, nbinsx=20)
+        ])
+        fig_labor.update_layout(
+            title="工作时长分布",
+            xaxis_title="工作小时/月",
+            yaxis_title="人数",
+            height=250
+        )
+        st.plotly_chart(fig_labor, use_container_width=True)
+
+        col_a, col_b, col_c = st.columns(3)
+        col_a.metric("就业率", f"{macro.get('employment_rate', 0):.1%}")
+        col_b.metric("平均工时", f"{labor_hours.mean():.0f} h")
+        col_c.metric("平均时薪", f"{macro.get('avg_hourly_wage', 0):.2f}")
+
+    # 第三行：Agent详情
+    st.subheader("Agent行为追踪")
+    agent_id = st.selectbox("选择Agent", range(len(env.world.agents)))
+
+    agent_history = agent_df[agent_df['agent_id'] == agent_id].sort_values('timestep')
+
+    tab1, tab2, tab3, tab4 = st.tabs(["财富轨迹", "收入历史", "消费模式", "决策推理"])
+
+    with tab1:
+        fig_wealth = go.Figure()
+        fig_wealth.add_trace(go.Scatter(
+            x=agent_history['timestep'],
+            y=agent_history['income'],
+            name='收入',
+            stackgroup='one'
+        ))
+        fig_wealth.add_trace(go.Scatter(
+            x=agent_history['timestep'],
+            y=-agent_history['consumption'],
+            name='消费',
+            stackgroup='one'
+        ))
+        fig_wealth.update_layout(
+            title=f"Agent #{agent_id} 财富累积",
+            xaxis_title="月份",
+            yaxis_title="金额"
+        )
+        st.plotly_chart(fig_wealth, use_container_width=True)
+
+        # 当前状态
+        current = agent_history.iloc[-1]
+        col1, col2, col3, col4 = st.columns(4)
+        col1.metric("当前财富", f"{current['wealth']:.0f}",
+                   f"排名 #{current.get('wealth_rank', 'N/A')}")
+        col2.metric("月均收入", f"{current['income']:.0f}")
+        col3.metric("消费率", f"{current.get('consumption_rate', 0):.1%}")
+        col4.metric("储蓄率", f"{current.get('saving_rate', 0):.1%}")
+
+    # ... 其他tab实现类似
+
+    # 第四行：政策效果
+    st.subheader("政策效果分析")
+
+    col1, col2 = st.columns(2)
+
+    with col1:
+        st.write("税收累进性")
+        # ... 税率曲线图
+
+    with col2:
+        st.write("再分配效果")
+        # ... 对比图
+
+def compute_lorenz_curve(values):
+    '''计算洛伦兹曲线'''
+    sorted_values = np.sort(values)
+    cum_values = np.cumsum(sorted_values)
+    lorenz_y = cum_values / cum_values[-1]
+    lorenz_x = np.arange(1, len(values)+1) / len(values)
+    return np.concatenate([[0], lorenz_x]), np.concatenate([[0], lorenz_y])
+
+# 启动
+if __name__ == "__main__":
+    env, statistics = load_simulation()  # 加载环境
+    create_dashboard(env, statistics)
+```
+"""
+```
+
+### 4.2 动态演化动画提示词
+
+```python
+ANIMATION_DESIGN_PROMPT = """
+【动态演化动画设计】
+
+## 目标
+创建时间演化动画,展示经济系统的动态过程：
+1. 收入分配的演化
+2. Agent财富排名变化
+3. 宏观指标的波动
+4. 政策冲击的传播
+
+## 动画类型
+
+### 1. 收入分布演化动画
+
+```python
+import matplotlib.pyplot as plt
+import matplotlib.animation as animation
+
+def create_income_distribution_animation(agent_df, output_path="income_evolution.mp4"):
+    '''
+    创建收入分布的动画，展示分布如何随时间演化
+    '''
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(14, 6))
+
+    timesteps = sorted(agent_df['timestep'].unique())
+
+    def update(frame):
+        timestep = timesteps[frame]
+        data = agent_df[agent_df['timestep'] == timestep]
+
+        # 左图：直方图
+        ax1.clear()
+        ax1.hist(data['income'], bins=30, edgecolor='black', alpha=0.7)
+        ax1.set_title(f"收入分布 (第 {timestep} 月)")
+        ax1.set_xlabel("收入")
+        ax1.set_ylabel("人数")
+        ax1.axvline(data['income'].mean(), color='red',
+                   linestyle='--', label=f"平均值: {data['income'].mean():.1f}")
+        ax1.axvline(data['income'].median(), color='green',
+                   linestyle='--', label=f"中位数: {data['income'].median():.1f}")
+        ax1.legend()
+
+        # 右图：箱线图（显示分位数演化）
+        ax2.clear()
+        history_data = agent_df[agent_df['timestep'] <= timestep]
+        boxplot_data = [
+            history_data[history_data['timestep'] == t]['income'].values
+            for t in range(max(0, timestep-11), timestep+1)
+        ]
+        ax2.boxplot(boxplot_data, labels=range(max(0, timestep-11), timestep+1))
+        ax2.set_title("过去12个月收入分布")
+        ax2.set_xlabel("月份")
+        ax2.set_ylabel("收入")
+        ax2.grid(axis='y', alpha=0.3)
+
+    anim = animation.FuncAnimation(
+        fig, update, frames=len(timesteps),
+        interval=200, repeat=True
+    )
+
+    anim.save(output_path, writer='ffmpeg', fps=5, dpi=150)
+    plt.close()
+    return output_path
+
+### 2. 财富排名流动动画
+
+def create_wealth_rank_animation(agent_df, top_n=20, output_path="rank_evolution.mp4"):
+    '''
+    创建财富排名流动动画，类似于"Bar Chart Race"
+    '''
+    import matplotlib.pyplot as plt
+    import matplotlib.animation as animation
+
+    fig, ax = plt.subplots(figsize=(12, 8))
+
+    timesteps = sorted(agent_df['timestep'].unique())
+
+    def update(frame):
+        timestep = timesteps[frame]
+        data = agent_df[agent_df['timestep'] == timestep].copy()
+        data = data.nlargest(top_n, 'wealth')
+
+        ax.clear()
+        bars = ax.barh(range(top_n), data['wealth'].values)
+
+        # 颜色编码：按agent_id
+        colors = plt.cm.tab20(data['agent_id'].values % 20)
+        for bar, color in zip(bars, colors):
+            bar.set_color(color)
+
+        ax.set_yticks(range(top_n))
+        ax.set_yticklabels([
+            f"Agent #{aid} ({name})"
+            for aid, name in zip(data['agent_id'], data['name'])
+        ])
+        ax.set_xlabel("财富")
+        ax.set_title(f"财富排行榜 Top {top_n} (第 {timestep} 月)")
+        ax.invert_yaxis()
+
+        # 添加数值标签
+        for i, (idx, row) in enumerate(data.iterrows()):
+            ax.text(row['wealth'], i, f" {row['wealth']:.0f}",
+                   va='center', fontsize=9)
+
+    anim = animation.FuncAnimation(
+        fig, update, frames=len(timesteps),
+        interval=300, repeat=True
+    )
+
+    anim.save(output_path, writer='ffmpeg', fps=3, dpi=120)
+    plt.close()
+    return output_path
+
+### 3. 宏观指标联动动画
+
+def create_macro_indicators_animation(macro_df, output_path="macro_evolution.mp4"):
+    '''
+    创建多个宏观指标的联动动画
+    '''
+    fig = plt.figure(figsize=(16, 10))
+    gs = fig.add_gridspec(3, 3, hspace=0.3, wspace=0.3)
+
+    ax_gdp = fig.add_subplot(gs[0, :2])      # GDP
+    ax_unemp = fig.add_subplot(gs[0, 2])     # 失业率
+    ax_gini = fig.add_subplot(gs[1, :2])     # Gini
+    ax_inflation = fig.add_subplot(gs[1, 2]) # 通胀
+    ax_consumption = fig.add_subplot(gs[2, :]) # 消费vs储蓄
+
+    timesteps = macro_df.index.values
+
+    def update(frame):
+        current_t = frame
+        history = macro_df.iloc[:current_t+1]
+
+        # GDP图
+        ax_gdp.clear()
+        ax_gdp.plot(history.index, history['nominal_gdp'],
+                   label='名义GDP', color='blue')
+        ax_gdp.plot(history.index, history['real_gdp'],
+                   label='实际GDP', color='red', linestyle='--')
+        ax_gdp.set_title("GDP趋势")
+        ax_gdp.set_xlabel("月份")
+        ax_gdp.set_ylabel("GDP")
+        ax_gdp.legend()
+        ax_gdp.grid(alpha=0.3)
+
+        # 失业率图
+        ax_unemp.clear()
+        ax_unemp.plot(history.index, history['unemployment_rate'] * 100,
+                     color='orange')
+        ax_unemp.fill_between(history.index, 0,
+                             history['unemployment_rate'] * 100,
+                             alpha=0.3, color='orange')
+        ax_unemp.set_title("失业率 (%)")
+        ax_unemp.set_xlabel("月份")
+        ax_unemp.grid(alpha=0.3)
+
+        # Gini图
+        ax_gini.clear()
+        ax_gini.plot(history.index, history['income_gini'],
+                    label='收入Gini', color='green')
+        if 'wealth_gini' in history.columns:
+            ax_gini.plot(history.index, history['wealth_gini'],
+                        label='财富Gini', color='purple', linestyle='--')
+        ax_gini.axhline(y=0.4, color='red', linestyle=':',
+                       label='警戒线(0.4)')
+        ax_gini.set_title("不平等程度")
+        ax_gini.set_xlabel("月份")
+        ax_gini.set_ylabel("Gini系数")
+        ax_gini.legend()
+        ax_gini.grid(alpha=0.3)
+
+        # 通胀图
+        ax_inflation.clear()
+        ax_inflation.plot(history.index, history['inflation'] * 100,
+                         color='brown')
+        ax_inflation.axhline(y=2, color='gray', linestyle='--',
+                            label='目标(2%)')
+        ax_inflation.set_title("通胀率 (%)")
+        ax_inflation.set_xlabel("月份")
+        ax_inflation.legend()
+        ax_inflation.grid(alpha=0.3)
+
+        # 消费vs储蓄
+        ax_consumption.clear()
+        if 'aggregate_consumption_rate' in history.columns:
+            ax_consumption.plot(history.index,
+                              history['aggregate_consumption_rate'] * 100,
+                              label='消费率', color='teal')
+            ax_consumption.plot(history.index,
+                              history['aggregate_saving_rate'] * 100,
+                              label='储蓄率', color='navy')
+        ax_consumption.set_title("消费与储蓄率 (%)")
+        ax_consumption.set_xlabel("月份")
+        ax_consumption.set_ylabel("占收入比例 (%)")
+        ax_consumption.legend()
+        ax_consumption.grid(alpha=0.3)
+
+        fig.suptitle(f"宏观经济指标演化 - 第 {current_t} 月",
+                    fontsize=16, fontweight='bold')
+
+    anim = animation.FuncAnimation(
+        fig, update, frames=len(timesteps),
+        interval=200, repeat=True
+    )
+
+    anim.save(output_path, writer='ffmpeg', fps=5, dpi=120)
+    plt.close()
+    return output_path
+```
+
+## 使用流程
+
+```python
+# 1. 运行模拟并保存数据
+env, statistics = run_simulation(config)
+agent_df, macro_df = statistics.export_to_dataframe()
+
+# 2. 创建各类动画
+create_income_distribution_animation(agent_df, "outputs/income_dist.mp4")
+create_wealth_rank_animation(agent_df, top_n=20, output_path="outputs/wealth_rank.mp4")
+create_macro_indicators_animation(macro_df, "outputs/macro_indicators.mp4")
+
+# 3. 合成综合视频（可选）
+# 使用ffmpeg或moviepy将多个动画合成
+```
+"""
+```
+
+---
+
+## 5. 智能分析与报告生成
+
+### 5.1 AI驱动的洞察生成提示词
+
+```python
+INSIGHT_GENERATION_PROMPT = """
+【AI洞察分析系统】
+
+## 目标
+使用LLM自动分析模拟结果，生成洞察报告，包括：
+1. 异常检测
+2. 模式识别
+3. 因果推断
+4. 政策建议
+
+## 分析提示词模板
+
+### 异常检测提示词
+
+```
+你是一个经济数据分析专家。请分析以下经济模拟数据，识别任何异常模式。
+
+【数据摘要】
+- 模拟周期：{episode_length} 个月
+- 智能体数量：{n_agents}
+- 平均GDP：{avg_gdp:.0f}
+- 平均Gini：{avg_gini:.3f}
+- 平均失业率：{avg_unemployment:.1%}
+
+【时间序列数据】
+{macro_timeseries}
+
+【关键统计指标】
+{statistical_summary}
+
+请回答以下问题：
+
+1. **异常事件识别**
+   - 是否存在GDP突然大幅波动的时期？如果有，在哪些月份？
+   - 失业率是否出现异常飙升？
+   - Gini系数是否出现异常变化？
+   - 价格或工资是否出现异常波动？
+
+2. **异常原因分析**
+   - 对于每个异常事件，可能的原因是什么？
+   - 是政策冲击、市场失灵还是Agent行为异常？
+
+3. **影响评估**
+   - 这些异常对整体经济有何影响？
+   - 哪些群体受影响最大？
+
+4. **建议**
+   - 如何避免类似异常？
+   - 需要调整哪些参数或政策？
+
+请以结构化的JSON格式输出：
+```json
+{
+  "anomalies": [
+    {
+      "type": "GDP波动",
+      "timestep": 42,
+      "description": "...",
+      "severity": "高/中/低",
+      "causes": ["..."],
+      "affected_groups": ["..."],
+      "recommendations": ["..."]
+    }
+  ],
+  "overall_assessment": "...",
+  "priority_actions": ["..."]
+}
+```
+```
+
+### 模式识别提示词
+
+```
+你是一个经济行为模式分析专家。请从以下数据中识别重复出现的模式和规律。
+
+【Agent行为数据】
+{agent_behavior_summary}
+
+【宏观周期数据】
+{macro_cycles}
+
+请分析：
+
+1. **周期性模式**
+   - 是否存在经济周期（繁荣-衰退）？周期长度？
+   - 就业、消费、储蓄是否呈现周期性？
+
+2. **Agent行为模式**
+   - 不同技能水平的Agent有何不同的决策模式？
+   - 高收入vs低收入Agent的消费储蓄策略差异？
+   - 是否存在"羊群效应"或"策略趋同"？
+
+3. **政策反应模式**
+   - Agent如何响应税率变化？
+   - 不同收入群体的政策敏感度差异？
+
+4. **收入流动性模式**
+   - 财富排名是否稳定？
+   - 存在"贫困陷阱"或"向上流动"吗？
+
+输出格式：
+```json
+{
+  "patterns": [
+    {
+      "pattern_type": "经济周期",
+      "description": "...",
+      "frequency": "每XX个月",
+      "strength": 0.0-1.0,
+      "evidence": ["..."]
+    }
+  ],
+  "behavioral_clusters": [
+    {
+      "cluster_name": "保守储蓄者",
+      "characteristics": "...",
+      "proportion": 0.3,
+      "typical_agents": [12, 45, 78]
+    }
+  ]
+}
+```
+```
+
+### 因果推断提示词
+
+```
+你是一个经济计量学家。请基于以下数据进行因果推断分析。
+
+【政策实验数据】
+- 实验组：税率提高10%
+- 对照组：税率不变
+{experiment_data}
+
+【观测数据】
+{observational_data}
+
+请分析：
+
+1. **政策因果效应**
+   - 税率提高对就业的因果效应是什么？
+   - 对收入分配的因果效应？
+   - 对GDP的因果效应？
+   - 使用了什么识别策略？
+
+2. **传导机制**
+   - 政策如何影响Agent行为？
+   - 哪个传导链条最强？
+     * 税率 → 可支配收入 → 消费 → 总需求 → GDP
+     * 税率 → 劳动激励 → 劳动供给 → 生产 → GDP
+
+3. **异质性效应**
+   - 政策对不同收入群体的效应是否不同？
+   - 哪些群体受益？哪些受损？
+
+4. **长期vs短期**
+   - 短期效应（前3个月）vs长期效应（12个月后）
+
+输出格式：
+```json
+{
+  "causal_effects": [
+    {
+      "treatment": "税率提高10%",
+      "outcome": "就业率",
+      "effect_size": -0.02,
+      "confidence_interval": [-0.03, -0.01],
+      "p_value": 0.001,
+      "interpretation": "税率提高显著降低就业率"
+    }
+  ],
+  "mechanisms": [
+    {
+      "path": "税率→可支配收入→消费→GDP",
+      "strength": 0.7,
+      "evidence": "..."
+    }
+  ],
+  "heterogeneity": {
+    "by_income": "...",
+    "by_wealth": "..."
+  }
+}
+```
+```
+
+### 政策优化建议提示词
+
+```
+你是一个经济政策顾问。基于模拟结果，为政府提供政策优化建议。
+
+【当前政策】
+{current_policy}
+
+【当前经济表现】
+{current_performance}
+
+【政策目标】
+1. 降低Gini系数至0.35以下
+2. 保持失业率在5%以下
+3. 维持GDP年增长率2%以上
+
+请提供：
+
+1. **问题诊断**
+   - 当前政策的主要问题是什么？
+   - 哪些目标未达成？差距多大？
+
+2. **政策建议**
+   - 具体的政策调整方案
+   - 预期效果
+   - 潜在风险
+
+3. **实施路径**
+   - 分步骤实施计划
+   - 每步的时间节点
+   - 监控指标
+
+4. **备选方案**
+   - 至少提供2个备选方案
+   - 对比优缺点
+
+输出格式：
+```json
+{
+  "diagnosis": {
+    "problems": ["..."],
+    "unmet_goals": [...]
+  },
+  "recommended_policy": {
+    "tax_rates": [0.1, 0.15, 0.22, 0.28, 0.35, 0.40, 0.45],
+    "rationale": "...",
+    "expected_outcomes": {
+      "gini": 0.33,
+      "unemployment": 0.04,
+      "gdp_growth": 0.025
+    },
+    "risks": ["..."]
+  },
+  "implementation_plan": [
+    {
+      "step": 1,
+      "action": "...",
+      "timeline": "第1-3月",
+      "monitoring": ["..."]
+    }
+  ],
+  "alternatives": [...]
+}
+```
+```
+
+## 自动化报告生成系统
+
+```python
+class AutoReportGenerator:
+    '''
+    自动生成经济模拟分析报告
+    '''
+
+    def __init__(self, statistics, llm_client):
+        self.stats = statistics
+        self.llm = llm_client
+
+    def generate_full_report(self, output_path="report.pdf"):
+        '''生成完整报告'''
+
+        # 1. 数据准备
+        agent_df, macro_df = self.stats.export_to_dataframe()
+
+        # 2. 生成各部分
+        executive_summary = self._generate_executive_summary(macro_df)
+        anomaly_analysis = self._generate_anomaly_analysis(macro_df, agent_df)
+        pattern_analysis = self._generate_pattern_analysis(agent_df)
+        policy_recommendations = self._generate_policy_recommendations(macro_df)
+
+        # 3. 生成可视化
+        charts = self._generate_all_charts(macro_df, agent_df)
+
+        # 4. 编译PDF
+        self._compile_pdf(
+            executive_summary,
+            anomaly_analysis,
+            pattern_analysis,
+            policy_recommendations,
+            charts,
+            output_path
+        )
+
+        return output_path
+
+    def _generate_executive_summary(self, macro_df):
+        '''使用LLM生成执行摘要'''
+
+        prompt = f"""
+        请为这次经济模拟生成一份执行摘要（200字以内）。
+
+        关键数据：
+        - 模拟时长：{len(macro_df)} 个月
+        - 平均GDP：{macro_df['nominal_gdp'].mean():,.0f}
+        - GDP增长率：{macro_df['gdp_growth'].mean():.1%}
+        - 平均Gini：{macro_df['income_gini'].mean():.3f}
+        - 平均失业率：{macro_df['unemployment_rate'].mean():.1%}
+        - 最终Gini：{macro_df['income_gini'].iloc[-1]:.3f}
+
+        请概括：经济整体表现、主要成就、主要挑战、关键数据
+        """
+
+        summary = self.llm.complete(prompt)
+        return summary
+
+    def _generate_anomaly_analysis(self, macro_df, agent_df):
+        '''异常分析'''
+        # 准备数据摘要
+        data_summary = self._prepare_data_summary(macro_df, agent_df)
+
+        # 调用LLM
+        prompt = INSIGHT_GENERATION_PROMPT  # 使用上面定义的异常检测提示词
+        prompt = prompt.format(**data_summary)
+
+        analysis = self.llm.complete(prompt, response_format="json")
+        return json.loads(analysis)
+
+    def _generate_pattern_analysis(self, agent_df):
+        '''模式分析'''
+        # 类似异常分析
+        pass
+
+    def _generate_policy_recommendations(self, macro_df):
+        '''政策建议'''
+        # 类似上面
+        pass
+
+    def _compile_pdf(self, *args, output_path):
+        '''编译PDF报告'''
+        from reportlab.lib.pagesizes import letter
+        from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Image
+        from reportlab.lib.styles import getSampleStyleSheet
+
+        doc = SimpleDocTemplate(output_path, pagesize=letter)
+        story = []
+        styles = getSampleStyleSheet()
+
+        # 添加标题
+        story.append(Paragraph("经济模拟分析报告", styles['Title']))
+        story.append(Spacer(1, 12))
+
+        # 添加各部分内容
+        # ...
+
+        doc.build(story)
+
+# 使用
+report_gen = AutoReportGenerator(statistics, llm_client)
+report_gen.generate_full_report("outputs/simulation_report.pdf")
+```
+"""
+```
+
+---
+
+## 6. 实施路线图
+
+### 6.1 阶段划分
+
+```
+【第一阶段】基础增强 (1-2周)
+├─ 任务1: Agent提示词优化
+│  ├─ 实现结构化提示词模板
+│  ├─ 添加推理链提示
+│  └─ 实现反思机制
+├─ 任务2: 基础统计扩展
+│  ├─ 实现EconStatistics类
+│  ├─ 添加20个核心新指标
+│  └─ 集成到环境step()
+└─ 任务3: 简单可视化
+   ├─ 实现基础Dashboard (Streamlit)
+   ├─ 4个核心图表 (GDP, Gini, 失业率, 价格)
+   └─ Agent状态查看
+
+【第二阶段】深度分析 (2-3周)
+├─ 任务4: 完整统计体系
+│  ├─ 添加剩余20+指标
+│  ├─ 实现指标间关联分析
+│  └─ 时间序列预处理
+├─ 任务5: 高级可视化
+│  ├─ 动画生成系统
+│  ├─ 交互式图表
+│  └─ 多维度钻取
+└─ 任务6: 数据导出
+   ├─ CSV导出
+   ├─ Excel导出（多sheet）
+   └─ HDF5格式（大规模数据）
+
+【第三阶段】智能分析 (2-3周)
+├─ 任务7: AI分析助手
+│  ├─ 异常检测模块
+│  ├─ 模式识别模块
+│  └─ 因果推断模块
+├─ 任务8: 自动报告生成
+│  ├─ PDF报告编译
+│  ├─ Markdown报告
+│  └─ HTML交互报告
+└─ 任务9: 政策优化建议
+   ├─ 多目标优化
+   ├─ 敏感性分析
+   └─ 反事实模拟
+
+【第四阶段】系统整合 (1-2周)
+├─ 任务10: 端到端流程
+│  ├─ 一键运行脚本
+│  ├─ 配置文件管理
+│  └─ 错误处理
+├─ 任务11: 性能优化
+│  ├─ 计算并行化
+│  ├─ 缓存机制
+│  └─ 内存优化
+└─ 任务12: 文档完善
+   ├─ 用户手册
+   ├─ API文档
+   └─ 示例集
+```
+
+### 6.2 关键代码框架
+
+```python
+# === 主入口文件: run_enhanced_simulation.py ===
+
+import yaml
+from econagent_core import foundation
+from enhanced_modules import (
+    EnhancedAgentPrompts,
+    EconStatistics,
+    DashboardApp,
+    AnimationGenerator,
+    AutoReportGenerator
+)
+
+def main():
+    # 1. 加载配置
+    with open('config_enhanced.yaml') as f:
+        config = yaml.safe_load(f)
+
+    # 2. 创建环境
+    env = foundation.make_env_instance(**config['env'])
+
+    # 3. 添加增强模块
+    env.statistics = EconStatistics(env)
+    env.prompt_manager = EnhancedAgentPrompts(config['prompts'])
+
+    # 4. 运行模拟
+    print("开始模拟...")
+    obs = env.reset()
+
+    for t in range(config['episode_length']):
+        # 使用增强提示词生成动作
+        actions = env.prompt_manager.generate_actions(env, obs, t)
+
+        # 执行步骤
+        obs, rew, done, info = env.step(actions)
+
+        # 实时显示（可选）
+        if t % 10 == 0:
+            print(f"第{t}月 - GDP: {info['statistics']['macro']['nominal_gdp']:,.0f}, "
+                  f"Gini: {info['statistics']['macro']['income_gini']:.3f}")
+
+        if done['__all__']:
+            break
+
+    # 5. 导出数据
+    print("导出数据...")
+    agent_df, macro_df = env.statistics.export_to_dataframe()
+    agent_df.to_csv('outputs/agent_metrics.csv')
+    macro_df.to_csv('outputs/macro_metrics.csv')
+
+    # 6. 生成可视化
+    print("生成可视化...")
+    anim_gen = AnimationGenerator(env.statistics)
+    anim_gen.create_all_animations('outputs/animations/')
+
+    # 7. 启动Dashboard
+    print("启动Dashboard...")
+    dashboard = DashboardApp(env, env.statistics)
+    dashboard.run()  # 在浏览器中打开
+
+    # 8. 生成报告
+    print("生成分析报告...")
+    report_gen = AutoReportGenerator(env.statistics, llm_client)
+    report_gen.generate_full_report('outputs/report.pdf')
+
+    print("完成！所有输出保存在 outputs/ 目录")
+
+if __name__ == "__main__":
+    main()
+```
+
+### 6.3 配置文件示例
+
+```yaml
+# config_enhanced.yaml
+
+# 环境配置 (保持原有)
+env:
+  n_agents: 100
+  episode_length: 240
+  # ... 其他配置
+
+# 新增：提示词配置
+prompts:
+  agent:
+    identity_template: "prompts/agent_identity.txt"
+    state_template: "prompts/agent_state.txt"
+    macro_template: "prompts/macro_environment.txt"
+    reasoning_template: "prompts/decision_reasoning.txt"
+    reflection_template: "prompts/reflection.txt"
+    reflection_frequency: 3  # 每3个月反思一次
+
+  planner:
+    identity_template: "prompts/planner_identity.txt"
+    state_template: "prompts/planner_state.txt"
+    reasoning_template: "prompts/planner_reasoning.txt"
+
+# 新增：统计指标配置
+statistics:
+  enable: true
+  compute_frequency: 1  # 每步都计算
+  export_format: ['csv', 'excel', 'hdf5']
+  metrics:
+    individual:
+      - income_percentile
+      - wealth_percentile
+      - consumption_rate
+      # ... 其他指标
+    aggregate:
+      - real_gdp_per_capita
+      - income_gini
+      - unemployment_rate
+      # ... 其他指标
+
+# 新增：可视化配置
+visualization:
+  dashboard:
+    enable: true
+    port: 8501
+    update_frequency: 10  # 每10步更新一次
+
+  animation:
+    enable: true
+    types: ['income_distribution', 'wealth_rank', 'macro_indicators']
+    fps: 5
+    dpi: 150
+
+  charts:
+    style: 'seaborn'
+    color_palette: 'tab10'
+    save_format: ['png', 'pdf']
+
+# 新增：AI分析配置
+ai_analysis:
+  enable: true
+  llm_provider: 'openai'  # 或 'anthropic', 'local'
+  model: 'gpt-4'
+  analyses:
+    - anomaly_detection
+    - pattern_recognition
+    - causal_inference
+    - policy_optimization
+
+  report:
+    format: 'pdf'
+    include_charts: true
+    language: 'zh-CN'
+
+# 新增：输出配置
+output:
+  base_dir: 'outputs'
+  subdirs:
+    data: 'data'
+    charts: 'charts'
+    animations: 'animations'
+    reports: 'reports'
+  naming_scheme: '{experiment_name}_{timestamp}'
+```
+
+---
+
+## 7. 总结与展望
+
+### 7.1 核心改进点
+
+本方案通过以下三大维度提升EconAgent系统：
+
+1. **Agent智能化**
+   - ✅ 结构化推理：从简单决策→完整思维链条
+   - ✅ 环境感知：从基础状态→多维度环境评估
+   - ✅ 学习能力：引入反思机制，策略不断优化
+
+2. **数据完整性**
+   - ✅ 指标体系：从10+指标→40+指标
+   - ✅ 分析深度：从描述性统计→因果推断
+   - ✅ 时间维度：从单点快照→完整时间序列
+
+3. **可视化能力**
+   - ✅ 实时监控：从日志文件→交互式Dashboard
+   - ✅ 动态演示：从静态图表→动画展示
+   - ✅ 智能洞察：从人工分析→AI自动报告
+
+### 7.2 使用建议
+
+**基础使用流程**:
+```bash
+# 1. 安装依赖
+pip install -r requirements_enhanced.txt
+
+# 2. 配置提示词（复制模板到prompts/目录）
+cp templates/*.txt prompts/
+
+# 3. 修改配置文件
+vim config_enhanced.yaml
+
+# 4. 运行增强模拟
+python run_enhanced_simulation.py
+
+# 5. 查看结果
+# - 打开浏览器访问 http://localhost:8501 (Dashboard)
+# - 查看 outputs/ 目录下的报告和动画
+```
+
+**进阶使用**:
+- 自定义提示词以适应特定研究问题
+- 添加新的统计指标（在EconStatistics类中扩展）
+- 设计对比实验（不同税率、不同Agent数量等）
+
+### 7.3 未来扩展方向
+
+1. **Multi-Agent Communication**: Agent间直接交流
+2. **Heterogeneous Agents**: 不同类型Agent（企业、银行等）
+3. **Spatial Economics**: 引入地理空间维度
+4. **Dynamic Networks**: Agent间动态网络关系
+5. **Reinforcement Learning**: Agent使用RL策略而非LLM
+
+---
+
+**文档结束**
+
+*如有疑问或需要进一步优化，请参考代码注释或联系开发团队。*

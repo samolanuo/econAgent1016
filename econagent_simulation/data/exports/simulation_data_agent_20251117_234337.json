@@ -1,0 +1,4522 @@
+{
+  "metadata": {
+    "num_agents": 30,
+    "num_timesteps": 12,
+    "start_time": "2020-01",
+    "end_time": "2020-12",
+    "export_time": "2025-11-17T23:43:37.128683",
+    "avg_unemployment_rate": 2.98,
+    "avg_inflation_rate": -0.79,
+    "avg_gdp_growth_rate": 0.22
+  },
+  "agents": [
+    {
+      "id": "0",
+      "name": "Alice",
+      "age": 37,
+      "city": "Nanjing",
+      "job": "Teacher",
+      "skill": 1.0,
+      "timeseries": [
+        {
+          "timestep": 1,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.3,
+          "skill": 1.0,
+          "labor_hours": 129.66624552209134
+        },
+        {
+          "timestep": 2,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5421680312106743,
+          "skill": 1.0,
+          "labor_hours": 87.89565447370761
+        },
+        {
+          "timestep": 3,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5314805892050015,
+          "skill": 1.0,
+          "labor_hours": 85.52260875224802
+        },
+        {
+          "timestep": 4,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5181585235993524,
+          "skill": 1.0,
+          "labor_hours": 129.35665634755765
+        },
+        {
+          "timestep": 5,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5087846471662042,
+          "skill": 1.0,
+          "labor_hours": 127.41548158845184
+        },
+        {
+          "timestep": 6,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5073808949025369,
+          "skill": 1.0,
+          "labor_hours": 126.12699176610425
+        },
+        {
+          "timestep": 7,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5066731142157151,
+          "skill": 1.0,
+          "labor_hours": 127.48114740043033
+        },
+        {
+          "timestep": 8,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5062570574181517,
+          "skill": 1.0,
+          "labor_hours": 126.36338101239394
+        },
+        {
+          "timestep": 9,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5061167054854958,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 10,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.506058782215682,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 11,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5059926822502278,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 12,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5059604288688856,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        }
+      ]
+    },
+    {
+      "id": "1",
+      "name": "Bob",
+      "age": 52,
+      "city": "Shenzhen",
+      "job": "Manager",
+      "skill": 1.0,
+      "timeseries": [
+        {
+          "timestep": 1,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.3,
+          "skill": 1.0,
+          "labor_hours": 129.66624552209134
+        },
+        {
+          "timestep": 2,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5311961025581968,
+          "skill": 1.0,
+          "labor_hours": 87.89565447370761
+        },
+        {
+          "timestep": 3,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5245750138655825,
+          "skill": 1.0,
+          "labor_hours": 128.28391312837203
+        },
+        {
+          "timestep": 4,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5110051777468555,
+          "skill": 1.0,
+          "labor_hours": 129.35665634755765
+        },
+        {
+          "timestep": 5,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5083368468312139,
+          "skill": 1.0,
+          "labor_hours": 127.41548158845184
+        },
+        {
+          "timestep": 6,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5071613674357549,
+          "skill": 1.0,
+          "labor_hours": 126.12699176610425
+        },
+        {
+          "timestep": 7,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5065654541976641,
+          "skill": 1.0,
+          "labor_hours": 127.48114740043033
+        },
+        {
+          "timestep": 8,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5062052093396079,
+          "skill": 1.0,
+          "labor_hours": 126.36338101239394
+        },
+        {
+          "timestep": 9,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5060912039932831,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 10,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.506046186961597,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 11,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5059865370902652,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 12,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5059574299050408,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Charlie",
+      "age": 23,
+      "city": "Nanjing",
+      "job": "Teacher",
+      "skill": 1.0,
+      "timeseries": [
+        {
+          "timestep": 1,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.3,
+          "skill": 1.0,
+          "labor_hours": 129.66624552209134
+        },
+        {
+          "timestep": 2,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5195299134493074,
+          "skill": 1.0,
+          "labor_hours": 131.8434817105614
+        },
+        {
+          "timestep": 3,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.512228581347948,
+          "skill": 1.0,
+          "labor_hours": 128.28391312837203
+        },
+        {
+          "timestep": 4,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5091302599190995,
+          "skill": 1.0,
+          "labor_hours": 129.35665634755765
+        },
+        {
+          "timestep": 5,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5074446013897608,
+          "skill": 1.0,
+          "labor_hours": 127.41548158845184
+        },
+        {
+          "timestep": 6,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5067227434782247,
+          "skill": 1.0,
+          "labor_hours": 126.12699176610425
+        },
+        {
+          "timestep": 7,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5063500538799572,
+          "skill": 1.0,
+          "labor_hours": 127.48114740043033
+        },
+        {
+          "timestep": 8,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5061014056623135,
+          "skill": 1.0,
+          "labor_hours": 126.36338101239394
+        },
+        {
+          "timestep": 9,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5060401318153865,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 10,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.50602095830918,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 11,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.505974227196195,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 12,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5059514221880715,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Diana",
+      "age": 26,
+      "city": "Wuhan",
+      "job": "Artist",
+      "skill": 1.0,
+      "timeseries": [
+        {
+          "timestep": 1,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.3,
+          "skill": 1.0,
+          "labor_hours": 129.66624552209134
+        },
+        {
+          "timestep": 2,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5396029635589007,
+          "skill": 1.0,
+          "labor_hours": 87.89565447370761
+        },
+        {
+          "timestep": 3,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5298979843321041,
+          "skill": 1.0,
+          "labor_hours": 128.28391312837203
+        },
+        {
+          "timestep": 4,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.512630065228203,
+          "skill": 1.0,
+          "labor_hours": 129.35665634755765
+        },
+        {
+          "timestep": 5,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5091044669252298,
+          "skill": 1.0,
+          "labor_hours": 127.41548158845184
+        },
+        {
+          "timestep": 6,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5075374325561199,
+          "skill": 1.0,
+          "labor_hours": 126.12699176610425
+        },
+        {
+          "timestep": 7,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5067498234887151,
+          "skill": 1.0,
+          "labor_hours": 127.48114740043033
+        },
+        {
+          "timestep": 8,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5062939859132274,
+          "skill": 1.0,
+          "labor_hours": 126.36338101239394
+        },
+        {
+          "timestep": 9,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5061348654735227,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 10,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5060677506833676,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 11,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.505997057730883,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 12,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5059625641515686,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Eve",
+      "age": 28,
+      "city": "Xi'an",
+      "job": "Driver",
+      "skill": 1.0,
+      "timeseries": [
+        {
+          "timestep": 1,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5,
+          "skill": 1.0,
+          "labor_hours": 129.66624552209134
+        },
+        {
+          "timestep": 2,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5069654449081008,
+          "skill": 1.0,
+          "labor_hours": 131.8434817105614
+        },
+        {
+          "timestep": 3,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5063774932620699,
+          "skill": 1.0,
+          "labor_hours": 128.28391312837203
+        },
+        {
+          "timestep": 4,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5062354256491688,
+          "skill": 1.0,
+          "labor_hours": 129.35665634755765
+        },
+        {
+          "timestep": 5,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5060532997970689,
+          "skill": 1.0,
+          "labor_hours": 127.41548158845184
+        },
+        {
+          "timestep": 6,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5060355602080696,
+          "skill": 1.0,
+          "labor_hours": 126.12699176610425
+        },
+        {
+          "timestep": 7,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5060118090408066,
+          "skill": 1.0,
+          "labor_hours": 127.48114740043033
+        },
+        {
+          "timestep": 8,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5059382166549843,
+          "skill": 1.0,
+          "labor_hours": 126.36338101239394
+        },
+        {
+          "timestep": 9,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5059597976746403,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 10,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5059812641485993,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 11,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5059548565401372,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 12,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5059419679403078,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Frank",
+      "age": 47,
+      "city": "Xi'an",
+      "job": "Chef",
+      "skill": 1.0,
+      "timeseries": [
+        {
+          "timestep": 1,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.3,
+          "skill": 1.0,
+          "labor_hours": 129.66624552209134
+        },
+        {
+          "timestep": 2,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5357765894076113,
+          "skill": 1.0,
+          "labor_hours": 87.89565447370761
+        },
+        {
+          "timestep": 3,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5275010955966036,
+          "skill": 1.0,
+          "labor_hours": 128.28391312837203
+        },
+        {
+          "timestep": 4,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5119031974930787,
+          "skill": 1.0,
+          "labor_hours": 129.35665634755765
+        },
+        {
+          "timestep": 5,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5087617315303563,
+          "skill": 1.0,
+          "labor_hours": 127.41548158845184
+        },
+        {
+          "timestep": 6,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5073696707336088,
+          "skill": 1.0,
+          "labor_hours": 126.12699176610425
+        },
+        {
+          "timestep": 7,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.506667612050071,
+          "skill": 1.0,
+          "labor_hours": 127.48114740043033
+        },
+        {
+          "timestep": 8,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5062544081783434,
+          "skill": 1.0,
+          "labor_hours": 126.36338101239394
+        },
+        {
+          "timestep": 9,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.506115402584181,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 10,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5060581387377109,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 11,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5059923683048478,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 12,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5059602756554807,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "name": "Grace",
+      "age": 25,
+      "city": "Beijing",
+      "job": "Clerk",
+      "skill": 1.0,
+      "timeseries": [
+        {
+          "timestep": 1,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.3,
+          "skill": 1.0,
+          "labor_hours": 129.66624552209134
+        },
+        {
+          "timestep": 2,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5445131255965929,
+          "skill": 1.0,
+          "labor_hours": 87.89565447370761
+        },
+        {
+          "timestep": 3,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5329104872008193,
+          "skill": 1.0,
+          "labor_hours": 85.52260875224802
+        },
+        {
+          "timestep": 4,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5187986832338108,
+          "skill": 1.0,
+          "labor_hours": 129.35665634755765
+        },
+        {
+          "timestep": 5,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5089806225732768,
+          "skill": 1.0,
+          "labor_hours": 127.41548158845184
+        },
+        {
+          "timestep": 6,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5074768408481374,
+          "skill": 1.0,
+          "labor_hours": 126.12699176610425
+        },
+        {
+          "timestep": 7,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5067201371658606,
+          "skill": 1.0,
+          "labor_hours": 127.48114740043033
+        },
+        {
+          "timestep": 8,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.506279696041705,
+          "skill": 1.0,
+          "labor_hours": 126.36338101239394
+        },
+        {
+          "timestep": 9,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5061278385955592,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 10,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5060642804728337,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 11,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5059953647200505,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 12,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5059617379431857,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "name": "Henry",
+      "age": 23,
+      "city": "Xi'an",
+      "job": "Worker",
+      "skill": 1.0,
+      "timeseries": [
+        {
+          "timestep": 1,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.3,
+          "skill": 1.0,
+          "labor_hours": 129.66624552209134
+        },
+        {
+          "timestep": 2,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5398291422852268,
+          "skill": 1.0,
+          "labor_hours": 87.89565447370761
+        },
+        {
+          "timestep": 3,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5300383133069897,
+          "skill": 1.0,
+          "labor_hours": 85.52260875224802
+        },
+        {
+          "timestep": 4,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5175085650123513,
+          "skill": 1.0,
+          "labor_hours": 129.35665634755765
+        },
+        {
+          "timestep": 5,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5085851175750296,
+          "skill": 1.0,
+          "labor_hours": 127.41548158845184
+        },
+        {
+          "timestep": 6,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5072831287740355,
+          "skill": 1.0,
+          "labor_hours": 126.12699176610425
+        },
+        {
+          "timestep": 7,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5066251800622863,
+          "skill": 1.0,
+          "labor_hours": 127.48114740043033
+        },
+        {
+          "timestep": 8,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5062339756010023,
+          "skill": 1.0,
+          "labor_hours": 126.36338101239394
+        },
+        {
+          "timestep": 9,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5061053533565635,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 10,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5060531755315333,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 11,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5059899468164889,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 12,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.505959093930118,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "name": "Iris",
+      "age": 24,
+      "city": "Beijing",
+      "job": "Engineer",
+      "skill": 1.0,
+      "timeseries": [
+        {
+          "timestep": 1,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.3,
+          "skill": 1.0,
+          "labor_hours": 129.66624552209134
+        },
+        {
+          "timestep": 2,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5304267389972482,
+          "skill": 1.0,
+          "labor_hours": 87.89565447370761
+        },
+        {
+          "timestep": 3,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5240774611955824,
+          "skill": 1.0,
+          "labor_hours": 128.28391312837203
+        },
+        {
+          "timestep": 4,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5108513108013298,
+          "skill": 1.0,
+          "labor_hours": 129.35665634755765
+        },
+        {
+          "timestep": 5,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5082638864630624,
+          "skill": 1.0,
+          "labor_hours": 127.41548158845184
+        },
+        {
+          "timestep": 6,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5071255611243211,
+          "skill": 1.0,
+          "labor_hours": 126.12699176610425
+        },
+        {
+          "timestep": 7,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5065478849349236,
+          "skill": 1.0,
+          "labor_hours": 127.48114740043033
+        },
+        {
+          "timestep": 8,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5061967459665225,
+          "skill": 1.0,
+          "labor_hours": 126.36338101239394
+        },
+        {
+          "timestep": 9,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5060870407655903,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 10,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5060441306071611,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 11,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.505985533775063,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 12,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5059569402592379,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "name": "Jack",
+      "age": 39,
+      "city": "Xi'an",
+      "job": "Worker",
+      "skill": 1.0,
+      "timeseries": [
+        {
+          "timestep": 1,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.3,
+          "skill": 1.0,
+          "labor_hours": 129.66624552209134
+        },
+        {
+          "timestep": 2,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5893148680877249,
+          "skill": 1.0,
+          "labor_hours": 87.89565447370761
+        },
+        {
+          "timestep": 3,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5571118361672966,
+          "skill": 1.0,
+          "labor_hours": 85.52260875224802
+        },
+        {
+          "timestep": 4,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5289960079122458,
+          "skill": 1.0,
+          "labor_hours": 129.35665634755765
+        },
+        {
+          "timestep": 5,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5120293181783924,
+          "skill": 1.0,
+          "labor_hours": 127.41548158845184
+        },
+        {
+          "timestep": 6,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5089593833177661,
+          "skill": 1.0,
+          "labor_hours": 126.12699176610425
+        },
+        {
+          "timestep": 7,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5074443647459543,
+          "skill": 1.0,
+          "labor_hours": 127.48114740043033
+        },
+        {
+          "timestep": 8,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5066278139498321,
+          "skill": 1.0,
+          "labor_hours": 126.36338101239394
+        },
+        {
+          "timestep": 9,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5062989041224574,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 10,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5061487322855521,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 11,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5060365592052241,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 12,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5059818395267413,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "name": "Kate",
+      "age": 30,
+      "city": "Chengdu",
+      "job": "Clerk",
+      "skill": 1.0,
+      "timeseries": [
+        {
+          "timestep": 1,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.3,
+          "skill": 1.0,
+          "labor_hours": 129.66624552209134
+        },
+        {
+          "timestep": 2,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5371989184994738,
+          "skill": 1.0,
+          "labor_hours": 87.89565447370761
+        },
+        {
+          "timestep": 3,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5283971047009347,
+          "skill": 1.0,
+          "labor_hours": 128.28391312837203
+        },
+        {
+          "timestep": 4,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5121758378606973,
+          "skill": 1.0,
+          "labor_hours": 129.35665634755765
+        },
+        {
+          "timestep": 5,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5088904107534962,
+          "skill": 1.0,
+          "labor_hours": 127.41548158845184
+        },
+        {
+          "timestep": 6,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5074326844949186,
+          "skill": 1.0,
+          "labor_hours": 126.12699176610425
+        },
+        {
+          "timestep": 7,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5066984985237657,
+          "skill": 1.0,
+          "labor_hours": 127.48114740043033
+        },
+        {
+          "timestep": 8,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5062692789295463,
+          "skill": 1.0,
+          "labor_hours": 126.36338101239394
+        },
+        {
+          "timestep": 9,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.506122715851999,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 10,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5060617505623725,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 11,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5059941304477796,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 12,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5059611356105388,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "name": "Leo",
+      "age": 22,
+      "city": "Chengdu",
+      "job": "Doctor",
+      "skill": 1.0,
+      "timeseries": [
+        {
+          "timestep": 1,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.3,
+          "skill": 1.0,
+          "labor_hours": 129.66624552209134
+        },
+        {
+          "timestep": 2,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5505646698179706,
+          "skill": 1.0,
+          "labor_hours": 87.89565447370761
+        },
+        {
+          "timestep": 3,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5365253959120181,
+          "skill": 1.0,
+          "labor_hours": 85.52260875224802
+        },
+        {
+          "timestep": 4,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5203983209356121,
+          "skill": 1.0,
+          "labor_hours": 129.35665634755765
+        },
+        {
+          "timestep": 5,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.509467959236566,
+          "skill": 1.0,
+          "labor_hours": 127.41548158845184
+        },
+        {
+          "timestep": 6,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5077150938232867,
+          "skill": 1.0,
+          "labor_hours": 126.12699176610425
+        },
+        {
+          "timestep": 7,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5068368241272403,
+          "skill": 1.0,
+          "labor_hours": 127.48114740043033
+        },
+        {
+          "timestep": 8,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5063358546576836,
+          "skill": 1.0,
+          "labor_hours": 126.36338101239394
+        },
+        {
+          "timestep": 9,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5061554515443962,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 10,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.50607791647529,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 11,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5060020171500987,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 12,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5059649843463137,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "name": "Mary",
+      "age": 22,
+      "city": "Hangzhou",
+      "job": "Engineer",
+      "skill": 1.0,
+      "timeseries": [
+        {
+          "timestep": 1,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.3,
+          "skill": 1.0,
+          "labor_hours": 129.66624552209134
+        },
+        {
+          "timestep": 2,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5410304497730755,
+          "skill": 1.0,
+          "labor_hours": 87.89565447370761
+        },
+        {
+          "timestep": 3,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5307811156096937,
+          "skill": 1.0,
+          "labor_hours": 85.52260875224802
+        },
+        {
+          "timestep": 4,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5178438412862529,
+          "skill": 1.0,
+          "labor_hours": 129.35665634755765
+        },
+        {
+          "timestep": 5,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5086881131753613,
+          "skill": 1.0,
+          "labor_hours": 127.41548158845184
+        },
+        {
+          "timestep": 6,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5073336049707099,
+          "skill": 1.0,
+          "labor_hours": 126.12699176610425
+        },
+        {
+          "timestep": 7,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5066499306524207,
+          "skill": 1.0,
+          "labor_hours": 127.48114740043033
+        },
+        {
+          "timestep": 8,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.506245894362562,
+          "skill": 1.0,
+          "labor_hours": 126.36338101239394
+        },
+        {
+          "timestep": 9,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5061112153900358,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 10,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5060560707527358,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 11,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5059913593665647,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 12,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.505959783279382,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "name": "Nathan",
+      "age": 27,
+      "city": "Nanjing",
+      "job": "Driver",
+      "skill": 1.0,
+      "timeseries": [
+        {
+          "timestep": 1,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5,
+          "skill": 1.0,
+          "labor_hours": 129.66624552209134
+        },
+        {
+          "timestep": 2,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5156683756599151,
+          "skill": 1.0,
+          "labor_hours": 131.8434817105614
+        },
+        {
+          "timestep": 3,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5104633717440701,
+          "skill": 1.0,
+          "labor_hours": 128.28391312837203
+        },
+        {
+          "timestep": 4,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5082643324718042,
+          "skill": 1.0,
+          "labor_hours": 129.35665634755765
+        },
+        {
+          "timestep": 5,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.507030165732169,
+          "skill": 1.0,
+          "labor_hours": 127.41548158845184
+        },
+        {
+          "timestep": 6,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5065184589310637,
+          "skill": 1.0,
+          "labor_hours": 126.12699176610425
+        },
+        {
+          "timestep": 7,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5062496007392979,
+          "skill": 1.0,
+          "labor_hours": 127.48114740043033
+        },
+        {
+          "timestep": 8,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.506052964842056,
+          "skill": 1.0,
+          "labor_hours": 126.36338101239394
+        },
+        {
+          "timestep": 9,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5060162911284909,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 10,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5060091796653142,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 11,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5059684795657668,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 12,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5059486170079162,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "name": "Olivia",
+      "age": 45,
+      "city": "Tianjin",
+      "job": "Manager",
+      "skill": 1.0,
+      "timeseries": [
+        {
+          "timestep": 1,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.3,
+          "skill": 1.0,
+          "labor_hours": 129.66624552209134
+        },
+        {
+          "timestep": 2,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5604670722009882,
+          "skill": 1.0,
+          "labor_hours": 87.89565447370761
+        },
+        {
+          "timestep": 3,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5422075663955978,
+          "skill": 1.0,
+          "labor_hours": 85.52260875224802
+        },
+        {
+          "timestep": 4,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5228584517540086,
+          "skill": 1.0,
+          "labor_hours": 129.35665634755765
+        },
+        {
+          "timestep": 5,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5102108457572927,
+          "skill": 1.0,
+          "labor_hours": 127.41548158845184
+        },
+        {
+          "timestep": 6,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5080773541757779,
+          "skill": 1.0,
+          "labor_hours": 126.12699176610425
+        },
+        {
+          "timestep": 7,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5070140252689856,
+          "skill": 1.0,
+          "labor_hours": 127.48114740043033
+        },
+        {
+          "timestep": 8,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5064210857588676,
+          "skill": 1.0,
+          "labor_hours": 126.36338101239394
+        },
+        {
+          "timestep": 9,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5061973471470922,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 10,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5060986026761861,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 11,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5060121083602738,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 12,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5059699087099839,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "name": "Peter",
+      "age": 37,
+      "city": "Shenzhen",
+      "job": "Chef",
+      "skill": 1.0,
+      "timeseries": [
+        {
+          "timestep": 1,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.3,
+          "skill": 1.0,
+          "labor_hours": 129.66624552209134
+        },
+        {
+          "timestep": 2,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5432411235339512,
+          "skill": 1.0,
+          "labor_hours": 87.89565447370761
+        },
+        {
+          "timestep": 3,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5321369102295518,
+          "skill": 1.0,
+          "labor_hours": 85.52260875224802
+        },
+        {
+          "timestep": 4,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5184528777072049,
+          "skill": 1.0,
+          "labor_hours": 129.35665634755765
+        },
+        {
+          "timestep": 5,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5088748266209252,
+          "skill": 1.0,
+          "labor_hours": 127.41548158845184
+        },
+        {
+          "timestep": 6,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5074250547854471,
+          "skill": 1.0,
+          "labor_hours": 126.12699176610425
+        },
+        {
+          "timestep": 7,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5066947592107083,
+          "skill": 1.0,
+          "labor_hours": 127.48114740043033
+        },
+        {
+          "timestep": 8,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5062674786782374,
+          "skill": 1.0,
+          "labor_hours": 126.36338101239394
+        },
+        {
+          "timestep": 9,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5061218305283477,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 10,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5060613133266364,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 11,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5059939171257785,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 12,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5059610315020825,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "name": "Quinn",
+      "age": 41,
+      "city": "Beijing",
+      "job": "Artist",
+      "skill": 1.0,
+      "timeseries": [
+        {
+          "timestep": 1,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.3,
+          "skill": 1.0,
+          "labor_hours": 129.66624552209134
+        },
+        {
+          "timestep": 2,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5187641365551059,
+          "skill": 1.0,
+          "labor_hours": 131.8434817105614
+        },
+        {
+          "timestep": 3,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5118808562791184,
+          "skill": 1.0,
+          "labor_hours": 128.28391312837203
+        },
+        {
+          "timestep": 4,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5089601891965765,
+          "skill": 1.0,
+          "labor_hours": 129.35665634755765
+        },
+        {
+          "timestep": 5,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5073633223609897,
+          "skill": 1.0,
+          "labor_hours": 127.41548158845184
+        },
+        {
+          "timestep": 6,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5066827067315065,
+          "skill": 1.0,
+          "labor_hours": 126.12699176610425
+        },
+        {
+          "timestep": 7,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5063303731967109,
+          "skill": 1.0,
+          "labor_hours": 127.48114740043033
+        },
+        {
+          "timestep": 8,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5060919167577873,
+          "skill": 1.0,
+          "labor_hours": 126.36338101239394
+        },
+        {
+          "timestep": 9,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5060354621206069,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 10,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5060186513092119,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 11,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5059731014721193,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 12,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5059508727759586,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "name": "Rachel",
+      "age": 37,
+      "city": "Shenzhen",
+      "job": "Worker",
+      "skill": 1.0,
+      "timeseries": [
+        {
+          "timestep": 1,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.3,
+          "skill": 1.0,
+          "labor_hours": 129.66624552209134
+        },
+        {
+          "timestep": 2,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5501341484804954,
+          "skill": 1.0,
+          "labor_hours": 87.89565447370761
+        },
+        {
+          "timestep": 3,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5362717926877719,
+          "skill": 1.0,
+          "labor_hours": 85.52260875224802
+        },
+        {
+          "timestep": 4,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5202869747572537,
+          "skill": 1.0,
+          "labor_hours": 129.35665634755765
+        },
+        {
+          "timestep": 5,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.509434146694036,
+          "skill": 1.0,
+          "labor_hours": 127.41548158845184
+        },
+        {
+          "timestep": 6,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5076985788536246,
+          "skill": 1.0,
+          "labor_hours": 126.12699176610425
+        },
+        {
+          "timestep": 7,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5068287394455719,
+          "skill": 1.0,
+          "labor_hours": 127.48114740043033
+        },
+        {
+          "timestep": 8,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5063319645674943,
+          "skill": 1.0,
+          "labor_hours": 126.36338101239394
+        },
+        {
+          "timestep": 9,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5061535390122076,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 10,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5060769720694923,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 11,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5060015564295902,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 12,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.505964759519595,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "name": "Sam",
+      "age": 28,
+      "city": "Wuhan",
+      "job": "Driver",
+      "skill": 1.0,
+      "timeseries": [
+        {
+          "timestep": 1,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.3,
+          "skill": 1.0,
+          "labor_hours": 129.66624552209134
+        },
+        {
+          "timestep": 2,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5504921790821244,
+          "skill": 1.0,
+          "labor_hours": 87.89565447370761
+        },
+        {
+          "timestep": 3,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5364827327085732,
+          "skill": 1.0,
+          "labor_hours": 85.52260875224802
+        },
+        {
+          "timestep": 4,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5203795986108132,
+          "skill": 1.0,
+          "labor_hours": 129.35665634755765
+        },
+        {
+          "timestep": 5,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5094622749672045,
+          "skill": 1.0,
+          "labor_hours": 127.41548158845184
+        },
+        {
+          "timestep": 6,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5077123176264087,
+          "skill": 1.0,
+          "labor_hours": 126.12699176610425
+        },
+        {
+          "timestep": 7,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.506835465109135,
+          "skill": 1.0,
+          "labor_hours": 127.48114740043033
+        },
+        {
+          "timestep": 8,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5063352007441964,
+          "skill": 1.0,
+          "labor_hours": 126.36338101239394
+        },
+        {
+          "timestep": 9,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5061551300484269,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 10,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5060777577147367,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 11,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.506001939693496,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 12,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5059649465416304,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        }
+      ]
+    },
+    {
+      "id": "19",
+      "name": "Tina",
+      "age": 36,
+      "city": "Shenzhen",
+      "job": "Clerk",
+      "skill": 1.0,
+      "timeseries": [
+        {
+          "timestep": 1,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.3,
+          "skill": 1.0,
+          "labor_hours": 129.66624552209134
+        },
+        {
+          "timestep": 2,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5652763198084798,
+          "skill": 1.0,
+          "labor_hours": 87.89565447370761
+        },
+        {
+          "timestep": 3,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5448628208127541,
+          "skill": 1.0,
+          "labor_hours": 85.52260875224802
+        },
+        {
+          "timestep": 4,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5239853082962904,
+          "skill": 1.0,
+          "labor_hours": 129.35665634755765
+        },
+        {
+          "timestep": 5,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5105484506693267,
+          "skill": 1.0,
+          "labor_hours": 127.41548158845184
+        },
+        {
+          "timestep": 6,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5082416131190862,
+          "skill": 1.0,
+          "labor_hours": 126.12699176610425
+        },
+        {
+          "timestep": 7,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5070942858358792,
+          "skill": 1.0,
+          "labor_hours": 127.48114740043033
+        },
+        {
+          "timestep": 8,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5064596694457668,
+          "skill": 1.0,
+          "labor_hours": 126.36338101239394
+        },
+        {
+          "timestep": 9,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5062163082523478,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 10,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5061079636633787,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 11,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5060166745844364,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 12,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5059721368920234,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        }
+      ]
+    },
+    {
+      "id": "20",
+      "name": "Uma",
+      "age": 34,
+      "city": "Shanghai",
+      "job": "Teacher",
+      "skill": 1.0,
+      "timeseries": [
+        {
+          "timestep": 1,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.3,
+          "skill": 1.0,
+          "labor_hours": 129.66624552209134
+        },
+        {
+          "timestep": 2,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5253693608351812,
+          "skill": 1.0,
+          "labor_hours": 131.8434817105614
+        },
+        {
+          "timestep": 3,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5148422320801951,
+          "skill": 1.0,
+          "labor_hours": 128.28391312837203
+        },
+        {
+          "timestep": 4,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5104006296426293,
+          "skill": 1.0,
+          "labor_hours": 129.35665634755765
+        },
+        {
+          "timestep": 5,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5080499130339373,
+          "skill": 1.0,
+          "labor_hours": 127.41548158845184
+        },
+        {
+          "timestep": 6,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5070204883679892,
+          "skill": 1.0,
+          "labor_hours": 126.12699176610425
+        },
+        {
+          "timestep": 7,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5064963134037554,
+          "skill": 1.0,
+          "labor_hours": 127.48114740043033
+        },
+        {
+          "timestep": 8,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5061718996711293,
+          "skill": 1.0,
+          "labor_hours": 126.36338101239394
+        },
+        {
+          "timestep": 9,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5060748177604905,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 10,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5060380930619296,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 11,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5059825879494216,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 12,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5059555026024196,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        }
+      ]
+    },
+    {
+      "id": "21",
+      "name": "Victor",
+      "age": 25,
+      "city": "Shenzhen",
+      "job": "Teacher",
+      "skill": 1.0,
+      "timeseries": [
+        {
+          "timestep": 1,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.3,
+          "skill": 1.0,
+          "labor_hours": 129.66624552209134
+        },
+        {
+          "timestep": 2,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5889035337567368,
+          "skill": 1.0,
+          "labor_hours": 87.89565447370761
+        },
+        {
+          "timestep": 3,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5569165750880213,
+          "skill": 1.0,
+          "labor_hours": 85.52260875224802
+        },
+        {
+          "timestep": 4,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5289185514808996,
+          "skill": 1.0,
+          "labor_hours": 129.35665634755765
+        },
+        {
+          "timestep": 5,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5120066792502901,
+          "skill": 1.0,
+          "labor_hours": 127.41548158845184
+        },
+        {
+          "timestep": 6,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.508948443841353,
+          "skill": 1.0,
+          "labor_hours": 126.12699176610425
+        },
+        {
+          "timestep": 7,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5074390370338068,
+          "skill": 1.0,
+          "labor_hours": 127.48114740043033
+        },
+        {
+          "timestep": 8,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.506625256842801,
+          "skill": 1.0,
+          "labor_hours": 126.36338101239394
+        },
+        {
+          "timestep": 9,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5062976484489268,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 10,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5061481125994519,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 11,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5060362569826865,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 12,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5059816920644783,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        }
+      ]
+    },
+    {
+      "id": "22",
+      "name": "Wendy",
+      "age": 36,
+      "city": "Chengdu",
+      "job": "Chef",
+      "skill": 1.0,
+      "timeseries": [
+        {
+          "timestep": 1,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.3,
+          "skill": 1.0,
+          "labor_hours": 129.66624552209134
+        },
+        {
+          "timestep": 2,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5432467802543254,
+          "skill": 1.0,
+          "labor_hours": 87.89565447370761
+        },
+        {
+          "timestep": 3,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5321403609927837,
+          "skill": 1.0,
+          "labor_hours": 85.52260875224802
+        },
+        {
+          "timestep": 4,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5184544230098634,
+          "skill": 1.0,
+          "labor_hours": 129.35665634755765
+        },
+        {
+          "timestep": 5,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5088752997434599,
+          "skill": 1.0,
+          "labor_hours": 127.41548158845184
+        },
+        {
+          "timestep": 6,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5074252864284634,
+          "skill": 1.0,
+          "labor_hours": 126.12699176610425
+        },
+        {
+          "timestep": 7,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5066948727439761,
+          "skill": 1.0,
+          "labor_hours": 127.48114740043033
+        },
+        {
+          "timestep": 8,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5062675333413958,
+          "skill": 1.0,
+          "labor_hours": 126.36338101239394
+        },
+        {
+          "timestep": 9,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5061218574140779,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 10,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5060613266083058,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 11,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5059939236092664,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 12,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5059610346697656,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        }
+      ]
+    },
+    {
+      "id": "23",
+      "name": "Xavier",
+      "age": 27,
+      "city": "Shanghai",
+      "job": "Scientist",
+      "skill": 1.0,
+      "timeseries": [
+        {
+          "timestep": 1,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5,
+          "skill": 1.0,
+          "labor_hours": 129.66624552209134
+        },
+        {
+          "timestep": 2,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5100523811056172,
+          "skill": 1.0,
+          "labor_hours": 131.8434817105614
+        },
+        {
+          "timestep": 3,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.507843807408707,
+          "skill": 1.0,
+          "labor_hours": 128.28391312837203
+        },
+        {
+          "timestep": 4,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5069674945345041,
+          "skill": 1.0,
+          "labor_hours": 129.35665634755765
+        },
+        {
+          "timestep": 5,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5064067134438822,
+          "skill": 1.0,
+          "labor_hours": 127.41548158845184
+        },
+        {
+          "timestep": 6,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5062104885201374,
+          "skill": 1.0,
+          "labor_hours": 126.12699176610425
+        },
+        {
+          "timestep": 7,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5060980026365174,
+          "skill": 1.0,
+          "labor_hours": 127.48114740043033
+        },
+        {
+          "timestep": 8,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5059798229481122,
+          "skill": 1.0,
+          "labor_hours": 126.36338101239394
+        },
+        {
+          "timestep": 9,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5059802845738538,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 10,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5059913882260204,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 11,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5059597973537138,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 12,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.505944379465938,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        }
+      ]
+    },
+    {
+      "id": "24",
+      "name": "Yara",
+      "age": 38,
+      "city": "Beijing",
+      "job": "Chef",
+      "skill": 1.0,
+      "timeseries": [
+        {
+          "timestep": 1,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.3,
+          "skill": 1.0,
+          "labor_hours": 129.66624552209134
+        },
+        {
+          "timestep": 2,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5447793584741735,
+          "skill": 1.0,
+          "labor_hours": 87.89565447370761
+        },
+        {
+          "timestep": 3,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5330717944812102,
+          "skill": 1.0,
+          "labor_hours": 85.52260875224802
+        },
+        {
+          "timestep": 4,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5188706360764384,
+          "skill": 1.0,
+          "labor_hours": 129.35665634755765
+        },
+        {
+          "timestep": 5,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5090026159963105,
+          "skill": 1.0,
+          "labor_hours": 127.41548158845184
+        },
+        {
+          "timestep": 6,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5074876035622383,
+          "skill": 1.0,
+          "labor_hours": 126.12699176610425
+        },
+        {
+          "timestep": 7,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5067254108007848,
+          "skill": 1.0,
+          "labor_hours": 127.48114740043033
+        },
+        {
+          "timestep": 8,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5062822347022229,
+          "skill": 1.0,
+          "labor_hours": 126.36338101239394
+        },
+        {
+          "timestep": 9,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5061290869875781,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 10,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5060648970014504,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 11,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5059956655126718,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 12,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.505961884738981,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        }
+      ]
+    },
+    {
+      "id": "25",
+      "name": "Zack",
+      "age": 36,
+      "city": "Beijing",
+      "job": "Manager",
+      "skill": 1.0,
+      "timeseries": [
+        {
+          "timestep": 1,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.3,
+          "skill": 1.0,
+          "labor_hours": 129.66624552209134
+        },
+        {
+          "timestep": 2,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5620994905556849,
+          "skill": 1.0,
+          "labor_hours": 87.89565447370761
+        },
+        {
+          "timestep": 3,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.543116498326314,
+          "skill": 1.0,
+          "labor_hours": 85.52260875224802
+        },
+        {
+          "timestep": 4,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5232458223496357,
+          "skill": 1.0,
+          "labor_hours": 129.35665634755765
+        },
+        {
+          "timestep": 5,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5103270909248514,
+          "skill": 1.0,
+          "labor_hours": 127.41548158845184
+        },
+        {
+          "timestep": 6,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5081339384454475,
+          "skill": 1.0,
+          "labor_hours": 126.12699176610425
+        },
+        {
+          "timestep": 7,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5070416797526889,
+          "skill": 1.0,
+          "labor_hours": 127.48114740043033
+        },
+        {
+          "timestep": 8,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5064343815449062,
+          "skill": 1.0,
+          "labor_hours": 126.36338101239394
+        },
+        {
+          "timestep": 9,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5062038814064597,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 10,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5061018286823811,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 11,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5060136820015732,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 12,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5059706766032223,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        }
+      ]
+    },
+    {
+      "id": "26",
+      "name": "Anna",
+      "age": 33,
+      "city": "Chengdu",
+      "job": "Artist",
+      "skill": 1.0,
+      "timeseries": [
+        {
+          "timestep": 1,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.3,
+          "skill": 1.0,
+          "labor_hours": 129.66624552209134
+        },
+        {
+          "timestep": 2,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5373346261713662,
+          "skill": 1.0,
+          "labor_hours": 87.89565447370761
+        },
+        {
+          "timestep": 3,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5284822830574827,
+          "skill": 1.0,
+          "labor_hours": 128.28391312837203
+        },
+        {
+          "timestep": 4,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5122016989262205,
+          "skill": 1.0,
+          "labor_hours": 129.35665634755765
+        },
+        {
+          "timestep": 5,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.508902608853531,
+          "skill": 1.0,
+          "labor_hours": 127.41548158845184
+        },
+        {
+          "timestep": 6,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5074386561163176,
+          "skill": 1.0,
+          "labor_hours": 126.12699176610425
+        },
+        {
+          "timestep": 7,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5067014251237216,
+          "skill": 1.0,
+          "labor_hours": 127.48114740043033
+        },
+        {
+          "timestep": 8,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5062706878861347,
+          "skill": 1.0,
+          "labor_hours": 126.36338101239394
+        },
+        {
+          "timestep": 9,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5061234087373191,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 10,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5060620927535101,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 11,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5059942973946897,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 12,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5059612170825757,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        }
+      ]
+    },
+    {
+      "id": "27",
+      "name": "Ben",
+      "age": 55,
+      "city": "Shenzhen",
+      "job": "Doctor",
+      "skill": 1.0,
+      "timeseries": [
+        {
+          "timestep": 1,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.3,
+          "skill": 1.0,
+          "labor_hours": 129.66624552209134
+        },
+        {
+          "timestep": 2,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5557160265318126,
+          "skill": 1.0,
+          "labor_hours": 87.89565447370761
+        },
+        {
+          "timestep": 3,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5395174390590467,
+          "skill": 1.0,
+          "labor_hours": 85.52260875224802
+        },
+        {
+          "timestep": 4,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5217020168044502,
+          "skill": 1.0,
+          "labor_hours": 129.35665634755765
+        },
+        {
+          "timestep": 5,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5098626334704466,
+          "skill": 1.0,
+          "labor_hours": 127.41548158845184
+        },
+        {
+          "timestep": 6,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5079076918409159,
+          "skill": 1.0,
+          "labor_hours": 126.12699176610425
+        },
+        {
+          "timestep": 7,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5069310672416178,
+          "skill": 1.0,
+          "labor_hours": 127.48114740043033
+        },
+        {
+          "timestep": 8,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.506381191914132,
+          "skill": 1.0,
+          "labor_hours": 126.36338101239394
+        },
+        {
+          "timestep": 9,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5061777390243917,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 10,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5060889214836394,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 11,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5060073857470947,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 12,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5059676041601419,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        }
+      ]
+    },
+    {
+      "id": "28",
+      "name": "Cara",
+      "age": 53,
+      "city": "Nanjing",
+      "job": "Driver",
+      "skill": 1.0,
+      "timeseries": [
+        {
+          "timestep": 1,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.3,
+          "skill": 1.0,
+          "labor_hours": 129.66624552209134
+        },
+        {
+          "timestep": 2,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5428162790989447,
+          "skill": 1.0,
+          "labor_hours": 87.89565447370761
+        },
+        {
+          "timestep": 3,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5318774745885777,
+          "skill": 1.0,
+          "labor_hours": 85.52260875224802
+        },
+        {
+          "timestep": 4,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5183366289556017,
+          "skill": 1.0,
+          "labor_hours": 129.35665634755765
+        },
+        {
+          "timestep": 5,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.508839225895546,
+          "skill": 1.0,
+          "labor_hours": 127.41548158845184
+        },
+        {
+          "timestep": 6,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5074076234695276,
+          "skill": 1.0,
+          "labor_hours": 126.12699176610425
+        },
+        {
+          "timestep": 7,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5066862157041057,
+          "skill": 1.0,
+          "labor_hours": 127.48114740043033
+        },
+        {
+          "timestep": 8,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5062633654019458,
+          "skill": 1.0,
+          "labor_hours": 126.36338101239394
+        },
+        {
+          "timestep": 9,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5061198076911424,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 10,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.50606031430535,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 11,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.505993429719371,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 12,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5059607936360601,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        }
+      ]
+    },
+    {
+      "id": "29",
+      "name": "David",
+      "age": 33,
+      "city": "Shenzhen",
+      "job": "Manager",
+      "skill": 1.0,
+      "timeseries": [
+        {
+          "timestep": 1,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.3,
+          "skill": 1.0,
+          "labor_hours": 129.66624552209134
+        },
+        {
+          "timestep": 2,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5165332055253687,
+          "skill": 1.0,
+          "labor_hours": 131.8434817105614
+        },
+        {
+          "timestep": 3,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5108612568778105,
+          "skill": 1.0,
+          "labor_hours": 128.28391312837203
+        },
+        {
+          "timestep": 4,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5084600750420342,
+          "skill": 1.0,
+          "labor_hours": 129.35665634755765
+        },
+        {
+          "timestep": 5,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5071239788604993,
+          "skill": 1.0,
+          "labor_hours": 127.41548158845184
+        },
+        {
+          "timestep": 6,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5065647320541449,
+          "skill": 1.0,
+          "labor_hours": 126.12699176610425
+        },
+        {
+          "timestep": 7,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.506272362086662,
+          "skill": 1.0,
+          "labor_hours": 127.48114740043033
+        },
+        {
+          "timestep": 8,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5060639426479073,
+          "skill": 1.0,
+          "labor_hours": 126.36338101239394
+        },
+        {
+          "timestep": 9,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5060216944023983,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 10,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5060118492985004,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 11,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5059697823024072,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        },
+        {
+          "timestep": 12,
+          "wealth": 0,
+          "income": 0,
+          "consumption": 0,
+          "employed": true,
+          "work_action": 1,
+          "consumption_action": 0.5059492528356103,
+          "skill": 1.0,
+          "labor_hours": 124.80000000000001
+        }
+      ]
+    }
+  ],
+  "environment": {
+    "timeseries": [
+      {
+        "timestep": 1,
+        "price": 0.9767965266690772,
+        "wage": 1.0,
+        "unemployment_rate": 0.04027602300871395,
+        "interest_rate": 0.03,
+        "inflation": -0.023203473330922764
+      },
+      {
+        "timestep": 2,
+        "price": 0.9773140035834701,
+        "wage": 1.0,
+        "unemployment_rate": 0.04934784046067253,
+        "interest_rate": 0.008398263334538615,
+        "inflation": 0.0005297694046450768
+      },
+      {
+        "timestep": 3,
+        "price": 0.9768529063019681,
+        "wage": 1.0,
+        "unemployment_rate": 0.03451630470155008,
+        "interest_rate": 0.020264884702322537,
+        "inflation": -0.0004718005470210461
+      },
+      {
+        "timestep": 4,
+        "price": 0.9425400647380348,
+        "wage": 1.0,
+        "unemployment_rate": 0.03898606811482357,
+        "interest_rate": 0.019764099726489476,
+        "inflation": -0.03512590415872339
+      },
+      {
+        "timestep": 5,
+        "price": 0.9317610433598809,
+        "wage": 1.0,
+        "unemployment_rate": 0.030897839951882722,
+        "interest_rate": 0.0024370479206383064,
+        "inflation": -0.01143614131792877
+      },
+      {
+        "timestep": 6,
+        "price": 0.9263504954551642,
+        "wage": 1.0,
+        "unemployment_rate": 0.0255291323587677,
+        "interest_rate": 0.014281929341035615,
+        "inflation": -0.005806797722736372
+      },
+      {
+        "timestep": 7,
+        "price": 0.9200541316457357,
+        "wage": 1.0,
+        "unemployment_rate": 0.031171447501793,
+        "interest_rate": 0.01709660113863181,
+        "inflation": -0.0067969562712165655
+      },
+      {
+        "timestep": 8,
+        "price": 0.9109138273544811,
+        "wage": 1.0,
+        "unemployment_rate": 0.026514087551641398,
+        "interest_rate": 0.016601521864391715,
+        "inflation": -0.009934528824847463
+      },
+      {
+        "timestep": 9,
+        "price": 0.8986896536298642,
+        "wage": 1.0,
+        "unemployment_rate": 0.02,
+        "interest_rate": 0.015032735587576267,
+        "inflation": -0.013419681815698142
+      },
+      {
+        "timestep": 10,
+        "price": 0.9144431711766862,
+        "wage": 1.0,
+        "unemployment_rate": 0.02,
+        "interest_rate": 0.013290159092150929,
+        "inflation": 0.01752943019115945
+      },
+      {
+        "timestep": 11,
+        "price": 0.9100162628220719,
+        "wage": 1.0,
+        "unemployment_rate": 0.02,
+        "interest_rate": 0.028764715095579724,
+        "inflation": -0.004841097286469734
+      },
+      {
+        "timestep": 12,
+        "price": 0.9080073320393612,
+        "wage": 1.0,
+        "unemployment_rate": 0.02,
+        "interest_rate": 0.01757945135676513,
+        "inflation": -0.002207576792617698
+      }
+    ]
+  },
+  "metrics": {
+    "monthly": [
+      {
+        "timestep": 0,
+        "month": "2020-01",
+        "unemployment_rate": 4.03,
+        "inflation_rate": -2.32,
+        "gdp_growth_rate": 0.0,
+        "avg_wage": 129.67,
+        "price_level": 0.977,
+        "cpi": 100.0,
+        "cpi_growth_rate": 0.0,
+        "gini_coefficient": 0.0
+      },
+      {
+        "timestep": 1,
+        "month": "2020-02",
+        "unemployment_rate": 4.93,
+        "inflation_rate": 0.05,
+        "gdp_growth_rate": -24.31,
+        "avg_wage": 98.15,
+        "price_level": 0.977,
+        "cpi": 100.05,
+        "cpi_growth_rate": 0.05,
+        "gini_coefficient": 0.0801
+      },
+      {
+        "timestep": 2,
+        "month": "2020-03",
+        "unemployment_rate": 3.45,
+        "inflation_rate": -0.05,
+        "gdp_growth_rate": 6.01,
+        "avg_wage": 104.05,
+        "price_level": 0.977,
+        "cpi": 100.01,
+        "cpi_growth_rate": -0.04,
+        "gini_coefficient": 0.1009
+      },
+      {
+        "timestep": 3,
+        "month": "2020-04",
+        "unemployment_rate": 3.9,
+        "inflation_rate": -3.51,
+        "gdp_growth_rate": 24.32,
+        "avg_wage": 129.36,
+        "price_level": 0.943,
+        "cpi": 96.49,
+        "cpi_growth_rate": -3.52,
+        "gini_coefficient": 0.0
+      },
+      {
+        "timestep": 4,
+        "month": "2020-05",
+        "unemployment_rate": 3.09,
+        "inflation_rate": -1.14,
+        "gdp_growth_rate": -1.5,
+        "avg_wage": 127.42,
+        "price_level": 0.932,
+        "cpi": 95.39,
+        "cpi_growth_rate": -1.14,
+        "gini_coefficient": 0.0
+      },
+      {
+        "timestep": 5,
+        "month": "2020-06",
+        "unemployment_rate": 2.55,
+        "inflation_rate": -0.58,
+        "gdp_growth_rate": -1.01,
+        "avg_wage": 126.13,
+        "price_level": 0.926,
+        "cpi": 94.84,
+        "cpi_growth_rate": -0.58,
+        "gini_coefficient": 0.0
+      },
+      {
+        "timestep": 6,
+        "month": "2020-07",
+        "unemployment_rate": 3.12,
+        "inflation_rate": -0.68,
+        "gdp_growth_rate": 1.07,
+        "avg_wage": 127.48,
+        "price_level": 0.92,
+        "cpi": 94.19,
+        "cpi_growth_rate": -0.68,
+        "gini_coefficient": 0.0
+      },
+      {
+        "timestep": 7,
+        "month": "2020-08",
+        "unemployment_rate": 2.65,
+        "inflation_rate": -0.99,
+        "gdp_growth_rate": -0.88,
+        "avg_wage": 126.36,
+        "price_level": 0.911,
+        "cpi": 93.26,
+        "cpi_growth_rate": -0.99,
+        "gini_coefficient": 0.0
+      },
+      {
+        "timestep": 8,
+        "month": "2020-09",
+        "unemployment_rate": 2.0,
+        "inflation_rate": -1.34,
+        "gdp_growth_rate": -1.24,
+        "avg_wage": 124.8,
+        "price_level": 0.899,
+        "cpi": 92.0,
+        "cpi_growth_rate": -1.35,
+        "gini_coefficient": 0.0
+      },
+      {
+        "timestep": 9,
+        "month": "2020-10",
+        "unemployment_rate": 2.0,
+        "inflation_rate": 1.75,
+        "gdp_growth_rate": 0.0,
+        "avg_wage": 124.8,
+        "price_level": 0.914,
+        "cpi": 93.62,
+        "cpi_growth_rate": 1.76,
+        "gini_coefficient": 0.0
+      },
+      {
+        "timestep": 10,
+        "month": "2020-11",
+        "unemployment_rate": 2.0,
+        "inflation_rate": -0.48,
+        "gdp_growth_rate": 0.0,
+        "avg_wage": 124.8,
+        "price_level": 0.91,
+        "cpi": 93.16,
+        "cpi_growth_rate": -0.49,
+        "gini_coefficient": 0.0
+      },
+      {
+        "timestep": 11,
+        "month": "2020-12",
+        "unemployment_rate": 2.0,
+        "inflation_rate": -0.22,
+        "gdp_growth_rate": 0.0,
+        "avg_wage": 124.8,
+        "price_level": 0.908,
+        "cpi": 92.96,
+        "cpi_growth_rate": -0.22,
+        "gini_coefficient": 0.0
+      }
+    ]
+  }
+}
