@@ -97,8 +97,13 @@ class AgentBase(IAgent):
         return action
 
     def update_state(self, state: Dict[str, Any]) -> None:
-        """Update state from environment"""
+        """Update state from environment and sync to last history entry"""
         self._state.update(state)
+
+        # 同步更新最后一条历史记录的状态
+        # 这样历史记录中的state就是action执行后的结果
+        if self._history:
+            self._history[-1]['state'] = self._state.copy()
 
     def get_state(self) -> Dict[str, Any]:
         """Get current state"""

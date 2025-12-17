@@ -1,9 +1,12 @@
 import { useState, useEffect } from 'react';
 import { Layout, Menu, Card, Row, Col, Spin, Tabs, Typography, Empty, Button, Radio, Statistic, Table, Tag } from 'antd';
-import { DashboardOutlined, CheckCircleOutlined, DownloadOutlined, TeamOutlined } from '@ant-design/icons';
+import { DashboardOutlined, CheckCircleOutlined, DownloadOutlined, TeamOutlined, EyeOutlined, BulbOutlined, SwapOutlined } from '@ant-design/icons';
 import ReactECharts from 'echarts-for-react';
 import axios from 'axios';
 import './App.css';
+import AgentWhiteboxView from './components/AgentWhiteboxView';
+import DecisionTraceView from './components/DecisionTraceView';
+import AgentComparisonView from './components/AgentComparisonView';
 
 const { Header, Sider, Content } = Layout;
 const { Title, Paragraph } = Typography;
@@ -113,11 +116,11 @@ function App() {
 
       const csvContent = [
         headers.join(','),
-        ...currentData.map(d => {
+        ...currentData.map((d, idx) => {
           if (viewMode === 'monthly') {
-            return `第${d.timestep + 1}月,${d.value.toFixed(4)}`;
+            return `第${idx + 1}月,${d.value.toFixed(4)}`;
           } else {
-            return `第${d.timestep + 1}月,${d.value.toFixed(2)},${d.growthRate.toFixed(2)}`;
+            return `第${idx + 1}月,${d.value.toFixed(2)},${d.growthRate.toFixed(2)}`;
           }
         })
       ].join('\n');
@@ -153,7 +156,7 @@ function App() {
       },
       xAxis: {
         type: 'category',
-        data: currentData.map(d => `第${d.timestep + 1}月`),
+        data: currentData.map((d, idx) => `第${idx + 1}月`),
         name: '月份',
         nameLocation: 'middle',
         nameGap: 30
@@ -360,11 +363,11 @@ function App() {
 
                   const csvContent = [
                     headers.join(','),
-                    ...monthly.map(m => {
+                    ...monthly.map((m, idx) => {
                       if (cpiViewMode === 'absolute') {
-                        return `第${m.timestep + 1}月,${m.cpi.toFixed(2)}`;
+                        return `第${idx + 1}月,${m.cpi.toFixed(2)}`;
                       } else {
-                        return `第${m.timestep + 1}月,${m.cpi_growth_rate.toFixed(2)}`;
+                        return `第${idx + 1}月,${m.cpi_growth_rate.toFixed(2)}`;
                       }
                     })
                   ].join('\n');
@@ -404,7 +407,7 @@ function App() {
               },
               xAxis: {
                 type: 'category',
-                data: monthly.map(m => `第${m.timestep + 1}月`),
+                data: monthly.map((m, idx) => `第${idx + 1}月`),
                 name: '月份',
                 nameLocation: 'middle',
                 nameGap: 30
@@ -549,8 +552,8 @@ function App() {
                 const headers = ['月份', '利率(%)'];
                 const csvContent = [
                   headers.join(','),
-                  ...data.environment.timeseries.map(ts =>
-                    `第${ts.timestep + 1}月,${(ts.interest_rate * 100).toFixed(4)}`
+                  ...data.environment.timeseries.map((ts, idx) =>
+                    `第${idx + 1}月,${(ts.interest_rate * 100).toFixed(4)}`
                   )
                 ].join('\n');
 
@@ -584,7 +587,7 @@ function App() {
               },
               xAxis: {
                 type: 'category',
-                data: data.environment.timeseries.map(ts => `第${ts.timestep + 1}月`),
+                data: data.environment.timeseries.map((ts, idx) => `第${idx + 1}月`),
                 name: '月份',
                 nameLocation: 'middle',
                 nameGap: 30
@@ -734,9 +737,9 @@ function App() {
                     headers.join(','),
                     ...data.environment.timeseries.map((ts, idx) => {
                       if (taxViewMode === 'monthly') {
-                        return `第${ts.timestep + 1}月,${ts.tax_revenue.toFixed(2)}`;
+                        return `第${idx + 1}月,${ts.tax_revenue.toFixed(2)}`;
                       } else {
-                        return `第${ts.timestep + 1}月,${cumulativeTax[idx].toFixed(2)}`;
+                        return `第${idx + 1}月,${cumulativeTax[idx].toFixed(2)}`;
                       }
                     })
                   ].join('\n');
@@ -772,7 +775,7 @@ function App() {
               },
               xAxis: {
                 type: 'category',
-                data: data.environment.timeseries.map(ts => `第${ts.timestep + 1}月`),
+                data: data.environment.timeseries.map((ts, idx) => `第${idx + 1}月`),
                 name: '月份',
                 nameLocation: 'middle',
                 nameGap: 30
@@ -926,8 +929,8 @@ function App() {
                 const headers = ['月份', '失业率(%)'];
                 const csvContent = [
                   headers.join(','),
-                  ...monthly.map(m =>
-                    `第${m.timestep + 1}月,${m.unemployment_rate.toFixed(2)}`
+                  ...monthly.map((m, idx) =>
+                    `第${idx + 1}月,${m.unemployment_rate.toFixed(2)}`
                   )
                 ].join('\n');
 
@@ -961,7 +964,7 @@ function App() {
               },
               xAxis: {
                 type: 'category',
-                data: monthly.map(m => `第${m.timestep + 1}月`),
+                data: monthly.map((m, idx) => `第${idx + 1}月`),
                 name: '月份',
                 nameLocation: 'middle',
                 nameGap: 30
@@ -1106,8 +1109,8 @@ function App() {
                 const headers = ['月份', '基尼系数'];
                 const csvContent = [
                   headers.join(','),
-                  ...monthly.map(m =>
-                    `第${m.timestep + 1}月,${m.gini_coefficient.toFixed(4)}`
+                  ...monthly.map((m, idx) =>
+                    `第${idx + 1}月,${m.gini_coefficient.toFixed(4)}`
                   )
                 ].join('\n');
 
@@ -1141,7 +1144,7 @@ function App() {
               },
               xAxis: {
                 type: 'category',
-                data: monthly.map(m => `第${m.timestep + 1}月`),
+                data: monthly.map((m, idx) => `第${idx + 1}月`),
                 name: '月份',
                 nameLocation: 'middle',
                 nameGap: 30
@@ -1222,7 +1225,7 @@ function App() {
       title: { text: '失业率与通胀率月度趋势', left: 'center' },
       tooltip: { trigger: 'axis' },
       legend: { data: ['失业率', '通胀率'], top: 30 },
-      xAxis: { type: 'category', data: monthly.map(m => `第${m.timestep + 1}月`) },
+      xAxis: { type: 'category', data: monthly.map((m, idx) => `第${idx + 1}月`) },
       yAxis: [
         {
           type: 'value',
@@ -1263,7 +1266,7 @@ function App() {
       title: { text: '失业率与GDP增长率月度趋势', left: 'center' },
       tooltip: { trigger: 'axis' },
       legend: { data: ['失业率', 'GDP增长率'], top: 30 },
-      xAxis: { type: 'category', data: monthly.map(m => `第${m.timestep + 1}月`) },
+      xAxis: { type: 'category', data: monthly.map((m, idx) => `第${idx + 1}月`) },
       yAxis: [
         {
           type: 'value',
@@ -1619,10 +1622,10 @@ function App() {
     const columns = [
       {
         title: 'ID',
-        dataIndex: 'id',
+        dataIndex: 'displayId',
         key: 'id',
         width: 60,
-        sorter: (a, b) => parseInt(a.id) - parseInt(b.id),
+        sorter: (a, b) => a.displayId - b.displayId,
       },
       {
         title: '姓名',
@@ -1658,24 +1661,24 @@ function App() {
         render: (skill) => <Tag color="blue">{skill.toFixed(2)}</Tag>,
       },
       {
-        title: '最终财富',
+        title: '最终财富（元）',
         dataIndex: 'final_wealth',
         key: 'final_wealth',
-        width: 120,
+        width: 130,
         sorter: (a, b) => a.final_wealth - b.final_wealth,
         render: (wealth) => (
           <span style={{ color: wealth > 500 ? '#52c41a' : '#ff7875' }}>
-            {wealth.toFixed(2)}
+            ¥{wealth.toFixed(2)}
           </span>
         ),
       },
       {
-        title: '平均收入',
+        title: '平均收入（元）',
         dataIndex: 'avg_income',
         key: 'avg_income',
-        width: 120,
+        width: 130,
         sorter: (a, b) => a.avg_income - b.avg_income,
-        render: (income) => income.toFixed(2),
+        render: (income) => `¥${income.toFixed(2)}`,
       },
       {
         title: '就业率',
@@ -1707,6 +1710,7 @@ function App() {
       return {
         key: agent.id,
         id: agent.id,
+        displayId: parseInt(agent.id) + 1,  // 显示ID从1开始
         name: agent.name,
         age: agent.age,
         city: agent.city,
@@ -1727,13 +1731,13 @@ function App() {
 
       // 财富趋势图
       const wealthChartOption = {
-        title: { text: `${agent.name} (ID: ${agent.id}) - 财富变化`, left: 'center', textStyle: { fontSize: 14 } },
-        tooltip: { trigger: 'axis' },
+        title: { text: `${agent.name} (ID: ${parseInt(agent.id) + 1}) - 财富变化`, left: 'center', textStyle: { fontSize: 14 } },
+        tooltip: { trigger: 'axis', formatter: (params) => `${params[0].name}<br/>财富: ¥${params[0].value.toFixed(2)}` },
         xAxis: {
           type: 'category',
-          data: timeseries.map(t => `第${t.timestep + 1}月`)
+          data: timeseries.map((t, idx) => `第${idx + 1}月`)
         },
-        yAxis: { type: 'value', name: '财富' },
+        yAxis: { type: 'value', name: '财富（元）', axisLabel: { formatter: '¥{value}' } },
         series: [{
           data: timeseries.map(t => t.wealth),
           type: 'line',
@@ -1745,12 +1749,12 @@ function App() {
       // 收入趋势图
       const incomeChartOption = {
         title: { text: '收入变化', left: 'center', textStyle: { fontSize: 14 } },
-        tooltip: { trigger: 'axis' },
+        tooltip: { trigger: 'axis', formatter: (params) => `${params[0].name}<br/>收入: ¥${params[0].value.toFixed(2)}` },
         xAxis: {
           type: 'category',
-          data: timeseries.map(t => `第${t.timestep + 1}月`)
+          data: timeseries.map((t, idx) => `第${idx + 1}月`)
         },
-        yAxis: { type: 'value', name: '收入' },
+        yAxis: { type: 'value', name: '收入（元）', axisLabel: { formatter: '¥{value}' } },
         series: [{
           data: timeseries.map(t => t.income || 0),
           type: 'bar',
@@ -1780,11 +1784,11 @@ function App() {
               <Col span={6}><strong>城市:</strong> {agent.city}</Col>
               <Col span={6}><strong>职业:</strong> {agent.job}</Col>
               <Col span={6}><strong>技能水平:</strong> {agent.skill.toFixed(2)}</Col>
-              <Col span={6}><strong>初始财富:</strong> {timeseries[0]?.wealth.toFixed(2) || 0}</Col>
-              <Col span={6}><strong>最终财富:</strong> {record.final_wealth.toFixed(2)}</Col>
+              <Col span={6}><strong>初始财富:</strong> ¥{timeseries[0]?.wealth.toFixed(2) || 0}</Col>
+              <Col span={6}><strong>最终财富:</strong> ¥{record.final_wealth.toFixed(2)}</Col>
               <Col span={6}><strong>财富变化:</strong>
                 <span style={{ color: record.final_wealth - timeseries[0]?.wealth >= 0 ? '#52c41a' : '#ff7875' }}>
-                  {(record.final_wealth - (timeseries[0]?.wealth || 0)).toFixed(2)}
+                  {record.final_wealth - (timeseries[0]?.wealth || 0) >= 0 ? '+' : ''}¥{(record.final_wealth - (timeseries[0]?.wealth || 0)).toFixed(2)}
                 </span>
               </Col>
             </Row>
@@ -1815,8 +1819,9 @@ function App() {
           <Col span={6}>
             <Card>
               <Statistic
-                title="平均最终财富"
+                title="平均最终财富（元）"
                 value={(tableData.reduce((sum, a) => sum + a.final_wealth, 0) / tableData.length).toFixed(2)}
+                prefix="¥"
                 valueStyle={{ color: '#3f8600' }}
               />
             </Card>
@@ -1834,8 +1839,9 @@ function App() {
           <Col span={6}>
             <Card>
               <Statistic
-                title="平均收入"
+                title="平均收入（元）"
                 value={(tableData.reduce((sum, a) => sum + a.avg_income, 0) / tableData.length).toFixed(2)}
+                prefix="¥"
                 valueStyle={{ color: '#cf1322' }}
               />
             </Card>
@@ -1884,12 +1890,24 @@ function App() {
             <Menu.Item key="agents" icon={<TeamOutlined />}>
               智能体详情
             </Menu.Item>
+            <Menu.Item key="whitebox" icon={<EyeOutlined />}>
+              白盒可视化
+            </Menu.Item>
+            <Menu.Item key="decision-trace" icon={<BulbOutlined />}>
+              决策推理轨迹
+            </Menu.Item>
+            <Menu.Item key="agent-comparison" icon={<SwapOutlined />}>
+              Agent 对比分析
+            </Menu.Item>
           </Menu>
         </Sider>
         <Content style={{ padding: '24px', background: '#f0f2f5', minHeight: 280 }}>
           {currentView === 'overview' && <OverviewView />}
           {currentView === 'validation' && <ValidationView />}
           {currentView === 'agents' && <AgentsView />}
+          {currentView === 'whitebox' && <AgentWhiteboxView />}
+          {currentView === 'decision-trace' && <DecisionTraceView />}
+          {currentView === 'agent-comparison' && <AgentComparisonView />}
         </Content>
       </Layout>
     </Layout>

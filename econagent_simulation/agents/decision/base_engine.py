@@ -67,4 +67,12 @@ class BaseDecisionEngine(IDecisionEngine, ABC):
         if 'consumption_rate' in action:
             validated['consumption_rate'] = max(0.0, min(1.0, action['consumption_rate']))
 
+        # Income consumption rate: 0-1
+        if 'income_consumption_rate' in action:
+            validated['income_consumption_rate'] = max(0.0, min(1.0, action['income_consumption_rate']))
+
+        # Wealth consumption rate: 0-0.2 (reasonable upper bound for wealth spending)
+        if 'wealth_consumption_rate' in action:
+            validated['wealth_consumption_rate'] = max(0.0, min(0.2, action['wealth_consumption_rate']))
+
         return validated

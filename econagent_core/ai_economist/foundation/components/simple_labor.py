@@ -4,6 +4,33 @@
 # For full license text, see the LICENSE file in the repo root
 # or https://opensource.org/licenses/BSD-3-Clause
 
+"""
+SimpleLabor Component
+
+======== 劳动与技能增长逻辑说明（适用于所有Agent，未来模拟需保持一致）========
+
+1. 【劳动时长动态调整】
+   - 基础劳动时长由 action 决定
+   - 根据 agent 的财富/收入比动态调整：
+     * 财富收入比 < 3：劳动调整系数 = 1.3（低财富，需要多工作）
+     * 财富收入比 3-10：劳动调整系数 = 1.0（中等财富，正常工作）
+     * 财富收入比 > 10：劳动调整系数 = 0.8（高财富，可以少工作）
+   - 高失业率环境下增加劳动意愿（失业恐惧因子）
+
+2. 【技能增长机制】（Learning by Doing）
+   - 技能增长与劳动时长正相关
+   - 基础增长率：每小时劳动增加 0.0001 技能点
+   - 技能越高，增长越慢（边际递减）
+   - 失业时技能会缓慢下降（-2%）
+
+3. 【职业等级阈值】
+   - L1 初级：技能 < 1.3
+   - L2 中级：技能 1.3 - 1.6
+   - L3 高级：技能 >= 1.6
+
+================================================================
+"""
+
 import numpy as np
 
 from ai_economist.foundation.base.base_component import (
@@ -109,8 +136,84 @@ class SimpleLabor(BaseComponent):
 
         return self.common_mask_on
 
+    def _calculate_labor_adjustment(self, agent):
+        """
+        计算劳动时长调整系数
+
+        推理逻辑（适用于所有Agent，未来模拟需保持一致）：
+        1. 财富收入比 < 3：系数 = 1.3（低财富，需要多工作保障生活）
+        2. 财富收入比 3-10：系数 = 1.0（中等财富，正常工作）
+        3. 财富收入比 > 10：系数 = 0.8（高财富，可以减少工作享受生活）
+        4. 高失业率环境：增加失业恐惧因子
+        """
+        wealth = agent.inventory.get("Coin", 0)
+        income = agent.income.get("Coin", 0)
+
+        # 使用上期收入或技能估算的收入
+        if income <= 0:
+            income = agent.state.get("skill", 1.0) * 80  # 假设80小时标准工作
+
+        wealth_income_ratio = wealth / max(income, 1)
+
+        # 财富收入比调整
+        if wealth_income_ratio < 3:
+            adjustment = 1.3  # 低财富，多工作
+        elif wealth_income_ratio <= 10:
+            adjustment = 1.0  # 中等财富，正常
+        else:
+            adjustment = 0.8  # 高财富，可以少工作
+
+        # 失业恐惧因子（根据环境失业率）
+        unemployment_rate = getattr(self.world, 'unemployment_rate', 0.05)
+        if hasattr(self.world, 'unemployment') and len(self.world.unemployment) > 0:
+            year = max(0, (self.world.timestep - 1) // self.world.period)
+            if year < len(self.world.unemployment):
+                unemployment_rate = self.world.unemployment[year] / max(len(self.world.agents), 1)
+
+        unemployment_fear = 1.0 + unemployment_rate * 0.5  # 失业率高时增加工作意愿
+
+        return adjustment * unemployment_fear
+
+    def _update_skill_from_labor(self, agent, hours_worked):
+        """
+        根据劳动时长更新技能（Learning by Doing）
+
+        推理逻辑（适用于所有Agent，未来模拟需保持一致）：
+        1. 基础技能增长率：每小时劳动增加 0.0001 技能点
+        2. 边际递减：技能越高，增长越慢
+           - skill < 1.3 (L1)：增长系数 = 1.0
+           - skill 1.3-1.6 (L2)：增长系数 = 0.7
+           - skill >= 1.6 (L3)：增长系数 = 0.4
+        3. 技能上限：3.0（payment_max_skill_multiplier）
+        """
+        current_skill = agent.state.get("skill", 1.0)
+        base_gain_rate = 0.0001  # 每小时基础增长
+
+        # 边际递减系数
+        if current_skill < 1.3:
+            diminishing_factor = 1.0
+        elif current_skill < 1.6:
+            diminishing_factor = 0.7
+        else:
+            diminishing_factor = 0.4
+
+        # 计算技能增长
+        skill_gain = hours_worked * base_gain_rate * diminishing_factor
+
+        # 添加随机波动（±20%）
+        skill_gain *= (1 + np.random.uniform(-0.2, 0.2))
+
+        # 更新技能（不超过上限）
+        new_skill = min(
+            self.payment_max_skill_multiplier,
+            current_skill + skill_gain
+        )
+        agent.state["skill"] = new_skill
+
+        return skill_gain
+
     def component_step(self):
-        
+
         agent_labors = []
         for agent in self.world.get_random_order_agents():
 
@@ -123,7 +226,13 @@ class SimpleLabor(BaseComponent):
 
             if 1 <= action <= int(self.num_labor_hours//self.labor_step):  # set reopening phase
 
-                hours_worked = action*self.labor_step  # NO-OP is 0 hours.
+                # 基础劳动时长
+                base_hours = action * self.labor_step
+
+                # 动态调整劳动时长（基于财富/收入比和失业率）
+                labor_adjustment = self._calculate_labor_adjustment(agent)
+                hours_worked = int(min(self.num_labor_hours, base_hours * labor_adjustment))
+
                 agent.state["endogenous"]["Labor"] = hours_worked
                 agent_labors.append(hours_worked)
 
@@ -131,8 +240,11 @@ class SimpleLabor(BaseComponent):
                 agent.income["Coin"] = payoff
                 agent.state["production"] += payoff
                 agent.inventory["Coin"] += payoff
-                
+
                 agent.inventory["Products"] = agent.inventory["Coin"]/(self.world.price[-1]+1e-8)
+
+                # 技能增长（Learning by Doing）
+                self._update_skill_from_labor(agent, hours_worked)
 
             else:
                 # If action > num_labor_hours, this is an error.

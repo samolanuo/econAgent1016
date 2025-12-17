@@ -4,6 +4,28 @@
 # For full license text, see the LICENSE file in the repo root
 # or https://opensource.org/licenses/BSD-3-Clause
 
+"""
+SimpleConsumption Component
+
+======== 消费与市场逻辑说明（适用于所有Agent，未来模拟需保持一致）========
+
+1. 【消费决策】
+   - Agent 根据 consumption_rate 决定消费比例
+   - 消费 = 总财富 × 消费率
+   - 消费受供给约束（不能超过市场总产品）
+
+2. 【价格变化】
+   - 价格根据供需关系调整
+   - 需求 > 供给：价格上涨
+   - 需求 < 供给：价格下跌
+
+3. 【工资水平】（市场平均）
+   - 跟踪市场平均技能水平作为工资指标
+   - 注意：个人技能增长由 SimpleLabor 组件的 "Learning by Doing" 机制控制
+
+================================================================
+"""
+
 import numpy as np
 
 from ai_economist.foundation.base.base_component import (
@@ -102,13 +124,12 @@ class SimpleConsumption(BaseComponent):
                 raise ValueError
 
         max_change_rate = (total_demand - last_total_products)/(max(total_demand, last_total_products)+1e-8)
-        # Wage Change
-        if self.world.enable_skill_change:
-            
-            for agent in self.world.agents:
-                
-                agent.state["skill"] = max(agent.state["skill"]*(1 + np.random.uniform(0, max_change_rate*self.max_wage_inflation)), 1)
 
+        # 工资水平跟踪（市场平均）
+        # 注意：个人技能增长已由 SimpleLabor 的 _update_skill_from_labor 方法处理
+        # 这里只跟踪市场平均工资水平，用于宏观经济指标
+        if self.world.enable_skill_change:
+            # 记录当前市场平均技能水平作为工资指标
             self.world.wage.append(np.mean([agent.state["skill"] for agent in self.world.agents]))
             
         if (self.world.timestep % self.world.period == 0) and (self.world.timestep > self.world.period):

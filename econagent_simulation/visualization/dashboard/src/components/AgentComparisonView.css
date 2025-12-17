@@ -1,0 +1,120 @@
+/* Agent Comparison View Styles */
+
+.agent-comparison-view {
+  width: 100%;
+}
+
+.agent-comparison-view .ant-card {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border-radius: 4px;
+}
+
+.agent-comparison-view .ant-tag {
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.agent-comparison-view .ant-tag:hover {
+  transform: scale(1.05);
+}
+
+.agent-comparison-view .ant-statistic {
+  text-align: center;
+}
+
+.agent-comparison-view .ant-table {
+  margin-top: 16px;
+}
+
+.agent-comparison-view .ant-table-cell {
+  padding: 12px;
+  text-align: center;
+}
+
+.agent-comparison-view .ant-table-thead > tr > th {
+  background: #fafafa;
+  font-weight: 600;
+}
+
+/* 对比图表容器 */
+.agent-comparison-view .comparison-charts {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+@media (max-width: 1200px) {
+  .agent-comparison-view .comparison-charts {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 关键差异分析卡片 */
+.agent-comparison-view .diff-analysis-card {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 8px;
+  padding: 20px;
+  color: white;
+  margin-top: 20px;
+}
+
+.agent-comparison-view .diff-analysis-card h3 {
+  margin: 0 0 16px 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.agent-comparison-view .diff-item {
+  padding: 12px;
+  border-left: 4px solid rgba(255, 255, 255, 0.5);
+  margin-bottom: 12px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+}
+
+.agent-comparison-view .diff-label {
+  font-size: 12px;
+  opacity: 0.8;
+  margin-bottom: 4px;
+}
+
+.agent-comparison-view .diff-value {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* 动画 */
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.agent-comparison-view .ant-card {
+  animation: slideIn 0.3s ease-out;
+}
+
+/* 加载状态 */
+.agent-comparison-view .ant-spin {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 300px;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .agent-comparison-view .ant-col {
+    margin-bottom: 12px;
+  }
+
+  .agent-comparison-view .ant-table-cell {
+    padding: 8px;
+    font-size: 12px;
+  }
+}

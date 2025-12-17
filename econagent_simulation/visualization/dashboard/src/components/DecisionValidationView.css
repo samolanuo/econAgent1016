@@ -1,0 +1,302 @@
+/**
+ * Decision Validation View Styles
+ *
+ * Phase 2: 模型校验能力
+ * 轻量级、提示型UI设计
+ */
+
+.decision-validation-view {
+  margin: 16px 0;
+  width: 100%;
+}
+
+/* ==================== 简洁版：折叠状态 ==================== */
+
+.validation-summary {
+  border-radius: 8px;
+  padding: 16px 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 1px solid transparent;
+}
+
+.validation-summary:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border-color: rgba(0, 0, 0, 0.06);
+}
+
+.summary-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.summary-icon {
+  font-size: 20px;
+  line-height: 1;
+}
+
+.summary-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: #262626;
+  display: flex;
+  align-items: center;
+}
+
+.summary-content {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #595959;
+  margin-left: 32px;
+  padding-right: 60px;
+}
+
+.summary-expand {
+  margin-top: 12px;
+  margin-left: 32px;
+  font-size: 13px;
+  color: #1890ff;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  user-select: none;
+}
+
+.summary-expand:hover {
+  color: #40a9ff;
+}
+
+/* ==================== 详细版：展开状态 ==================== */
+
+.validation-details {
+  margin-top: 16px;
+  padding: 20px;
+  background: #fafafa;
+  border-radius: 8px;
+  border: 1px solid #e8e8e8;
+}
+
+.details-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: #262626;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* ==================== 信号卡片网格 ==================== */
+
+.signals-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.validation-signal-card {
+  background: white;
+  border-radius: 8px;
+  padding: 16px;
+  border: 1px solid #e8e8e8;
+  transition: all 0.2s ease;
+}
+
+.validation-signal-card:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border-color: #d9d9d9;
+}
+
+.signal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.signal-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #262626;
+  display: flex;
+  align-items: center;
+}
+
+/* ==================== 信号数值 ==================== */
+
+.signal-values {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.value-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+}
+
+.value-label {
+  color: #8c8c8c;
+}
+
+.value-number {
+  font-weight: 600;
+  color: #262626;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ==================== 进度条 ==================== */
+
+.signal-progress {
+  margin-bottom: 12px;
+}
+
+/* ==================== 解释文本 ==================== */
+
+.signal-interpretation {
+  font-size: 13px;
+  line-height: 1.5;
+  color: #595959;
+  background: #f5f5f5;
+  padding: 8px 12px;
+  border-radius: 4px;
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+/* ==================== 环境上下文 ==================== */
+
+.environment-context {
+  background: white;
+  border-radius: 8px;
+  padding: 16px;
+  border: 1px solid #e8e8e8;
+  margin-bottom: 16px;
+}
+
+.context-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #262626;
+  margin-bottom: 12px;
+}
+
+.context-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* ==================== 免责声明 ==================== */
+
+.validation-disclaimer {
+  font-size: 13px;
+  line-height: 1.5;
+  color: #8c8c8c;
+  padding: 12px;
+  background: #fff7e6;
+  border-left: 3px solid #faad14;
+  border-radius: 4px;
+}
+
+/* ==================== 响应式设计 ==================== */
+
+@media (max-width: 768px) {
+  .signals-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .summary-content {
+    margin-left: 0;
+    margin-top: 8px;
+    padding-right: 0;
+  }
+
+  .summary-expand {
+    margin-left: 0;
+  }
+
+  .validation-summary {
+    padding: 12px 16px;
+  }
+
+  .validation-details {
+    padding: 16px;
+  }
+}
+
+/* ==================== 打印样式 ==================== */
+
+@media print {
+  .validation-summary {
+    background: white !important;
+    border: 1px solid #d9d9d9;
+  }
+
+  .summary-expand {
+    display: none;
+  }
+
+  .validation-details {
+    background: white;
+    border: 1px solid #d9d9d9;
+  }
+
+  .validation-signal-card {
+    break-inside: avoid;
+  }
+}
+
+/* ==================== 动画效果 ==================== */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.validation-details {
+  animation: fadeIn 0.3s ease;
+}
+
+/* ==================== Accessibility ==================== */
+
+.validation-summary:focus {
+  outline: 2px solid #1890ff;
+  outline-offset: 2px;
+}
+
+.summary-expand:focus {
+  outline: 2px solid #1890ff;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  .validation-summary {
+    border-color: #262626;
+  }
+
+  .validation-signal-card {
+    border-color: #262626;
+  }
+
+  .signal-interpretation {
+    background: #e8e8e8;
+  }
+}
